@@ -1,0 +1,1000 @@
+Fay Bainter   1968-01-01 1893-01-01    actress,soundtrack	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Beloved Aunt  8 1    2000-01-01 Comedy  30	Beloved Aunt  8 1    2000-12-03  2000-01-01	1
+Curt Timm   2015-01-01 1926-01-01    actor,director,writer	Episode 13  13 2    2015-07-01  2015-01-01	0
+Lee Bonner        director,writer,editor	Lee Wilson	0
+James Stone   1969-01-01 1898-01-01    actor	James A. Michener	0
+George Bellak   2002-01-01 1919-01-01    writer,actor,producer	Chet's Shirt  1 3    2002-09-15  2002-01-01	0
+John McGreevey   2010-01-01 1922-01-01    writer,miscellaneous,script_department	Cricket Farmer  25 5    2010-01-12  2010-01-01	0
+Skull Cleaner  13 2    2006-01-01 Reality-TV  43	Coal Miner  13 2    2006-08-08  2006-01-01	0
+Turn of the Card  5 1    1953-01-01 Drama  30	Letter to Loretta: Earthquake  6 1    1953-10-25  1953-01-01	0
+Mark Thibodeaux	Mark Seaton	0
+Keiko Kitagawa    1986-01-01    actress	Airwaves    1 12  1986-01-27  1986-01-01 26, 30  CA	0
+Cathleen Nesbitt   1982-01-01 1888-01-01    actress	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Tabitha St. Germain    1964-01-01    actress,soundtrack,music_department	Keith St. Aubin	0
+Warren Lee        actor	Lee Oakes	0
+Abdulkhair Kasymov   2001-01-01 1907-01-01    actor	Abdulhair Kasymov	1
+Kim Spalding   2000-01-01 1915-01-01    actor	Episode 4  4 3    2000-03-17  2000-01-01	0
+Thomas Schad        visual_effects,art_department,editor	Thomas Stipsits	0
+Michael Morris        producer,director	Michael Sinterniklaas	0
+Oh, My Aching Heart  33 1    1954-01-01 Drama  30	Son, This is Your Father  27 1    1954-03-28  1954-01-01	0
+Jena Engstrom    1942-01-01    actress	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+Der Fall Schurzheim  1 5    1967-01-01 Drama  73	Johan van der Keuken	0
+Peter Damon        actor	Peter Jones	0
+Forest Ranger  30 1    1954-01-01 Drama  30	Forest Ranger  30 1    1954-04-18  1954-01-01	1
+Edward Platt   1974-01-01 1916-01-01    actor,producer,soundtrack	Pound of Flesh  19 1    1974-04-19  1974-01-01	0
+Patricia Blair   2013-01-01 1933-01-01    actress	Chapter 8  8 1    2013-02-01  2013-01-01	0
+Danielle Cormack    1970-01-01    actress,costume_designer,producer	The Prize  16 1    1961-01-01  1961-01-01	0
+Enid Bagnold   1981-01-01 1889-01-01    writer	Collin O'Neal's World of Men: Lebanon       2006-01-01  2006-01-01 120	0
+Kenneth Fink        producer,director,writer	Kenneth Fink	1
+Brooke Nevin    1982-01-01    actress,director,writer	Jeremy Podeswa     1962-01-01	0
+Diana Hyland   1977-01-01 1936-01-01    actress	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+The Tenderizer  24 6    1959-01-01 Drama  30	The Tenderizer  24 6    1959-03-21  1959-01-01	1
+The Wedding  21 4    1996-01-01 Crime,Drama,Mystery	The Wedding  21 4    1996-05-10  1996-01-01	1
+Steve Toussaint    1965-01-01    actor,writer	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Wolfgang de Gelmini   1993-01-01 1926-01-01    composer,cinematographer,soundtrack	And the Rockets' Dead Glare  7 1    1993-03-17  1993-01-01	0
+Thomas Mitchell   1962-01-01 1892-01-01    actor,writer,soundtrack	Girl in Hiding  11 1    1962-05-01  1962-01-01	0
+John Trayne   2004-01-01 1918-01-01    actor,writer	The Surrogate  7 4    2004-02-22  2004-01-01	0
+Bonusprogram med extra tester  8 3    2019-01-01 Comedy	Dana Med?ick?	0
+Bridge on the River Wye  1 1    2004-01-01 Documentary  48	The Trial of the Monarch  12 1    2004-10-23  2004-01-01	0
+James Thomton        writer	James Urbaniak	0
+Tofig Taghizade   1998-01-01 1919-01-01    director,actor,writer	Tofig Taghizadeh	1
+Nick Gomez    1963-01-01    director,writer,actor	Nick Gomez	1
+Eine Million auf Nummernkonto  2 6    1968-01-01 Drama  59	Die f?nfte Kolonne    6 23  1963-06-06 1968-10-11 1963-01-01 60 Crime DE	0
+Greta Chi    1940-01-01    actress	????? ? ?????????? ????? ????????       1967-02-01  1967-01-01  Drama	0
+Michael Sinterniklaas    1972-01-01    actor,miscellaneous,producer	Episode 10  10 1    1972-03-05  1972-01-01	0
+Maria K?rber   2018-01-01 1930-01-01    actress,soundtrack,miscellaneous	LooPQR  4 2    2018-06-23  2018-01-01	0
+Nelson Algren Live       2016-01-01 Documentary  77	Nelson Algren Live       2016-06-04  2016-01-01 77 Drama	1
+Noel Behn   1998-01-01 1928-01-01    writer,actor	Strangled, Not Stirred  19 6    1998-04-10  1998-01-01	0
+Woody Harrelson    1961-01-01    actor,producer,soundtrack	Woody Harrelson	1
+Der Gast  5 2    1964-01-01 Drama  60	Episode 5  5 2    2014-10-01  2014-01-01	0
+Todd Raleigh        editor,editorial_department,animation_department	Animal Pals  1 1    2016-06-20  2016-01-01	0
+Jules Jordan    1972-01-01    director,actor,producer	Episode 6  6 1    1972-02-23  1972-01-01	0
+Tom Porter	Tom Burlinson	0
+Mr. Winters  20 1    1962-01-01 Adventure	Sidewinder  7 1    1962-11-12  1962-01-01	0
+Ruth McDevitt   1976-01-01 1895-01-01    actress	1976: O Ano da Invas?o Corinthiana       2016-09-29  2016-01-01 94 Documentary	0
+Honor Bound  12 1    1962-01-01 Adventure	Mi's Citizenship  23 2    1962-03-12  1962-01-01	0
+Big Jim  14 2    1954-01-01 Drama  30	Jim Bridwell	0
+Mary Adams   1973-01-01 1910-01-01    actress	Frame-Up  7 1    1973-11-15  1973-01-01	0
+Bill Cosby    1937-01-01    actor,writer,music_department	Music and Revolution  7 1    2012-05-17  2012-01-01	0
+Thank You for Your Service  5 9    2017-01-01 Comedy  33	Namaste  7 9    2017-11-12  2017-01-01	0
+Cvrcek a stroj  1 1    1978-01-01 Animation,Family  5	Animal Rendering  3 5    2009-01-20  2009-01-01	0
+Michael Whetstone        production_designer,art_department,art_director	Teddy Productions	0
+Lupin the Third: A Woman Called Fujiko Mine      2012-01-01 2012-01-01 Action,Adventure,Animation  20	Lupin the Third: The Woman Called Fujiko Mine    2 13  2012-04-05 2012-06-28 2012-01-01 23  Comedy JP	1
+Gertrude Flynn   1996-01-01 1909-01-01    actress	Sniper (1)  8 4    1996-01-05  1996-01-01	0
+Creepy Critters  16 1    2005-01-01 Reality-TV	The Complaint  3 1    2005-03-15  2005-01-01	0
+Michael Aronov        actor	Michael Ohrenbach	0
+Skye Aubrey   2020-01-01 1945-01-01    actress,producer	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Michael Donovan    1953-01-01    actor,miscellaneous,casting_director	Michael Lamont	0
+Kiichi Nakai    1961-01-01    actor	Kiichi Nakai	1
+Frank Lovejoy   1962-01-01 1912-01-01    actor,soundtrack	The Scandal  17 2    1962-01-29  1962-01-01	0
+Episode #5/Episode #6  3 1    1995-01-01 Action,Adventure,Animation  13	Episode 10  10 1    1995-05-08  1995-01-01	0
+Robert Strauss   1975-01-01 1913-01-01    actor,soundtrack	Benjamin Roberts	0
+Ron Rifkin    1939-01-01    actor,miscellaneous	Ron McCants	0
+William Smithers    1927-01-01    actor	William Pettigrew	0
+Purple Zappa  74 1    2017-01-01 Animation,Comedy,Family	Thondimuthalum Driksakshiyum       2017-06-30  2017-01-01 136 Comedy	0
+Inga II  29 2    1955-01-01 Drama  30	Case Book  27 2    1955-03-06  1955-01-01	0
+John Thomas        writer,producer,miscellaneous	Danny Thomas	0
+Wolfgang Hundhammer    1929-01-01    production_designer,art_director,art_department	Zen and the Art of Murder  17 7    1999-04-02  1999-01-01	0
+Javier G?mez    1956-01-01    actor	The Years Between  7 4    1956-10-07  1956-01-01	0
+Daf Hobson    1951-01-01    cinematographer,camera_department	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+Lisa Mariano        director,cinematographer	Lisa Mariano	1
+Harry Townes   2001-01-01 1914-01-01    actor	The Doorbell Rang (2)  2 1    2001-04-22  2001-01-01	0
+Merritt B. Gerstad   1974-01-01 1900-01-01    cinematographer,camera_department	Der neue B?rgermeister  6 1    2012-10-23  2012-01-01	0
+Michael Potts        actor,assistant_director	Michael Jaffe	0
+A Matter of Pride  6 1    1962-01-01 Drama,Sport,Western  60	The Brooch  1 1    1962-02-20  1962-01-01	0
+Kate Spencer        producer,production_manager,miscellaneous	Lewislor Productions	0
+J?rgen B?ttcher    1931-01-01    director,writer,production_manager	Thunderclap Productions	0
+Little League  4 4    1956-01-01 Drama  30	New Slant  8 4    1956-10-14  1956-01-01	0
+A Strange Adventure  28 5    1958-01-01 Drama  30	Geratzite       1958-02-10  1958-01-01 90 Drama	0
+Experiment with a Traitor  18 1    1958-01-01 Adventure  30	Experiment with a Traitor  18 1    1958-02-09  1958-01-01	1
+The Desperado  11 2    1961-01-01 Adventure,Drama,Family  30	13 Donner Street  27 8    1961-04-30  1961-01-01	0
+The Outsider  9 2    1961-01-01 Adventure,Drama,Family  30	The Outsider  9 2    1961-11-13  1961-01-01	1
+Wild Mangoes  28 2    1961-01-01 Adventure  60	The Tramp  6 2    1961-10-23  1961-01-01	0
+Isobel Elsom   1981-01-01 1893-01-01    actress	????? ? ?????????? ????? ????????       1967-02-01  1967-01-01  Drama	0
+Avian Vomitologist  3 2    2006-01-01 Reality-TV  44	Plumber  5 2    2006-03-14  2006-01-01	0
+Arlene Harris   1976-01-01 1896-01-01    actress	Three Dummies  1 3    2016-01-01  2016-01-01	0
+Clarence Hennecke   1969-01-01 1894-01-01    writer,actor,assistant_director	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+Folge 5  5 1    1972-01-01 Comedy,War	M.E., Myself and I  5 5    1996-11-01  1996-01-01	0
+Vincent Ball    1923-01-01    actor	Vincent Renfield	0
+Jadranka Matkovic    1951-01-01    actress	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+Kamal Xudaverdiyev   2008-01-01     actor	?????????  3 1    2008-07-30  2008-01-01	0
+Natalie Schafer   1991-01-01 1900-01-01    actress,soundtrack,writer	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+The Madam  18 1    1974-01-01 Crime,Drama  60	Pound of Flesh  19 1    1974-04-19  1974-01-01	0
+Whitfield Connor   1988-01-01 1916-01-01    actor	The Prize  16 1    1961-01-01  1961-01-01	0
+Jean Allison    1929-01-01    actress,soundtrack	Jean Boffety	0
+The Count of Ten  25 1    1954-01-01 Drama  30	The Count of Ten  25 1    1954-03-14  1954-01-01	1
+Randy Williams	Gary A. Williams	0
+Fredrik Svensson    1990-01-01    actor	F. L. V?k    1 13  1971-09-12 1990-03-04 1971-01-01 60 Drama XC	0
+Francisco Guglielmino        production_designer,set_decorator,art_department	Wallace Productions	0
+Rolf Bayer    1926-01-01    writer,director,actor	Rolf Beuckert	0
+Ray Danton   1992-01-01 1931-01-01    actor,director,producer	Series 3, Episode 4  4 3    1992-03-12  1992-01-01	0
+Thomas Coley   1989-01-01 1913-01-01    actor	Terry-Thomas	0
+Helen Van Tuyl   1964-01-01 1892-01-01    actress	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Fritz Wepper    1941-01-01    actor,soundtrack	????? ? ?????????? ????? ????????       1967-02-01  1967-01-01  Drama	0
+Horst Niendorf   1999-01-01 1926-01-01    actor,miscellaneous,director	All Booked Up  9 3    1999-11-04  1999-01-01	0
+Bob Combs	Bob Mason	0
+Fete Worse Than Hilda  1 3    1992-01-01 Comedy	Gekashitsu       1992-02-08  1992-01-01 50 Drama	0
+Sex Opera       2001-01-01 Adult,Drama,Romance  102	The Car Salesman  1 2    2001-09-23  2001-01-01	0
+Bronislav Poloczek   2012-01-01 1939-01-01    actor	Plant Cells  6 1    2012-03-05  2012-01-01	0
+Bruce Paltrow   2002-01-01 1943-01-01    producer,writer,director	The Special Section  6 3    2002-10-20  2002-01-01	0
+Jerry Hausner   1993-01-01 1909-01-01    actor,miscellaneous,writer	Son of a Gun  3 1    1993-02-10  1993-01-01	0
+Really Dirty Animals  9 3    2007-01-01 Reality-TV	Bridge Painter  12 3    2007-08-07  2007-01-01	0
+Ray Danton   1992-01-01 1931-01-01    actor,director,producer	Gekashitsu       1992-02-08  1992-01-01 50 Drama	0
+Inga II  29 2    1955-01-01 Drama  30	He Always Comes Home  32 2    1955-04-10  1955-01-01	0
+Who Is Sylvia?  22 2    1961-01-01 Adventure  60	Unknown  21 2    1961-09-25  1961-01-01	0
+The Reward  27 1    1962-01-01 Adventure	The Reward  27 1    1962-08-21  1962-01-01	1
+Are You There God, It's Me, Dean  9 1    2004-01-01 Action,Adventure,Animation  22	Are You There, God? It's Me, Dean  9 1    2004-10-02  2004-01-01	1
+Transylvania Express  13 2    1994-01-01 Animation,Comedy,Fantasy  30	See No Evil  2 2    1994-01-13  1994-01-01	0
+The Trouble with Laury's Men  22 7    1960-01-01 Drama  30	The Hired Hand  18 7    1960-02-07  1960-01-01	0
+One Beautiful Moment  2 7    1959-01-01 Drama  30	One Beautiful Moment  2 7    1959-09-27  1959-01-01	1
+Charles O'Neal   1996-01-01 1904-01-01    writer	I've Got a Secret  11 4    1996-02-02  1996-01-01	0
+Julie Newmar    1933-01-01    actress,soundtrack	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Hazel Brooks   2002-01-01 1924-01-01    actress,soundtrack	Chet's Shirt  1 3    2002-09-15  2002-01-01	0
+Roger Allam    1953-01-01    actor,soundtrack	Roger Allam	0
+Jeff Richards   1989-01-01 1924-01-01    actor,soundtrack	Richard Hope	0
+Murder, My Sweet       1944-01-01 Crime,Drama,Film-Noir  95	Disguise for Murder  8 1    2001-06-17  2001-01-01	0
+Geoffrey Horne    1933-01-01    actor,miscellaneous	Shockers:  Parent's Night       2000-01-01  2000-01-01 48 Thriller	0
+Kwok-Hung Lam    1958-01-01    actor	Faraway Island  13 5    1958-01-26  1958-01-01	0
+Beyond a Reasonable Doubt  6 2    1954-01-01 Drama  30	Guest in the Night  1 2    1954-08-29  1954-01-01	0
+Alex Kamer        animation_department,miscellaneous,director	Alex Kamer	1
+Abel       2017-01-01 Short	Ugli Fruit  41 1    2017-05-01  2017-01-01	0
+Ian Richardson   2007-01-01 1934-01-01    actor,soundtrack	Brando       2007-05-01  2007-01-01 165 Documentary	0
+Sins of the Father  10 6    1998-01-01 Crime,Drama,Mystery	Sins of the Father  10 6    1998-01-09  1998-01-01	1
+Ajit Banerjee        art_director,actor,director	The Alchemy of Art: David Mack       2007-12-31  2007-01-01 107 Documentary	0
+Robert Brubaker   2010-01-01 1916-01-01    actor	Creator  15 2    2010-03-27  2010-01-01	0
+William Colgate        actor	William Self	0
+Miriam Goldina   1979-01-01 1898-01-01    actress,miscellaneous	Collin O'Neal's World of Men: Lebanon       2006-01-01  2006-01-01 120	0
+Waste Not, Haunt Not  3 3    1999-01-01 Animation,Comedy,Fantasy  21	All Booked Up  9 3    1999-11-04  1999-01-01	0
+Richard Coogan   2014-01-01 1914-01-01    actor	The Huxtables Have Fallen  3 1    2014-01-21  2014-01-01	0
+Erich Neureuther   2020-01-01 1932-01-01    director,writer,actor	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Pete Carpenter   1987-01-01 1914-01-01    composer,music_department,soundtrack	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Tomas Kaminsky        producer,writer	Stuart Kaminsky	0
+America Ferrera    1984-01-01    actress,producer,soundtrack	America Ferrera	1
+Laraine Day   2007-01-01 1920-01-01    actress,soundtrack	Episode 9  9 1    2007-12-07  2007-01-01	0
+John Beal   1997-01-01 1909-01-01    actor,soundtrack	The Documentary  11 5    1997-01-03  1997-01-01	0
+Air Stewardess  22 5    1958-01-01 Drama  30	A Strange Adventure  28 5    1958-05-11  1958-01-01	0
+The Demon and Mrs. Devon  10 5    1958-01-01 Drama  30	The Hidden One  12 5    1958-01-19  1958-01-01	0
+James Coburn   2002-01-01 1928-01-01    actor,producer,director	Too Many Clients (2)  10 2    2002-06-09  2002-01-01	0
+George Matsui    1943-01-01    actor,director	George Lane Cooper	0
+Zachary Bennett    1980-01-01    actor,director,writer	Episode 4  4 1    1980-05-13  1980-01-01	0
+Teddy's Exam  18 1    1961-01-01 Adventure,Drama,Family  30	Forest Ranger  30 1    1954-04-18  1954-01-01	0
+Johann Ben?t        actor,make_up_department,music_department	Ben Browning	0
+Colors  19 3    1995-01-01 Crime,Drama,Mystery	The Old and the Dead  16 3    1995-03-03  1995-01-01	0
+Jack Lester   2004-01-01 1915-01-01    actor	Tag Sale – You're It!  10 1    2004-10-09  2004-01-01	0
+Folge 1  1 1    1972-01-01 Comedy,War	Episode 10  10 1    1972-03-05  1972-01-01	0
+Return to Trouble  16 1    1958-01-01 Adventure  30	Survival  15 1    1958-01-12  1958-01-01	0
+Bianca Kronl?f    1985-01-01    actress,writer	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Wanted Dead or Alive: Part 1  6 7    1998-01-01 Crime,Drama,Mystery  60	1998 Christmas Special  7 2    1998-12-01  1998-01-01	0
+Ronald Weyman   2007-01-01 1915-01-01    producer,director,writer	The Anonymous Donor  2 6    2007-09-16  2007-01-01	0
+Ehmi Bessel   1988-01-01 1904-01-01    actress	Piece of Cake    1 6  1988-10-02 1988-11-06 1988-01-01 50  Comedy GB	0
+Bijibal        composer,soundtrack,music_department	Bijibal	1
+Hume Cronyn   2003-01-01 1911-01-01    actor,producer,writer	Episodio 14  14 1    2003-01-29  2003-01-01	0
+Gary Oldman    1958-01-01    actor,soundtrack,producer	Conflict  18 5    1958-03-02  1958-01-01	0
+Boys Over Flowers      2009-01-01 2009-01-01 Comedy,Drama,Romance  70	Denna  8 1    2009-01-10  2009-01-01	0
+Istintaq davam edir       1966-01-01 Crime,Mystery  74	Hate Crimes  5 4    1995-11-17  1995-01-01	0
+Double Partners  1 4    1956-01-01 Drama  30	The Great Divide  10 4    1956-10-28  1956-01-01	0
+Timothy Hutton    1960-01-01    actor,producer,director	Timothy Hutton	1
+Episode #2.9  9 2    1999-01-01 Drama  21	Episode 9  9 1    1980-05-21  1980-01-01	0
+The Heart of a Saturday Night  7 5    1996-01-01 Crime,Drama,Mystery	The Heart of a Saturday Night  7 5    1996-11-15  1996-01-01	1
+Frank Puglia   1975-01-01 1892-01-01    actor,soundtrack	Hexagon       1994-01-01  1994-01-01 60	0
+Mila Kopp   1973-01-01 1904-01-01    actress	The Oberon Contract  1 1    1973-10-04  1973-01-01	0
+Funkhouser's Crazy Sister  1 7    2009-01-01 Comedy  29	Funkhouser's Crazy Sister  1 7    2009-09-20  2009-01-01	1
+Episode #1.13  13 1    1971-01-01 Drama	Episodio 13  13 1    2003-01-28  2003-01-01	0
+Rolf Becker   2014-01-01 1923-01-01    writer	Part 1  1 1    2014-08-01  2014-01-01	0
+Adelaide Clemens    1989-01-01    actress	Shockers:  Parent's Night       2000-01-01  2000-01-01 48 Thriller	0
+Nat Perrin   1998-01-01 1905-01-01    producer,writer,director	Episode 1  1 1    1998-01-12  1998-01-01	0
+The Beauty Contest  26 1    1961-01-01 Adventure,Drama,Family  30	The Good Killing  16 2    1961-01-30  1961-01-01	0
+Stefan Schnabel   1999-01-01 1912-01-01    actor	Una Nueva Soda  1 6    1999-01-07  1999-01-01	0
+Julia Parfitt        producer,visual_effects,production_manager	Lewislor Productions	0
+Prisoner in Paradise  20 1    1960-01-01 Adventure  49	The Archer's Ring  14 1    1960-01-11  1960-01-01	0
+Anthony Brown	Anthony Kiedis	0
+Ede's Bombshell  25 2    1962-01-01 Adventure,Drama,Family  30	Harbormaster    1 26  1957-09-26 1958-05-25 1957-01-01 30 Drama US	0
+Brett Halsey    1933-01-01    actor	Blizzard  6 5    1957-12-01  1957-01-01	0
+Juan Alfonso Baptista    1976-01-01    actor	The Prize  16 1    1961-01-01  1961-01-01	0
+Jackie Coogan   1984-01-01 1914-01-01    actor,miscellaneous,soundtrack	Episode 5  5 1    1984-05-11  1984-01-01	0
+Thanks to You  24 5    1958-01-01 Drama  30	The Last Witness  9 6    1958-11-30  1958-01-01	0
+Man in a Hurry  8 5    1957-01-01 Drama  30	O.S.I. Love You  5 5    2013-06-30  2013-01-01	0
+The Olden Days Coat       1981-01-01 Fantasy,Short  30	Rainy Day  13 1    2016-07-06  2016-01-01	0
+Parys Mountain  4 1    2004-01-01 Documentary  48	Jungle  4 1    2004-05-28  2004-01-01	0
+Fernando Rey   1994-01-01 1917-01-01    actor,miscellaneous	Episode 4  4 1    1994-02-07  1994-01-01	0
+Griff Barnett   1958-01-01 1884-01-01    actor	Return to Trouble  16 1    1958-01-19  1958-01-01	0
+Rod Cameron   1983-01-01 1910-01-01    actor,stunts	American Pioneers 1855-1910  13 1    1984-11-18  1984-01-01	0
+Eike Hosenfeld    1974-01-01    composer,music_department,soundtrack	Music and Revolution  7 1    2012-05-17  2012-01-01	0
+Otklonenie       1967-01-01 Drama  78	Episode 1  1 5    1967-06-23  1967-01-01	0
+Gina Lynn    1974-01-01    actress,director,miscellaneous	The Madam  18 1    1974-04-12  1974-01-01	0
+Michael York    1942-01-01    actor,soundtrack,producer	Michael Gill	0
+Dennis Hopper   2010-01-01 1936-01-01    actor,director,writer	High Tide  3 1    2010-01-29  2010-01-01	0
+Dick Foran   1979-01-01 1910-01-01    actor,soundtrack	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+Barbara Stuart   2011-01-01 1930-01-01    actress	Dirty Infrastructure  4 7    2011-01-25  2011-01-01	0
+Ricardo Dalmacci    1972-01-01    actor	Ricardo Herriot	0
+Jimmy Baird    1945-01-01    actor	????? ? ?????????? ????? ????????       1967-02-01  1967-01-01  Drama	0
+The Doll  7 2    2001-01-01 Comedy  30	Eeny Meeny Murder Moe  7 1    2001-06-03  2001-01-01	0
+Judith Barker    1943-01-01    actress	Judith  17 1    1960-02-01  1960-01-01	0
+Bully       2017-01-01 Drama,Musical  58	Bully       2018-09-24  2018-01-01 58 Drama	1
+Lawrence Dobkin   2002-01-01 1919-01-01    actor,director,writer	The Silent Speaker (2)  14 2    2002-07-21  2002-01-01	0
+The Hat  10 4    1996-01-01 Crime,Drama,Mystery	Scene of the Crime  18 4    1996-04-12  1996-01-01	0
+Lady in Wet Paint  36 1    1954-01-01 Drama  30	Life in the Wet Zone  1 1    2012-05-26  2012-01-01	0
+Frank Puglia   1975-01-01 1892-01-01    actor,soundtrack	Frank Senger	0
+William Bast   2015-01-01 1931-01-01    writer,producer,miscellaneous	Freedom  2 2    2015-02-10  2015-01-01	0
+L?szl? G?r?g   1997-01-01 1903-01-01    writer,producer	Geoffrey G. Rubay	0
+PMTA       2018-01-01 Drama  40	PMTA    1 13  2018-12-16 2019-03-10 2018-01-01 35 Drama IL	1
+Abel Franco   2000-01-01 1922-01-01    actor	Episode 6  6 3    2000-03-31  2000-01-01	0
+Edward Ashley   2000-01-01 1904-01-01    actor	Spanish on the Fly  6 1    2000-08-03  2000-01-01	0
+Dave B. Mitchell    1969-01-01    actor,sound_department,miscellaneous	Dave B. Mitchell	1
+Joan Crawford   1977-01-01 1904-01-01    actress,soundtrack,writer	The Calf  20 1    1961-01-29  1961-01-01	0
+Jacques Weber    1949-01-01    actor,director,writer	Three Dummies  1 3    2016-01-01  2016-01-01	0
+The Wreckers  7 1    1957-01-01 Adventure  30	Adventures of Mowgli: Akela's Last Hunt       1969-01-01  1969-01-01 20 Adventure	0
+Paul Verhoeven   1975-01-01 1901-01-01    actor,director,writer	Paul Copley	0
+Ted Gehring   2000-01-01 1929-01-01    actor	Episode 4  4 3    2000-03-17  2000-01-01	0
+Stephen Dorff    1973-01-01    actor,producer,soundtrack	Episode 5  5 1    1973-03-18  1973-01-01	0
+Theodor Gr?dler    1921-01-01    director,writer	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Fire: Part 2  2 4    1995-01-01 Crime,Drama,Mystery	Episode 2  2 1    1995-04-08  1995-01-01	0
+Anna Maria Alberghetti    1936-01-01    actress,soundtrack	Anna Pinnock	0
+Vampiri, talasami       1992-01-01 Drama  105	Smokey Joe's Cafe: The Songs of Leiber and Stoller       2002-12-31  2002-01-01 105 Music	0
+George W. George   2007-01-01 1920-01-01    writer,producer,miscellaneous	Bug Breeder  1 3    2007-01-09  2007-01-01	0
+Peter Sauder        miscellaneous,writer,producer	Peter Sauder	1
+Herschel Burke Gilbert   2003-01-01 1918-01-01    music_department,composer,soundtrack	Episodio 4  4 1    2003-01-10  2003-01-01	0
+Adam Cruise	Jean-Fran?ois Adam	0
+Chapter 15  2 2    2014-01-01 Drama  49	Chapter 21  8 2    2014-02-14  2014-01-01	0
+Charles Dale    1963-01-01    actor	Weapons Man  26 1    1963-04-08  1963-01-01	0
+Tom Hern?ndez   1984-01-01 1915-01-01    actor	Wordsworth 1770-1850  10 1    1984-10-28  1984-01-01	0
+Aristotle  4 1    2003-01-01 Biography,Comedy,Documentary	Episode 48  48 1    2003-04-01  2003-01-01	0
+Roberta Maxwell    1941-01-01    actress	M.E., Myself and I  5 5    1996-11-01  1996-01-01	0
+Phillip Pine   2006-01-01 1920-01-01    actor,writer,director	Monkey Caretaker  21 2    2006-08-29  2006-01-01	0
+Edith Evanson   1980-01-01 1896-01-01    actress	Le Comte de Monte-Cristo    1 6  1980-06-23 1980-07-28 1980-01-01 60 Drama FR	0
+Xenia P?rtner   2005-01-01 1932-01-01    actress	Death in a Heartbeat - The Body in the Bag  3 1    2005-08-01  2005-01-01	0
+The Fire  22 1    1961-01-01 Adventure,Drama,Family  30	The Lie  16 8    1961-01-22  1961-01-01	0
+This Wraps It Up  11 1    1993-01-01 Animation,Comedy,Fantasy  21	This Wraps It Up  11 1    1993-12-04  1993-01-01	1
+The Prettiest Girl in Town  23 6    1959-01-01 Drama  30	The Accused  29 6    1959-04-26  1959-01-01	0
+Partners and Other Strangers  21 5    1997-01-01 Crime,Drama,Mystery	Valentine's Day  16 5    1997-02-14  1997-01-01	0
+Michael Emmet   2009-01-01 1926-01-01    actor	Episode 4  4 1    2009-01-13  2009-01-01	0
+Miloslav Svandrl?k   2009-01-01 1932-01-01    writer,actor	Whale  2 2    2009-04-01  2009-01-01	0
+Dirk M?ller    1968-01-01	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Herbert Vesely   2002-01-01 1931-01-01    director,writer,producer	Herbert Vesely	1
+Jag vill inte d?, jag vill leva  3 1    2018-01-01 Reality-TV	Shake It Off  5 3    2018-10-06  2018-01-01	0
+Ira Avery   1992-01-01 1920-01-01    writer	????? ? ?????????? ????? ????????       1967-02-01  1967-01-01  Drama	0
+Really Dirty Animals  9 3    2007-01-01 Reality-TV	Mule Logger  3 3    2007-01-23  2007-01-01	0
+Stacy Keach    1941-01-01    actor,producer,director	Blizzard  6 5    1957-12-01  1957-01-01	0
+Geoffrey McGivern    1952-01-01    actor	?????????  5 1    2008-08-01  2008-01-01	0
+Rachel McAdams    1978-01-01    actress,soundtrack	Rachel Ward	0
+Robert Cornthwaite   2006-01-01 1917-01-01    actor	Collin O'Neal's World of Men: Lebanon       2006-01-01  2006-01-01 120	0
+Spin a Golden Web  9 1    1962-01-01 Drama,Sport,Western  60	The Spaniard  32 1    1962-09-25  1962-01-01	0
+David J. Stewart   1966-01-01 1915-01-01    actor	The Inquiry is Going On       1966-12-17  1966-01-01 74  Drama	0
+Alexander May   2008-01-01 1927-01-01    actor,writer,director	???? ????  1 1    2008-07-28  2008-01-01	0
+Franco Nero    1941-01-01    actor,producer,director	Jeremy Podeswa     1962-01-01	0
+Aidan McArdle    1970-01-01    actor	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+John Alderson   2006-01-01 1916-01-01    actor,soundtrack	Skull Cleaner  10 2    2006-07-11  2006-01-01	0
+German Lavrov   1995-01-01 1929-01-01    cinematographer,director	Autofocus  3 4    1995-11-03  1995-01-01	0
+Earl Parker   2002-01-01 1927-01-01    actor,stunts,miscellaneous	The Benadryl Brownie  2 3    2002-09-22  2002-01-01	0
+Cubby House  18 1    2016-01-01 Animation,Comedy,Family	Episode 1  1 1    2016-12-06  2016-01-01	0
+Suzanne Charny    1944-01-01    actress	Suzanne Pinoteau	0
+Naaman Brown   1988-01-01 1916-01-01    actor	Beatriz Browne	0
+Anna Karina   2019-01-01 1940-01-01    actress,soundtrack,writer	Anna Karina	1
+The Pearl  23 3    1956-01-01 Drama  30	The Wise One  28 3    1956-03-25  1956-01-01	0
+Game Over  1 2    1994-01-01 Animation,Comedy,Fantasy  21	The Brothers Gruff  9 2    1994-11-05  1994-01-01	0
+Ricardo Aidar        producer,writer,director	Ricardo Aidar	1
+Jeremy Podeswa    1962-01-01    director,writer,miscellaneous	Jeremy Clyde	0
+Boys Over Flowers      2009-01-01 2009-01-01 Comedy,Drama,Romance  70	Episode 3  3 1    2009-01-12  2009-01-01	0
+Robert Mintz        editorial_department,producer,miscellaneous	Robert Tapert	0
+Mary Bretherton	Mary Roberts Rinehart	0
+Bad Medicine  4 5    1996-01-01 Crime,Drama,Mystery	Karaoke    1 4  1996-04-28 1996-05-19 1996-01-01 63 Drama GB	0
+Johnny McGovern    1936-01-01    actor	M.E., Myself and I  5 5    1996-11-01  1996-01-01	0
+Fare Tonight  9 1    1993-01-01 Animation,Comedy,Fantasy  21	Pleasant Screams  3 1    1993-10-02  1993-01-01	0
+Edward Binns   1990-01-01 1916-01-01    actor	Breath of Life       1990-10-11  1990-01-01 96 Drama	0
+Shaquille O'Neal    1972-01-01    actor,producer,soundtrack	Episode 5  5 1    1972-02-20  1972-01-01	0
+The Bridegroom  31 1    1961-01-01 Adventure,Drama,Family  30	The Bridegroom  31 1    1961-04-23  1961-01-01	1
+Phill Jupitus    1962-01-01    actor,writer,soundtrack	The Chase  6 1    1962-03-27  1962-01-01	0
+Paul Cavanagh   1964-01-01 1888-01-01    actor,soundtrack	Paul Copley	0
+Patience Cleveland   2004-01-01 1931-01-01    actress	Thomas Paine  4 2    2004-11-26  2004-01-01	0
+Margaret Armen   2003-01-01 1921-01-01    writer	Margaret Avery	0
+Hanns Lothar   1967-01-01 1929-01-01    actor	Der Sekret?r       1967-06-01  1967-01-01 29 Documentary	0
+Okhwan's Mission Impossible       2016-01-01 Adventure,Biography,Documentary  68	The Documentary  11 5    1997-01-03  1997-01-01	0
+Colin Fox    1938-01-01    actor,soundtrack	Shockers:  Parent's Night       2000-01-01  2000-01-01 48 Thriller	0
+Frederic H. Mayerson        producer,miscellaneous	Clayton H. Baker	0
+Opening Night  10 4    2004-01-01 Comedy  59	Buffet's the Way   1 1    2004-10-02  2004-01-01	0
+Sniper: Part 1  8 4    1996-01-01 Crime,Drama,Mystery	For God and Country (2)  12 4    1996-02-09  1996-01-01	0
+Rudy Bond   1982-01-01 1912-01-01    actor	Bend Sinister       1970-01-07  1970-01-01  Drama	0
+John Doucette   1994-01-01 1921-01-01    actor,soundtrack	Episode 1  1 1    1994-01-17  1994-01-01	0
+Ha Na Park        actress	Na Young-seok	0
+John Hodiak   1955-01-01 1914-01-01    actor	The Refinement of Ab  21 2    1955-01-23  1955-01-01	0
+Jack Natteford   1970-01-01 1894-01-01    writer,script_department,editor	Jack English	0
+Suruga monk? sonoichi  6 1    2009-01-01 Action,Animation,Comedy  24	Roger Monk	0
+Mrs. Minton  17 7    1960-01-01 Drama  30	The Best Season  25 7    1960-04-17  1960-01-01	0
+Herbert Prikopa   2015-01-01 1935-01-01    actor,writer	Other Lives  5 2    2015-07-19  2015-01-01	0
+Ray Smith   1991-01-01 1936-01-01    actor	Ray De-Haan	0
+Thomas Mitchell   1962-01-01 1892-01-01    actor,writer,soundtrack	Tambu  13 1    1962-05-15  1962-01-01	0
+Case Book  27 2    1955-01-01 Drama  30	Case Book  27 2    1955-03-06  1955-01-01	1
+Judson Pratt   2002-01-01 1916-01-01    actor	Too Many Clients (1)  9 2    2002-06-02  2002-01-01	0
+Nicholas Gecks    1952-01-01    actor,writer	Nicholas Ofczarek	0
+Charles S. Dubin   2011-01-01 1919-01-01    director,producer,actor	Palestinian Chicken  3 8    2011-07-24  2011-01-01	0
+Thrill of the Kill  4 4    1995-01-01 Crime,Drama,Mystery	Thrill of the Kill  4 4    1995-11-10  1995-01-01	1
+Pat Harrison        production_manager,actor,location_management	88mm Productions	0
+Plumber  8 2    2006-01-01 Reality-TV  43	?Viva los Muertos!  11 2    2006-10-01  2006-01-01	0
+James Gregory   2002-01-01 1911-01-01    actor,soundtrack,producer	Before I Die  11 2    2002-06-16  2002-01-01	0
+Donna Jo Boyce   2000-01-01 1938-01-01    actress	Spanish on the Fly  6 1    2000-08-03  2000-01-01	0
+Ruth Brady   1997-01-01 1920-01-01    actress	All is Bright  8 6    1997-12-12  1997-01-01	0
+Competitive Spirit  5 3    1999-01-01 Animation,Comedy,Fantasy  21	Episode 5  5 2    1999-02-07  1999-01-01	0
+Joanna Moore   1997-01-01 1934-01-01    actress,soundtrack	Birthday  4 6    1997-11-07  1997-01-01	0
+Bohus Z?horsk?   1980-01-01 1906-01-01    actor	Episode 2  2 1    1980-05-08  1980-01-01	0
+Nestor Paiva   1966-01-01 1905-01-01    actor,soundtrack	?????????  5 1    2008-08-01  2008-01-01	0
+Kevin Hooks    1958-01-01    director,producer,actor	Kevin Spacey	0
+Stephen Lawrence        editor,editorial_department,production_manager	Thunderclap Productions	0
+Davis Roberts   1993-01-01 1917-01-01    actor	Son of a Gun  3 1    1993-02-10  1993-01-01	0
+Barbara Eden    1931-01-01    actress,soundtrack,producer	Barbara Kopple	0
+Brigitte Lin    1954-01-01    actress	Big Little Lie  19 1    1954-01-24  1954-01-01	0
+Miguel Martinez-Joffre        animation_department,director,art_department	Robin Hood       1973-11-08  1973-01-01 83 Animation	0
+Krazee-Eyez Killa  8 3    2002-01-01 Comedy  30	Krazee-Eyez Killa  8 3    2002-11-03  2002-01-01	1
+Gisela Mattishent   1980-01-01 1919-01-01    actress	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Max Lamb        miscellaneous,writer	Max Perlich	0
+Kyle Downes    1983-01-01    actor,editorial_department,editor	????? ? ?????????? ????? ????????       1967-02-01  1967-01-01  Drama	0
+Jobs That Bite  16 2    2006-01-01 Reality-TV	Geoffrey Chaucer  4 3    2006-03-16  2006-01-01	0
+Dead End  13 3    1995-01-01 Crime,Drama,Mystery	The Old and the Dead  16 3    1995-03-03  1995-01-01	0
+Erik van Zuylen    1943-01-01    director,writer,actor	The Mail Van Murder  11 5    1958-01-12  1958-01-01	0
+Bruce Wendell    1914-01-01    actor	Bruce Paltrow	0
+Daniel Grao    1976-01-01    actor	Daniel Grao	1
+Matthew McConaughey    1969-01-01    actor,producer,soundtrack	????? ? ?????????? ????? ????????       1967-02-01  1967-01-01  Drama	0
+The Beauty Contest  26 1    1961-01-01 Adventure,Drama,Family  30	Grandpa  24 1    1961-02-26  1961-01-01	0
+David Klar        actor	David Bryant	0
+Captain Huckabee's Beard  7 1    1962-01-01 Adventure	The Scavenger  8 1    1962-11-19  1962-01-01	0
+A Matter of Pride  4 1    1960-01-01 Adventure,Drama,Family  30	Episode 4  4 1    2018-11-30  2018-01-01	0
+Game Over  1 2    1994-01-01 Animation,Comedy,Fantasy  21	The Avenging Phantom/Myth Conceptions  3 2    1994-09-24  1994-01-01	0
+Derrik Lewis    1941-01-01    actor	M.E., Myself and I  5 5    1996-11-01  1996-01-01	0
+R. Wright Campbell   2000-01-01 1927-01-01    writer,actor	Roger Wright	0
+Johnny Pool	Johnny Depp	0
+James Urbaniak    1963-01-01    actor,writer,producer	To Catch the Kaiser  22 1    1963-03-11  1963-01-01	0
+Linda  4 8    1960-01-01 Drama  30	National Velvet    2 58  1960-09-18 1962-04-02 1960-01-01 30 Drama US	0
+Episode #1.6  6 1    1971-01-01 Drama	Episode 6  6 1    2018-04-02  2018-01-01	0
+Linda Bennett    1946-01-01    actress,soundtrack	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+Steven Clarke        director,producer,writer	Stuart Clark	0
+Dirtiest Animals  14 1    2005-01-01 Reality-TV	Dirtiest Animals  17 1    2005-12-13  2005-01-01	0
+Forbidden Island  5 1    1962-01-01 Adventure	The Mob Riders  5 1    1962-10-29  1962-01-01	0
+Philip Akin    1950-01-01    actor,miscellaneous	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+The Good Killing  16 2    1961-01-01 Adventure  60	The Experiment  12 2    1961-12-11  1961-01-01	0
+Lloyd Ahern Sr.   1983-01-01 1905-01-01    cinematographer,camera_department	Three Dummies  1 3    2016-01-01  2016-01-01	0
+Whitney Blake   2002-01-01 1926-01-01    writer,actress,director	Motherhunt (2)  7 2    2002-05-19  2002-01-01	0
+AAMCO  7 1    2000-01-01 Comedy  27	Curb Your Enthusiasm    9 90  2000-10-15 2017-12-03 2000-01-01 30 Comedy US	0
+Nothing Personal  18 3    1995-01-01 Crime,Drama,Mystery	In Search of Crimes Past  17 3    1995-04-14  1995-01-01	0
+Tommy Kirk    1941-01-01    actor,soundtrack	The Prize  16 1    1961-01-01  1961-01-01	0
+Martha's Beau  16 2    1962-01-01 Adventure,Drama,Family  30	Vivre Sa Vie       1962-08-28  1962-01-01 84 Drama	0
+The 20-Cent Tip  6 6    1958-01-01 Drama  30	The Happy Widow  10 6    1958-12-07  1958-01-01	0
+Lee Strosnider   2013-01-01 1931-01-01    sound_department,cinematographer,editor	Episode 6  6 3    2013-05-08  2013-01-01	0
+Geoffrey Chaucer  4 3    2006-01-01 Biography,Comedy,Documentary	Plumber  5 2    2006-03-14  2006-01-01	0
+Weaver Levy   2018-01-01 1925-01-01    actor	Shake It Off  5 3    2018-10-06  2018-01-01	0
+Mary, Joseph and Larry  9 3    2002-01-01 Comedy  31	Philip Joseph	0
+Stanley Baker   1976-01-01 1928-01-01    actor,producer	????? ? ?????????? ????? ????????       1967-02-01  1967-01-01  Drama	0
+The Doll  7 2    2001-01-01 Comedy  30	Trick or Treat  3 2    2001-10-07  2001-01-01	0
+Jimmy McGovern    1949-01-01    writer,producer,miscellaneous	Jimmy McGovern	1
+Shepperd Strudwick   1983-01-01 1907-01-01    actor,miscellaneous	Shockers:  Parent's Night       2000-01-01  2000-01-01 48 Thriller	0
+Operation Peter Pan: Flying Back to Cuba       2011-01-01 Documentary  57	Arctic With Bruce Parry    1 5  2011-01-02 2011-02-06 2011-01-01 60 Documentary GB	0
+Otto Zelenka   2013-01-01 1931-01-01    writer,actor	Chapter 8  8 1    2013-02-01  2013-01-01	0
+Jonathan Hale   1966-01-01 1891-01-01    actor	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Rupert Everett    1959-01-01    actor,soundtrack,producer	Sister Ann  15 6    1959-01-11  1959-01-01	0
+Running with the Bulls  4 9    2017-01-01 Comedy  32	Running with the Bulls  4 9    2017-10-22  2017-01-01	1
+Folge 6  6 1    1972-01-01 Comedy,War	Episode 6  6 1    2015-07-21  2015-01-01	0
+Police Story       1985-01-01 Action,Comedy,Crime  100	Iwan Rheon     1985-05-13	0
+Pig Farmer  3 1    2005-01-01 Reality-TV  43	The Award  6 1    2005-04-05  2005-01-01	0
+Mikhail Maklyarsky   1978-01-01 1909-01-01    writer	Hexagon       1994-01-01  1994-01-01 60	0
+Bad Medicine  4 5    1996-01-01 Crime,Drama,Mystery	Bad Medicine  4 5    1996-10-25  1996-01-01	1
+Alex Nicol   2001-01-01 1916-01-01    actor,director,producer	Over My Dead Body (1)  11 1    2001-07-08  2001-01-01	0
+True Detective       2014-01-01 Crime,Drama,Mystery  55	Girls Night In  2 1    2014-01-14  2014-01-01	0
+Cousin Eunice  13 1    1962-01-01 Drama,Sport,Western	Cousin Eunice  13 1    1962-12-24  1962-01-01	1
+Cvrcek a stroj  1 1    1978-01-01 Animation,Family  5	?????????  5 1    2008-08-01  2008-01-01	0
+Marc Alaimo    1942-01-01    actor	Three Dummies  1 3    2016-01-01  2016-01-01	0
+The Wanderer  10 1    1962-01-01 Drama,Sport,Western  60	The Taming of Andrew  8 1    1962-04-10  1962-01-01	0
+Jim Rogers    1942-01-01	Sally Rogers	0
+Big Brother        camera_department,cinematographer	Brotherly Love  2 7    1998-10-16  1998-01-01	0
+The Acupuncturist  6 2    2001-01-01 Comedy  30	A Nero Wolfe Mystery    2 28  2001-04-22 2002-08-18 2001-01-01 60  Comedy US	0
+Marika Carlsson    1973-01-01    actress	Blockhouse Breakdown  6 1    1973-11-08  1973-01-01	0
+Dana Ivey    1941-01-01    actress,soundtrack	Jeremy Podeswa     1962-01-01	0
+Roll of Thunder  38 1    1962-01-01 Adventure	The Spaniard  32 1    1962-09-25  1962-01-01	0
+T Bone Burnett    1948-01-01    soundtrack,music_department,composer	T Bone Burnett	0
+Fritz Wepper    1941-01-01    actor,soundtrack	Blizzard  6 5    1957-12-01  1957-01-01	0
+Josef Shaftel   1996-01-01 1919-01-01    producer,writer,music_department	The Bandit       1996-11-29  1996-01-01 121 Crime	0
+A Dollar's Worth  1 5    1957-01-01 Drama  30	No Return  6 1    1957-10-31  1957-01-01	0
+Royal Partners: Part 2  34 4    1957-01-01 Drama  30	Royal Partners: Part 1  33 4    1957-05-19  1957-01-01	0
+Gil Filar    1986-01-01    actor	Porno Gil  3 1    2000-10-29  2000-01-01	0
+Henri Virlojeux   1995-01-01 1924-01-01    actor,miscellaneous,soundtrack	Episode 11  11 1    1995-06-19  1995-01-01	0
+Richard Eyer    1945-01-01    actor,soundtrack	Richard Register	0
+Dennis Castle   1993-01-01 1914-01-01    actor,writer,script_department	Nature  2 1    1993-09-25  1993-01-01	0
+Peter Forster   1982-01-01 1920-01-01    actor	Peter Francis	0
+The Tramp  6 2    1961-01-01 Adventure,Drama,Family  30	The Tramp  6 2    1961-10-23  1961-01-01	1
+Hostage: Part 2  2 5    1996-01-01 Crime,Drama,Mystery	[17] Karen Bee, Part 2  2 2    2012-01-15  2012-01-01	0
+The Happy Widow  10 6    1958-01-01 Drama  30	The Demon and Mrs. Devon  10 5    1958-01-05  1958-01-01	0
+Something About Love  12 2    1954-01-01 Drama  30	Something About Love  12 2    1954-11-21  1954-01-01	1
+All Is Bright  8 6    1997-01-01 Crime,Drama,Mystery	Wu's on First?  15 5    1997-02-07  1997-01-01	0
+James Urbaniak    1963-01-01    actor,writer,producer	Episode 2  2 1    1963-07-13  1963-01-01	0
+Dwayne Hickman    1934-01-01    actor,soundtrack,director	Jeremy Podeswa     1962-01-01	0
+Turkey Farmer  4 2    2006-01-01 Reality-TV  43	Geoffrey Chaucer  4 3    2006-03-16  2006-01-01	0
+Michael Baseleon   1986-01-01 1925-01-01    actor	Michael Wearing	0
+Claude Akins   1994-01-01 1926-01-01    actor	All Through the House  8 3    1994-12-16  1994-01-01	0
+Ami Canaan Mann    1969-01-01    director,writer,soundtrack	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Ann Marie Sisco        editorial_department,editor,miscellaneous	Ferreze Ann Balquerin	0
+Extreme Archaeology       2004-01-01 Documentary  50	Mel's Offer  1 4    2004-01-04  2004-01-01	0
+Vladimir Ushakov   2011-01-01 1920-01-01    actor	Vladimir Ushakov	1
+James Congdon    1929-01-01    actor	James G. Stewart	0
+Rafail Perelshteyn   1978-01-01 1909-01-01    assistant_director,director,producer	Rafail Perelstein	0
+Roy Webb   1982-01-01 1888-01-01    composer,music_department,soundtrack	Roy Webb	1
+Folge 5  5 1    1972-01-01 Comedy,War	Episode 5  5 1    2009-01-19  2009-01-01	0
+James Philbrook   1982-01-01 1924-01-01    actor	James Foley	0
+Jean-Loup Dabadie   2020-01-01 1938-01-01    writer,soundtrack,actor	Jean-Loup Dabadie	1
+Episode #4.6  6 4    2014-01-01 Crime,Drama,Mystery  46	Thailand  4 1    2014-09-15  2014-01-01	0
+Henry Slate   1996-01-01 1910-01-01    actor,soundtrack	Wednesday  2 1    1996-05-05  1996-01-01	0
+John Newland   2000-01-01 1917-01-01    director,actor,producer	Ted and Mary  2 1    2000-10-22  2000-01-01	0
+Aaron Kaplan    1974-01-01    composer,music_department,soundtrack	Aaron Marquis	0
+James Parnell   1961-01-01 1923-01-01    actor	The Colt  19 1    1961-01-22  1961-01-01	0
+The Count of Ten  25 1    1954-01-01 Drama  30	The Enchanted Schoolteacher  31 1    1954-04-25  1954-01-01	0
+Herschel Burke Gilbert   2003-01-01 1918-01-01    music_department,composer,soundtrack	Episode 48  48 1    2003-04-01  2003-01-01	0
+Aida Rodgers        producer,production_manager,assistant_director	Wallace Productions	0
+Hannu Kahakorpi    1946-01-01    producer,actor,director	????? ? ?????????? ????? ????????       1967-02-01  1967-01-01  Drama	0
+Harry Bartell   2004-01-01 1913-01-01    actor,soundtrack	Careers in Science  2 1    2004-08-14  2004-01-01	0
+John Meredyth Lucas   2002-01-01 1919-01-01    producer,director,writer	The Nanny from Hell  4 3    2002-10-06  2002-01-01	0
+Richard Rijnvos        composer	Richard Donner	0
+The Swindle  27 1    1961-01-01 Adventure,Drama,Family  30	13 Donner Street  27 8    1961-04-30  1961-01-01	0
+David Hemblen   2020-01-01 1941-01-01    actor	David Hemmings	0
+Tom Clegg   2016-01-01 1934-01-01    director,camera_department,writer	Killing Me Softly  2 3    2016-01-16  2016-01-01	0
+Yuka Nanri    1984-01-01    actress,soundtrack,music_department	Wordsworth 1770-1850  10 1    1984-10-28  1984-01-01	0
+The Golden Cord  18 8    1961-01-01 Drama  30	The Golden Cord  18 8    1961-02-12  1961-01-01	1
+Paulette Goddard   1990-01-01 1910-01-01    actress,soundtrack,producer	Mark Goddard	0
+Natasha    1976-01-01    actress	Natasha	1
+William Forrest   1989-01-01 1902-01-01    actor	Landscape with a Woman       1989-07-25  1989-01-01 75 Drama	0
+The Happy Widow  10 6    1958-01-01 Drama  30	The Happy Widow  10 6    1958-12-07  1958-01-01	1
+La Famiglia  1 7    1998-01-01 Crime,Drama,Mystery	La Famiglia  1 7    1998-09-25  1998-01-01	1
+The Works, in Wax  5 1    1993-01-01 Animation,Comedy,Fantasy  21	Fare Tonight  9 1    1993-11-13  1993-01-01	0
+Paulo C?sar Quevedo    1975-01-01    actor	C-E– CELEBRITY S-U– SUITE  6 3    2018-11-16  2018-01-01	0
+Elaine Stritch   2014-01-01 1925-01-01    actress,music_department,soundtrack	Exposed  5 1    2014-02-11  2014-01-01	0
+Jim Thomas        writer,producer,location_management	Anish M Thomas	0
+A Mind of Their Own  32 4    1957-01-01 Drama  30	Rummage Sale  28 4    1957-04-14  1957-01-01	0
+Episode #1.12  12 1    1971-01-01 Drama	Episode 12  12 1    2019-03-03  2019-01-01	0
+Autofocus  3 4    1995-01-01 Crime,Drama,Mystery	Nothing Personal  18 3    1995-04-21  1995-01-01	0
+Aleksei Smirnov   1979-01-01 1920-01-01    actor	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+The Tramp  6 2    1961-01-01 Adventure,Drama,Family  30	The Fall  4 2    1961-10-09  1961-01-01	0
+Harry Keller   1987-01-01 1913-01-01    director,editor,producer	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+William Forrest   1989-01-01 1902-01-01    actor	William Pettigrew	0
+Edwin Sherin   2017-01-01 1930-01-01    producer,director,miscellaneous	Getting Naked  2 4    2017-01-17  2017-01-01	0
+Walter Wilz   1983-01-01 1937-01-01    actor	Episode 2  2 1    1983-03-03  1983-01-01	0
+Anish M. Thomas        producer	Terry-Thomas	0
+Toshimasa Suzuki        director,art_department,assistant_director	Ryouta Suzuki	0
+Ben Johnson   1996-01-01 1918-01-01    actor,stunts,miscellaneous	Control  9 5    1996-12-06  1996-01-01	0
+Herbert Ross   2001-01-01 1927-01-01    director,miscellaneous,producer	The Thong  5 2    2001-10-21  2001-01-01	0
+Ten Men and a Girl  8 7    1959-01-01 Drama  30	The Penthouse  11 7    1959-12-06  1959-01-01	0
+Lionello Santi   1995-01-01 1918-01-01    producer,miscellaneous	Episode 5  5 1    1995-04-24  1995-01-01	0
+Emma Tate    1971-01-01    actress,miscellaneous	Episode 7  7 1    1971-10-24  1971-01-01	0
+Reginald Denny   1967-01-01 1891-01-01    actor,writer,soundtrack	The Prize  16 1    1961-01-01  1961-01-01	0
+Griff Barnett   1958-01-01 1884-01-01    actor	Alison Barnett	0
+Robert Brubaker   2010-01-01 1916-01-01    actor	Princess  13 2    2010-02-27  2010-01-01	0
+Ricky Koole    1972-01-01    actress	Episode 7  7 1    1972-02-24  1972-01-01	0
+Wine Cave Digger  5 3    2007-01-01 Reality-TV  43	Episode 43  43 1    2003-03-21  2003-01-01	0
+Charlie Chaplin  2 3    2006-01-01 Biography,Comedy,Documentary	Hate Floats  2 2    2006-07-02  2006-01-01	0
+Out of Control  5 6    1958-01-01 Drama  30	Strange Money  11 6    1958-12-14  1958-01-01	0
+John Hart   2009-01-01 1917-01-01    actor,sound_department,producer	The Black Swan  7 7    2009-11-01  2009-01-01	0
+Betty Lou Gerson   1999-01-01 1914-01-01    actress	Junior  25 1    1999-08-07  1999-01-01	0
+Bruce Pittman    1950-01-01    director,producer,writer	A Ticket for May  18 3    1956-01-01  1956-01-01	0
+The Countess  31 4    1957-01-01 Drama  30	Legacy  29 4    1957-04-21  1957-01-01	0
+Richard Binsley        actor,soundtrack	Richard Glass	0
+Herbert Reinecker   2007-01-01 1914-01-01    writer	Meet the Blacks  1 6    2007-09-09  2007-01-01	0
+Not in Our Stars  31 8    1961-01-01 Drama  30	Letter to Loretta    8 258  1953-09-20 1961-06-04 1953-01-01 30, 25 Drama US	0
+John Milton Kennedy   2006-01-01 1912-01-01    actor	Milton 1608-1674  7 1    1984-06-13  1984-01-01	0
+The Golden Cord  18 8    1961-01-01 Drama  30	Enter at Your Own Risk  14 8    1961-01-08  1961-01-01	0
+Cameron Blake        writer	Robert Blake  1 1    2016-09-10  2016-01-01	0
+Gordon Michael Woolvett    1970-01-01    actor,director,writer	Gordon Michael Woolvett	1
+Nina Wilcox        actress	Nina Proll	0
+Yaphet Kotto    1939-01-01    actor,writer,director	Early Twentieth Century 1914-1939  15 1    1984-12-02  1984-01-01	0
+Mikhail Gluzskiy   2001-01-01 1918-01-01    actor	Mikhail Gluzskiy	1
+Peter Jones    1941-01-01    producer,director,writer	Yvonne Jones	0
+Stephen A. Hicks        editor	Stephen Dillane     1956-11-30	0
+Isabelita       1940-01-01 Comedy  79	Thondimuthalum Driksakshiyum       2017-06-30  2017-01-01 136 Comedy	0
+Eric Viellard        actor	Eric Algren	0
+Candy Candido   1999-01-01 1913-01-01    actor,soundtrack,music_department	Junior  25 1    1999-08-07  1999-01-01	0
+Ricardo Montalban   2009-01-01 1920-01-01    actor,soundtrack,director	Episode 6  6 1    2009-01-20  2009-01-01	0
+Stephen Bekassy   1995-01-01 1907-01-01    actor	Autofocus  3 4    1995-11-03  1995-01-01	0
+The Bambara Bust  8 1    1973-01-01 Crime,Drama  60	Frame-Up  7 1    1973-11-15  1973-01-01	0
+The Night of the Dead Living  9 1    1993-01-01 Crime,Drama,Mystery	Gorilla's Paw  10 1    1993-11-20  1993-01-01	0
+Roy Webb   1982-01-01 1888-01-01    composer,music_department,soundtrack	Webb of Fear  20 1    1963-02-18  1963-01-01	0
+Francesc Orella    1957-01-01    actor,director,writer	A Mind of Their Own  32 4    1957-05-12  1957-01-01	0
+George Bradshaw   1973-01-01 1909-01-01    writer	Richard Bradshaw	0
+Roger Shearman   1987-01-01 1906-01-01    camera_department,cinematographer,visual_effects	Roger Miller	0
+Wanda Sykes    1964-01-01    actress,producer,writer	The Prize  16 1    1961-01-01  1961-01-01	0
+Carleton Carpenter    1926-01-01    actor,soundtrack,music_department	Gackt Live Tour 2000 MARS ~Visitor from the Sky: La r?miniscence~       2000-10-04  2000-01-01 84 Music	0
+Dave Ingham        writer,production_manager,miscellaneous	NW Productions Services	0
+Ivana Kac?rkov?    1945-01-01    editor,producer,miscellaneous	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+Nina Wadia    1968-01-01    actress,writer,producer	Nina Paley	0
+Lyubomir Yordanov        production_designer	Atlantic Productions           GB	0
+The Bracelet  4 1    2000-01-01 Comedy  28	The Bracelet  4 1    2000-11-05  2000-01-01	1
+Delroy Brown        actor,producer	Brown Eyed Boy	0
+The Serpent in the Garden  26 2    1961-01-01 Adventure  49	The Elopement  5 2    1961-10-16  1961-01-01	0
+The Test  19 2    1962-01-01 Adventure,Drama,Family  30	National Velvet    2 58  1960-09-18 1962-04-02 1960-01-01 30 Drama US	0
+Russ Mayberry   2012-01-01 1925-01-01    director,producer,miscellaneous	.357 Magnum  2 1    2012-04-12  2012-01-01	0
+Isle of Eden  19 1    1960-01-01 Adventure  49	The Archer's Ring  14 1    1960-01-11  1960-01-01	0
+Bethel Leslie   1999-01-01 1929-01-01    actress,writer	Leslie Dilley	0
+Norma Michaels   2020-01-01 1924-01-01    actress	Michael Kanaan- Shoot To Kill  7 3    2009-08-27  2009-01-01	0
+James Daly   1978-01-01 1918-01-01    actor,soundtrack	James MacDonald	0
+Debbie Sarjeant        producer,production_manager,camera_department	Motown Productions	0
+Chapter 71  6 6    2018-01-01 Drama  57	Episode 6  6 1    2018-04-02  2018-01-01	0
+The Fall  4 2    1961-01-01 Adventure,Drama,Family  30	Unknown  21 2    1961-09-25  1961-01-01	0
+B?st i test      2021-01-01 2017-01-01 Comedy  60	B?st i test    3 20  2017-03-10 2019-04-19 2017-01-01 60 Comedy SE	1
+Hugo Grimaldi   1998-01-01 1912-01-01    miscellaneous,editor,producer	Mercy  16 6    1998-03-20  1998-01-01	0
+Haunted  11 1    1959-01-01 Adventure  60	Lady from South Chicago  4 1    1959-11-02  1959-01-01	0
+My Favorite Monster  19 4    1957-01-01 Drama  30	Queen Nefertiti  18 4    1957-01-06  1957-01-01	0
+Sarah Treem        producer,writer,director	Sarah Bradshaw	0
+Cameron Mitchell   1994-01-01 1918-01-01    actor,soundtrack,director	The Haunted Mine  7 2    1994-10-22  1994-01-01	0
+Derrik Lewis    1941-01-01    actor	Three Dummies  1 3    2016-01-01  2016-01-01	0
+Bill Hess        actor	Bill Cain	0
+Ji-Tu Cumbuka   2017-01-01 1940-01-01    actor	My Family  72 1    2017-10-31  2017-01-01	0
+Francisco Guglielmino        production_designer,set_decorator,art_department	Francisco Algora	0
+Dang Nhat Minh    1938-01-01    director,writer,actor	Minh Chau	0
+Hope Summers   1979-01-01 1902-01-01    actress	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+Budd Lesser   1982-01-01     writer,miscellaneous	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Craig Anton    1962-01-01    actor,writer,producer	Anton Leader	0
+Little Monster, Tall Tales  15 7    1960-01-01 Drama  30	Little Monster, Tall Tales  15 7    1960-01-10  1960-01-01	1
+Ed Wittstein   2011-01-01 1929-01-01    production_designer,art_department,art_director	Termite Researcher  9 7    2011-03-01  2011-01-01	0
+Rafail Perelshteyn   1978-01-01 1909-01-01    assistant_director,director,producer	Jeremy Podeswa     1962-01-01	0
+Dominic Zamprogna    1979-01-01    actor,producer	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+Gene O'Donnell   1992-01-01 1911-01-01    actor	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Peter Medak    1937-01-01    director,producer,assistant_director	Peter Gerety	0
+Wallace Bosco   1973-01-01 1880-01-01    actor,writer,producer	Stakeout  4 1    1973-10-25  1973-01-01	0
+Barbecue  11 1    1960-01-01 Adventure,Drama,Family  30	The Seducer  8 8    1960-11-06  1960-01-01	0
+Pauli Sipil?inen    1940-01-01    cinematographer,camera_department,director	Three Dummies  1 3    2016-01-01  2016-01-01	0
+Derek Rogers        cinematographer,camera_department,director	Derek Cecil	0
+Frank Kumagai   1979-01-01 1919-01-01    actor	Frank Cottrell Boyce	0
+Chapter 35  9 3    2015-01-01 Drama  52	Chapter 28  2 3    2015-02-27  2015-01-01	0
+Blumen f?r Zimmer 19  4 3    1965-01-01 Drama  60	DEFA-Studio f?r Dokumentarfilme	0
+Gerard Butler    1969-01-01    actor,producer,soundtrack	Joanne Shortt Butler	0
+Scott Forbes   1997-01-01 1920-01-01    actor,writer	Michelle Forbes	0
+Taborah Johnson    1953-01-01    actress,soundtrack	Letter to Loretta: The One That Got Away  7 1    1953-11-01  1953-01-01	0
+Lee Aaker    1943-01-01    actor,soundtrack	Lee Tailor	0
+Hywel Bennett   2017-01-01 1944-01-01    actor,soundtrack	Monty Rides Again  73 1    2017-11-01  2017-01-01	0
+Marion Ross    1928-01-01    actress,soundtrack	John Ross Bowie	0
+Once Around the Circuit  3 2    1960-01-01 Adventure  49	Once Around the Circuit  3 2    1960-10-17  1960-01-01	1
+Hilly Hicks    1950-01-01    actor,director	M.E., Myself and I  5 5    1996-11-01  1996-01-01	0
+Tim Hunter    1947-01-01    director,producer,writer	Tim Pastore	0
+Poo Pot Maker  2 3    2007-01-01 Reality-TV  44	Wine Maker  7 3    2007-03-06  2007-01-01	0
+Jeremy Podeswa    1962-01-01    director,writer,miscellaneous	Jeremy Northam	0
+David Finley        miscellaneous,writer,assistant_director	David Milch	0
+J.D. Cannon   2005-01-01 1922-01-01    actor	The Seder  7 5    2005-11-13  2005-01-01	0
+A Nero Wolfe Mystery      2002-01-01 2001-01-01 Action,Drama,Mystery  46	Disguise for Murder  8 1    2001-06-17  2001-01-01	0
+Willem Breuker   2010-01-01 1944-01-01    composer,music_department,actor	Soo Locks Technician  4 6    2010-01-26  2010-01-01	0
+Wolfgang Randel        cinematographer,writer,camera_department	Wolfgang Randel	1
+Mary Jo Randle    1954-01-01    actress	Jo Bok-rae	0
+Barbro 'Babben' Larsson    1956-01-01    actress	His Inheritance  27 3    1956-03-18  1956-01-01	0
+Christopher Kyle        writer	Christopher Hinton	0
+Gaia V?tkov?   2012-01-01 1933-01-01    editor	Dirty Little Bits  8 8    2012-01-31  2012-01-01	0
+John Close   1963-01-01 1921-01-01    actor,soundtrack	Image of Glory  18 1    1963-02-04  1963-01-01	0
+Carlton E. Morse   1993-01-01 1901-01-01    writer,miscellaneous,director	Gorilla's Paw  10 1    1993-11-20  1993-01-01	0
+Yevgeniya Abdirkina        editor,assistant_director	Yevgeniya Abdirkina	1
+Ivan Andonov   2011-01-01 1934-01-01    actor,director,writer	Ivan Andonov	1
+Adventures in Paradise      1962-01-01 1959-01-01 Adventure  60	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Joanna Moore   1997-01-01 1934-01-01    actress,soundtrack	Double Blind  18 5    1997-04-11  1997-01-01	0
+Jacques Tourneur   1977-01-01 1904-01-01    director,assistant_director,editor	Jacques Rey	0
+Byron Morrow   2006-01-01 1911-01-01    actor	Monkey Caretaker  21 2    2006-08-29  2006-01-01	0
+Dyan Cannon    1937-01-01    actress,director,writer	?????????  5 1    2008-08-01  2008-01-01	0
+Anthony Hopkins    1937-01-01    actor,soundtrack,composer	Hexagon       1994-01-01  1994-01-01 60	0
+Oh, My Aching Heart  33 1    1954-01-01 Drama  30	?????????  33 1	0
+Michael Jaffe        producer,writer,director	Michael Kelly	0
+Cheese Maker  9 1    2005-01-01 Reality-TV  44	Fat  4 1    2005-03-22  2005-01-01	0
+Finding Farideh       2018-01-01 Documentary  88	Finding Farideh       2018-11-13  2018-01-01 86 Documentary	1
+Elaine Stritch   2014-01-01 1925-01-01    actress,music_department,soundtrack	And Then There Were Two  8 1    2014-12-23  2014-01-01	0
+Emma Kennedy    1967-01-01    actress,writer	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Howard Morris   2005-01-01 1919-01-01    actor,miscellaneous,director	Micro-Algae Man  12 1    2005-11-01  2005-01-01	0
+Interior Decorator  5 1    2000-01-01 Comedy  29	Brittle Bullet  5 1    2000-04-26  2000-01-01	0
+S.S. Schweitzer   2006-01-01 1925-01-01    writer,miscellaneous,producer	Alligator Farmer  3 2    2006-01-24  2006-01-01	0
+Thrill of the Kill  4 4    1995-01-01 Crime,Drama,Mystery	CIA: FAMILIES OF CRIME - Dockers & Death  2 4    2010-11-16  2010-01-01	0
+Frederick Herrick        actor	The Search for Robert Herrick  35 1    1962-10-16  1962-01-01	0
+Josef Fr?hlich    1933-01-01    actor	Lira Films           FR	0
+Leonardo DiCaprio    1974-01-01    actor,producer,writer	Friends of Danny Beecher  17 1    1974-03-29  1974-01-01	0
+John Archer   1999-01-01 1915-01-01    actor	All Booked Up  9 3    1999-11-04  1999-01-01	0
+Bobby Clark    1944-01-01    actor	Bobby Manila	0
+Jean-Marc Thibault   2017-01-01 1923-01-01    actor,soundtrack,writer	A Voice in the Dark  1 1    2017-01-14  2017-01-01	0
+James McCallion   1991-01-01 1918-01-01    actor	James Urbaniak	0
+Sweet Home Sextuplets       2018-01-01 Drama,Family,Reality-TV  60	Ov?deo TV S.A.	0
+Hobart Donavan   1976-01-01 1905-01-01    writer	How Green Was My Valley    1 6  1975-12-29 1976-02-02 1975-01-01 50 Drama GB	0
+Hello Goodbye  28 1    2016-01-01 Animation,Comedy,Family	Animal Pals  1 1    2016-06-20  2016-01-01	0
+Barry Sullivan   1994-01-01 1912-01-01    actor,director,soundtrack	The Weeping Woman  5 2    1994-10-08  1994-01-01	0
+Axel von Ambesser   1988-01-01 1910-01-01    actor,director,writer	Episode 1  1 1    1988-10-02  1988-01-01	0
+Ken Ard    1960-01-01    actor	Judith  17 1    1960-02-01  1960-01-01	0
+The Milkman  12 1    1960-01-01 Adventure,Drama,Family  30	Adventures of Mowgli: Akela's Last Hunt       1969-01-01  1969-01-01 20 Adventure	0
+Elaine Stritch   2014-01-01 1925-01-01    actress,music_department,soundtrack	Girls Night In  2 1    2014-01-14  2014-01-01	0
+Kurt Kasznar   1979-01-01 1913-01-01    actor,soundtrack	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Pepa Nikolova   2006-01-01 1946-01-01    actress	Monkey Caretaker  16 2    2006-08-29  2006-01-01	0
+Jir? Schmitzer    1949-01-01    actor,soundtrack	Alois Jir?sek	0
+Diane Baker    1938-01-01    actress,producer,production_manager	Filmpark Production           SK	0
+Too Many Clients: Part 2  10 2    2002-01-01 Action,Drama,Mystery	Before I Die  11 2    2002-06-16  2002-01-01	0
+Lawrence Dobkin   2002-01-01 1919-01-01    actor,director,writer	The Terrorist Attack  5 3    2002-10-13  2002-01-01	0
+Larry Kerr   1968-01-01 1912-01-01    actor	Larry David	0
+Gustav Fr?hlich   1987-01-01 1902-01-01    actor,director,writer	Gustav Fr?hlich	1
+James Patterson   1972-01-01 1932-01-01    actor	James Moriana	0
+The Trial of Adam Troy  11 3    1961-01-01 Adventure  60	Appointment at Tara-Bi  1 3    1961-10-01  1961-01-01	0
+Enemy Unknown  8 1    1957-01-01 Adventure  30	The Spear Gun  3 1    1957-10-10  1957-01-01	0
+Episode #1/Episode #2  1 1    1995-01-01 Action,Adventure,Animation  13	Episode 12  12 1    1995-06-19  1995-01-01	0
+Aaron Kaplan    1974-01-01    composer,music_department,soundtrack	Diana!       1971-04-18  1971-01-01 60  Music	0
+Taylor Kitsch    1981-01-01    actor,director,writer	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Teruyo Nogami        script_department,production_manager,miscellaneous	Posh Productions	0
+Jean Gennis        script_department,miscellaneous,writer	Jean-Luc Caron	0
+Neil McCallum   1976-01-01 1929-01-01    actor,producer,writer	Hexagon       1994-01-01  1994-01-01 60	0
+Nicholas Colasanto   1985-01-01 1924-01-01    actor,director,soundtrack	Hexagon       1994-01-01  1994-01-01 60	0
+Wilmut Borell   1997-01-01 1922-01-01    actor	Episode 1  1 1    1997-09-14  1997-01-01	0
+Adrienne Marden   1978-01-01 1909-01-01    actress	How Bugs Bunny Won the West        1978-11-15  1978-01-01 30	0
+The Brooch  1 1    1962-01-01 Adventure	Flight to Freedom  29 1    1962-09-04  1962-01-01	0
+Geoduck Farmer  14 2    2006-01-01 Reality-TV  43	Hoof Cleaner  14 2    2006-08-15  2006-01-01	0
+Alexander May   2008-01-01 1927-01-01    actor,writer,director	Jace Alexander	0
+Vladimir Nabokov   1977-01-01 1899-01-01    writer,actor,soundtrack	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Club Soda and Salt  3 3    2002-01-01 Comedy  30	The Nanny from Hell  4 3    2002-10-06  2002-01-01	0
+Francisco Guglielmino        production_designer,set_decorator,art_department	ARTE France Cin?ma           FR	0
+Pitt Herbert   1989-01-01 1914-01-01    actor	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+Kolyma: Road of Bones (2017       2017-01-01 Documentary  86	The Shucker  9 9    2017-11-26  2017-01-01	0
+Claudette Colbert   1996-01-01 1903-01-01    actress,soundtrack	Prison Riot  3 5    1996-10-18  1996-01-01	0
+Cesare Danova   1992-01-01 1926-01-01    actor	Gekashitsu       1992-02-08  1992-01-01 50 Drama	0
+Roger Til   2002-01-01 1909-01-01    actor	Cop Killer  15 2    2002-08-11  2002-01-01	0
+Lawrence Bayne    1960-01-01    actor	Judith  17 1    1960-02-01  1960-01-01	0
+Romy Schneider   1982-01-01 1938-01-01    actress,soundtrack	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+Parys Mountain  4 1    2004-01-01 Documentary  48	Wandering Bear  8 4    2004-02-29  2004-01-01	0
+Marion Parsonnet   1960-01-01 1905-01-01    writer,producer,director	My Own Master  13 8    1960-12-18  1960-01-01	0
+Scatman Crothers   1986-01-01 1910-01-01    actor,soundtrack	American Pioneers 1855-1910  13 1    1984-11-18  1984-01-01	0
+These Few Years  12 8    1960-01-01 Drama  30	No Margin for Error  9 8    1960-11-13  1960-01-01	0
+Blood Ties: Part 1  1 6    1997-01-01 Crime,Drama,Mystery	The Lakes    2 14  1997-09-14 1999-03-14 1997-01-01 60 Drama GB	0
+Candy Moore    1947-01-01    actress	My Uncle O'Moore  4 3    1955-09-18  1955-01-01	0
+Robert Anderson   1996-01-01 1920-01-01    actor	Sniper (2)  9 4    1996-01-12  1996-01-01	0
+Erik Ekstrand    1979-01-01    actor	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+The Same Coin  12 7    1999-01-01 Crime,Drama,Mystery	Episode 7  7 2    1999-02-21  1999-01-01	0
+Edward Tang    1946-01-01    writer,producer,miscellaneous	Edward Tang	1
+Dennis Castle   1993-01-01 1914-01-01    actor,writer,script_department	Smoke Gets in Your Eyes  8 1    1993-03-24  1993-01-01	0
+Gina Lynn    1974-01-01    actress,director,miscellaneous	Gina Lynn	1
+Ron Rifkin    1939-01-01    actor,miscellaneous	Hexagon       1994-01-01  1994-01-01 60	0
+Glynnis Talken        actress,art_department	ARTE France Cin?ma           FR	0
+Rhys Williams   1969-01-01 1897-01-01    actor,miscellaneous	Rhys Powys	0
+The Outsider  9 2    1961-01-01 Adventure,Drama,Family  30	The Club  10 2    1961-11-20  1961-01-01	0
+Kiss Tomorrow Goodbye  2 3    2019-01-01 Crime,Drama,Mystery  58	THE S-T-A– STAIRCASE  21 3    2019-04-05  2019-01-01	0
+Spear Gun  3 1    1957-01-01 Adventure  30	Falcon's Roost  12 1    1957-12-19  1957-01-01	0
+A Case of Do or Die  14 7    1999-01-01 Crime,Drama,Mystery	Trouble in Store  6 3    1999-10-14  1999-01-01	0
+George Bellak   2002-01-01 1919-01-01    writer,actor,producer	Help Wanted, Male  12 2    2002-06-30  2002-01-01	0
+Geratzite       1958-01-01 Drama  96	Upstairs Inferno       2015-11-01  2015-01-01 96  Documentary	0
+Nancy Evans   1963-01-01 1910-01-01    actress	Tigress by the Tail  30 1    1963-05-06  1963-01-01	0
+Eddy Waller   1977-01-01 1889-01-01    actor	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Gerard Wilson   2008-01-01 1915-01-01    editor,editorial_department,miscellaneous	?????????  2 1    2008-07-29  2008-01-01	0
+Wanted Dead or Alive: Part 1  6 7    1998-01-01 Crime,Drama,Mystery  60	Fallen Heroes (1)  22 6    1998-05-01  1998-01-01	0
+Vladimir Nabokov   1977-01-01 1899-01-01    writer,actor,soundtrack	Vladimir Korotkevich	0
+Michael Hogan        actor	Michael Gans	0
+S?suke Takaoka    1982-01-01    actor	The Prize  16 1    1961-01-01  1961-01-01	0
+Linda Watkins   1976-01-01 1908-01-01    actress,soundtrack	Night Time Story  5 1    1976-01-26  1976-01-01	0
+Lew Gallo   2000-01-01 1928-01-01    producer,actor,writer	Affirmative Action  9 1    2000-12-10  2000-01-01	0
+R.D. Reid   2017-01-01 1944-01-01    actor,director,writer	B?rd Ylvis?ker	0
+Lee Goldberg        producer,writer,miscellaneous	Lee Evans	0
+Peter Jones    1941-01-01    producer,director,writer	Sue Jones-Davies	0
+Rogers Turrentine        writer,director,editor	Roger Wright	0
+The Doorbell Rang  1 1    2001-01-01 Action,Drama,Mystery  93	Door to Death  9 1    2001-06-24  2001-01-01	0
+Hasan Mammadov   2003-01-01 1938-01-01    actor,soundtrack	Episodio 5  5 1    2003-01-14  2003-01-01	0
+Shuntar? Yanagi    1991-01-01    actor	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Don Weis   2000-01-01 1922-01-01    director,miscellaneous,script_department	Interior Decorator  5 1    2000-11-12  2000-01-01	0
+Carlo Tricoli   1966-01-01 1889-01-01    actor	Episode 2  2 4    1966-03-25  1966-01-01	0
+Paul Brinegar   1995-01-01 1917-01-01    actor,soundtrack	Law and Disorder  15 3    1995-02-24  1995-01-01	0
+Beulah R. Stevens        writer	Vladim?r Javorsk?	0
+John London   2002-01-01 1912-01-01    production_manager,producer,miscellaneous	Death of a Doxy (1)  1 2    2002-04-14  2002-01-01	0
+Mahershala Ali    1974-01-01    actor,producer	The Madam  18 1    1974-04-12  1974-01-01	0
+Rainer Penkert   2012-01-01 1921-01-01    actor	Steamy Desire  9 1    2012-05-31  2012-01-01	0
+Simon Oakland   1983-01-01 1915-01-01    actor,soundtrack	Simon Donald	0
+Philip Bourneuf   1979-01-01 1908-01-01    actor	M.E., Myself and I  5 5    1996-11-01  1996-01-01	0
+Uli Edel    1947-01-01    director,writer,producer	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+Rachel McAdams    1978-01-01    actress,soundtrack	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Don Kennedy    1920-01-01    actor	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Michael Radford    1946-01-01    director,writer,actor	Michael Dunleavy	0
+Alois Jir?sek   1930-01-01 1851-01-01    writer	?????????  5 1    2008-08-01  2008-01-01	0
+The Red Dress  6 7    1959-01-01 Drama  30	The Accused  29 6    1959-04-26  1959-01-01	0
+The Heart of a Saturday Night  7 5    1996-01-01 Crime,Drama,Mystery	Scene of the Crime  18 4    1996-04-12  1996-01-01	0
+Lee Pressman        writer,producer,script_department	Lee Do-gyeong	0
+Pat Crowley    1933-01-01    actress,soundtrack	Alex Crowley	0
+The Ida Funkhouser Roadside Memorial  3 6    2007-01-01 Comedy  30	Episode 6  6 1    2007-11-16  2007-01-01	0
+Episode #1.4  4 1    1971-01-01 Drama	Episode 4  4 1    2013-05-20  2013-01-01	0
+Gavin Free    1988-01-01    actor,editor,cinematographer	Three Dummies  1 3    2016-01-01  2016-01-01	0
+Kristen Bone        actress,soundtrack	Bones of Contention  11 7    1999-01-15  1999-01-01	0
+Sharon Elizabeth Doyle        writer,producer	Elizabeth Beckwith	0
+Mike Kellin   1983-01-01 1922-01-01    actor	Mike Mazurki	0
+John Banner   1973-01-01 1910-01-01    actor,soundtrack	The Devil Inside - John Ernest Cribb  8 2    2008-09-25  2008-01-01	0
+Dan Fox        cinematographer,camera_department,director	Dan Fox	1
+James Thomton        writer	James Moriana	0
+Emergency  25 4    1957-01-01 Drama  30	Royal Partners: Part 2  34 4    1957-05-26  1957-01-01	0
+David Mills   2010-01-01 1961-01-01    producer,writer,miscellaneous	Extinction  19 2    2010-05-01  2010-01-01	0
+Bryan Dick    1978-01-01    actor,soundtrack,music_department	Katy Perry: MTV Unplugged       2009-11-13  2009-01-01 43 Music	0
+Giancarlo Esposito    1958-01-01    music_department,actor,producer	The Robber  20 1    1958-03-09  1958-01-01	0
+A Funeral for Max Berlin  13 1    1974-01-01 Crime,Drama  60	Time and Place Unknown (2)  12 1    1974-02-15  1974-01-01	0
+Harald Zusanek   1989-01-01 1922-01-01    writer,director,actor	Harald Zusanek	1
+Frank Wilcox   1974-01-01 1907-01-01    actor,soundtrack	Friends of Danny Beecher  17 1    1974-03-29  1974-01-01	0
+Daniel A. Nathan   1971-01-01 1916-01-01    production_manager,editor,producer	Traitor       1971-10-14  1971-01-01 60  Comedy	0
+Marie Therese Prohaska        writer	Mary Sheila	0
+Robert J. Shaw   1996-01-01 1917-01-01    writer,miscellaneous	I've Got a Secret  11 4    1996-02-02  1996-01-01	0
+Bruce Barbour	Bruce Parry	0
+Frank Silvera   1970-01-01 1914-01-01    actor	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Adam Ellis        actor,miscellaneous,writer	Adam Ellis	1
+Arrears in Science  3 7    2018-01-01 Action,Adventure,Animation  23	The Inamorata Consequence  5 7    2018-09-03  2018-01-01	0
+Fritz Wepper    1941-01-01    actor,soundtrack	The Prize  16 1    1961-01-01  1961-01-01	0
+Ray Chaaya    1982-01-01    actor	The Prize  16 1    1961-01-01  1961-01-01	0
+Joby  23 1    1963-01-01 Drama,Sport,Western	King of the Hill  16 1    1963-01-21  1963-01-01	0
+The Siege of Troy  21 1    1960-01-01 Adventure  60	Caring Sharing Monty  60 1    2017-07-21  2017-01-01	0
+S.P. Balasubrahmanyam   2020-01-01 1946-01-01    music_department,soundtrack,actor	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+Davis Roberts   1993-01-01 1917-01-01    actor	Fare Tonight  9 1    1993-11-13  1993-01-01	0
+F. Murray Abraham    1939-01-01    actor,soundtrack	F. L. V?k    1 13  1971-09-12 1990-03-04 1971-01-01 60 Drama XC	0
+Richard Coogan   2014-01-01 1914-01-01    actor	Morocco  2 1    2014-09-01  2014-01-01	0
+James Coburn   2002-01-01 1928-01-01    actor,producer,director	Help Wanted, Male  12 2    2002-06-30  2002-01-01	0
+Lydia Bosch    1963-01-01    actress,soundtrack	Episode 2  2 1    1963-07-13  1963-01-01	0
+Steve Cochran   1965-01-01 1917-01-01    actor,director,writer	Triumph Over Violence       1965-12-31  1965-01-01 138  War	0
+John McGiver   1975-01-01 1913-01-01    actor,soundtrack	The Last Sacrifice       1975-06-01  1975-01-01 103  Romance	0
+Richard Evans    1935-01-01    actor,director,cinematographer	Richard Ashton	0
+Brooke Bateman	David H. Brooks	0
+A Ticket for May  18 3    1956-01-01 Drama  30	The Challenge  20 3    1956-01-15  1956-01-01	0
+Harry Meyen   1979-01-01 1924-01-01    actor,director,writer	The Prize  16 1    1961-01-01  1961-01-01	0
+Gackt    1973-01-01    actor,soundtrack,composer	Crime Without Victim  3 1    1973-10-18  1973-01-01	0
+The Trial of the Monarch  12 1    2004-01-01 Action,Adventure,Animation  22	Tag Sale – You're It!  10 1    2004-10-09  2004-01-01	0
+The Question  2 4    1956-01-01 Drama  30	Now a Brief Word  6 4    1956-09-29  1956-01-01	0
+Bag m?vs?m?       1985-01-01 Drama  82	SVT Drama	0
+Eric Luke        writer,director,visual_effects	Special Effects Artist  15 3    2007-10-30  2007-01-01	0
+John Close   1963-01-01 1921-01-01    actor,soundtrack	Weapons Man  26 1    1963-04-08  1963-01-01	0
+Chapter 35  9 3    2015-01-01 Drama  52	Chapter 30  4 3    2015-02-27  2015-01-01	0
+Pippa Haywood    1961-01-01    actress	The Perils of Penrose  14 2    1961-01-16  1961-01-01	0
+Markku Maalismaa    1955-01-01    actor	Dateline - Korea  28 2    1955-03-13  1955-01-01	0
+Joan O'Brien    1936-01-01    actress,soundtrack	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Lyubomir Yordanov        production_designer	NOVA Productions	0
+Chip Chinery    1964-01-01    actor,director,writer	Episode 3  3 2    1964-09-24  1964-01-01	0
+Ira Oberberg    1918-01-01    editor,editorial_department	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+Maximilian Schell   2014-01-01 1930-01-01    actor,director,writer	Maximilian Schell	1
+Katy Perry  2 20    2009-01-01 Documentary,Music	Jessica Perry	0
+Bill Parker III	Bunny Parker	0
+The Wise One  28 3    1956-01-01 Drama  30	The Wise One  28 3    1956-03-25  1956-01-01	1
+Fernando Fern?n G?mez   2007-01-01 1921-01-01    actor,writer,director	Billboard Installer  9 3    2007-06-26  2007-01-01	0
+National Velvet       1960-01-01 Adventure,Drama,Family  30	Stone Into Steel       1960-01-02  1960-01-01 36 Documentary	0
+John Simm    1970-01-01    actor,music_department,soundtrack	Music and Revolution  7 1    2012-05-17  2012-01-01	0
+John Milton Kennedy   2006-01-01 1912-01-01    actor	Monkey Caretaker  16 2    2006-08-29  2006-01-01	0
+Mark Stevens   1994-01-01 1916-01-01    actor,director,producer	Episode 3  3 1    1994-01-31  1994-01-01	0
+Irene Tedrow   1995-01-01 1907-01-01    actress	Autofocus  3 4    1995-11-03  1995-01-01	0
+Craig Duncan   1994-01-01 1918-01-01    actor	Episode 2  2 1    1994-01-24  1994-01-01	0
+Erin O'Malley        producer,production_manager,director	Satyajit Ray Productions	0
+Krazee-Eyez Killa  8 3    2002-01-01 Comedy  30	Thondimuthalum Driksakshiyum       2017-06-30  2017-01-01 136 Comedy	0
+Arlene Kieta   2016-01-01 1933-01-01    actress	Gullfoss  2 3    2016-01-08  2016-01-01	0
+A Whale of a Tale  6 2    1960-01-01 Adventure  49	Tale of a Cayuse  26 2    1955-02-27  1955-01-01	0
+Paul Quinn	Paul Pavel	0
+A Nero Wolfe Mystery      2002-01-01 2001-01-01 Action,Drama,Mystery  46	The Shrimp Incident  4 2    2001-10-14  2001-01-01	0
+Lois Hire   2006-01-01 1916-01-01    writer,producer	Rene Descartes  3 3    2006-03-09  2006-01-01	0
+Jerome Cowan   1972-01-01 1897-01-01    actor,soundtrack	Play It Again, Sam       1972-05-04  1972-01-01 85  Romance	0
+Hugo Haas   1968-01-01 1901-01-01    actor,writer,director	Victorians 1837-1901  12 1    1984-11-11  1984-01-01	0
+Rod Steiger   2002-01-01 1925-01-01    actor,soundtrack	Chet's Shirt  1 3    2002-09-15  2002-01-01	0
+Patrick Farrow   2009-01-01 1942-01-01    actor	Patrick Loubert	0
+Deception  19 5    1997-01-01 Crime,Drama,Mystery	The Lakes    2 14  1997-09-14 1999-03-14 1997-01-01 60 Drama GB	0
+Michael Emerson    1954-01-01    actor,soundtrack	It's a Man's Game  11 2    1954-11-14  1954-01-01	0
+Kurt Jaggberg   1999-01-01 1922-01-01    actor,miscellaneous	Junior  25 1    1999-08-07  1999-01-01	0
+Eddy Waller   1977-01-01 1889-01-01    actor	Hexagon       1994-01-01  1994-01-01 60	0
+Terence de Marney   1971-01-01 1908-01-01    actor,writer,soundtrack	Episode 5  5 1    1971-10-10  1971-01-01	0
+A Matter of Pride  6 1    1962-01-01 Drama,Sport,Western  60	Pilot  1 1    1962-10-01  1962-01-01	0
+Robert Duvall    1931-01-01    actor,producer,soundtrack	Robert Florey	0
+Hapless Holiday  30 3    1956-01-01 Drama  30	Song of Rome  21 3    1956-01-22  1956-01-01	0
+John Kemeny   2012-01-01 1925-01-01    producer,editor,director	Episode 5  5 2    2012-04-09  2012-01-01	0
+Mikhail Maklyarsky   1978-01-01 1909-01-01    writer	?????????  5 1    2008-08-01  2008-01-01	0
+Chapter 61  9 5    2017-01-01 Drama  54	Chapter 61  9 5    2017-05-30  2017-01-01	1
+Elizabeth Flournoy   1977-01-01 1886-01-01    actress	Elizabeth Hurley	0
+Double Edge  19 8    1961-01-01 Drama  30	Double Edge  19 8    1961-02-19  1961-01-01	1
+Cal Bolder   2005-01-01 1931-01-01    actor	Ostrich Farmer  8 1    2005-10-04  2005-01-01	0
+B?st i test      2021-01-01 2017-01-01 Comedy  60	Hexagon       1994-01-01  1994-01-01 60	0
+Rod Steiger   2002-01-01 1925-01-01    actor,soundtrack	Too Many Clients (1)  9 2    2002-06-02  2002-01-01	0
+Nina Foch   2008-01-01 1924-01-01    actress,miscellaneous,soundtrack	Prophecy  1 1    2008-11-01  2008-01-01	0
+Kim Hyun-joong    1986-01-01    actor,soundtrack	Airwaves    1 12  1986-01-27  1986-01-01 26, 30  CA	0
+Jorja Curtright   1985-01-01 1923-01-01    actress	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Joachim Fuchsberger   2014-01-01 1927-01-01    actor,soundtrack,director	The Unknown       1927-06-04  1927-01-01 63  Horror	0
+Ben's Birthday Party  2 4    2004-01-01 Comedy  30	The Venture Bros.    7 81  2004-08-07 2018-10-08 2004-01-01 22  Comedy US	0
+Dave Willock   1990-01-01 1909-01-01    actor,soundtrack	A Ticket for May  18 3    1956-01-01  1956-01-01	0
+Kolyma: Road of Bones (2017       2017-01-01 Documentary  86	Know It All  66 1    2017-10-23  2017-01-01	0
+Tiger Fafara    1945-01-01    actor	[34] Nekomonogatari [Shiro] [3] Tsubasa Tiger - Part 3  3 3    2013-07-21  2013-01-01	0
+Benno Hoffmann   2005-01-01 1919-01-01    actor,miscellaneous,assistant_director	Assisted Suicide  14 4    2010-10-17  2010-01-01	0
+Christiane Kr?ger    1945-01-01    actress,writer	Pit Kr?ger	0
+The Fugitive  23 1    1962-01-01 Adventure	Neilani  19 1    1962-06-26  1962-01-01	0
+Chapter 27  1 3    2015-01-01 Drama  59	Chapter 27  1 3    2015-02-27  2015-01-01	1
+A Model Top Model  11 2    1999-01-01 Action,Adventure,Animation	Episode 5  5 2    1999-02-07  1999-01-01	0
+David Moore        director,producer	David Horovitch	0
+Pingali Nagendra Rao   1971-01-01 1901-01-01    writer,music_department	Seshagiri Rao	0
+The Trial of Adam Troy  11 3    1961-01-01 Adventure  60	The Trial of Adam Troy  11 3    1961-12-17  1961-01-01	1
+Aim?e Delamain   1999-01-01 1906-01-01    actress	Junior  25 1    1999-08-07  1999-01-01	0
+Herbert Wilk   1977-01-01 1905-01-01    actor	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Alan Napier   1988-01-01 1903-01-01    actor,soundtrack,miscellaneous	Alan Bridges	0
+Garet Scott        actress	Jemma Scott-Knox-Gore	0
+Robert Emhardt   1994-01-01 1914-01-01    actor,soundtrack	Crosetti  6 3    1994-12-02  1994-01-01	0
+Ilya Rutberg   2014-01-01 1932-01-01    actor	The Long Bright Dark  1 1    2014-01-12  2014-01-01	0
+Triumph Over Violence       1965-01-01 Documentary,History,War  138	Triumph Over Violence       1965-12-31  1965-01-01 138  War	1
+The Case of Mrs. Bannister  23 2    1955-01-01 Drama  30	Dateline - Korea  28 2    1955-03-13  1955-01-01	0
+Jerry Hausner   1993-01-01 1909-01-01    actor,miscellaneous,writer	Three Men and Adena  5 1    1993-03-03  1993-01-01	0
+Anthony Hopkins    1937-01-01    actor,soundtrack,composer	Jeremy Podeswa     1962-01-01	0
+The Thievingest Dog  1 1    1957-01-01 Adventure  30	No Return  6 1    1957-10-31  1957-01-01	0
+Switchblade  5 8    1960-01-01 Drama	The Long Night  1 8    1960-09-18  1960-01-01	0
+Catherine McLeod   1997-01-01 1921-01-01    actress	Birthday  4 6    1997-11-07  1997-01-01	0
+Trevor Bardette   1977-01-01 1902-01-01    actor	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+Gail Bonney   1984-01-01 1901-01-01    actress	Episode 3  3 1    1984-05-09  1984-01-01	0
+Roy Roberts   1975-01-01 1906-01-01    actor,soundtrack	Robert Blake  1 1    2016-09-10  2016-01-01	0
+Viktor Rozov   2004-01-01 1913-01-01    writer	Thomas Paine  4 2    2004-11-26  2004-01-01	0
+Steven Rattazzi        actor	Steven Mackintosh	0
+Nathan Darrow    1976-01-01    actor	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Andr? Maurois   1967-01-01 1885-01-01    writer	Andr? Castelot	0
+Richard K. Brockway    1922-01-01    editorial_department,editor,production_manager	Richard Guille	0
+Emma Molin g?star  3 3    2019-01-01 Comedy	Parisa Amiri g?star  3 1    2017-03-24  2017-01-01	0
+Paula Dehelly   2008-01-01 1917-01-01    actress,miscellaneous	?????????  3 1    2008-07-30  2008-01-01	0
+Robert Foulk   1989-01-01 1908-01-01    actor,miscellaneous,soundtrack	Robert Tapert	0
+Harry Shannon   1964-01-01 1890-01-01    actor,soundtrack	Episode 2  2 2    1964-07-16  1964-01-01	0
+The Break-Off  14 6    1959-01-01 Drama  30	The Red Dress  6 7    1959-11-01  1959-01-01	0
+Prisoner at One O'Clock  3 1    1953-01-01 Drama  30	Letter to Loretta: Girl on a Flagpole  4 1    1953-10-11  1953-01-01	0
+Eugene Iglesias    1926-01-01    actor,soundtrack	Three Dummies  1 3    2016-01-01  2016-01-01	0
+Hilary Mason   2006-01-01 1917-01-01    actress,soundtrack	Oliver Cromwell  1 3    2006-02-23  2006-01-01	0
+Bandwagon  12 1    1962-01-01 Drama,Sport,Western  60	The Floating Fortune  17 1    1962-06-12  1962-01-01	0
+Honest Larceny  18 1    1962-01-01 Adventure  30	Honest Larceny  18 1    1962-06-19  1962-01-01	1
+Monika Peitsch    1936-01-01    actress,soundtrack	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Tsutomu Takahashi    1978-01-01    actor	?????????  5 1    2008-08-01  2008-01-01	0
+Each Man's Island  25 6    1959-01-01 Drama  30	Seed From the East  18 6    1959-02-01  1959-01-01	0
+Fritz B?ttger   1981-01-01 1902-01-01    writer,actor,miscellaneous	Frederick B. Owens	0
+Linda Lowell    1945-01-01    actress	Collin O'Neal's World of Men: Lebanon       2006-01-01  2006-01-01 120	0
+Nicolas Economou   1993-01-01 1953-01-01    composer	Letter to Loretta: The Mirror  2 1    1953-09-27  1953-01-01	0
+David Hemblen   2020-01-01 1941-01-01    actor	David Hemblen	1
+John Alexander        writer	John Neville	0
+The Glass Cage  7 8    1960-01-01 Drama  30	My Own Master  13 8    1960-12-18  1960-01-01	0
+David Saber        actor	David Rupel	0
+Mahershala Ali    1974-01-01    actor,producer	Joey the Weep  16 1    1974-03-22  1974-01-01	0
+David Janssen   1980-01-01 1931-01-01    actor,sound_department,miscellaneous	Episode 8  8 1    1980-05-20  1980-01-01	0
+Ryan Haywood    1980-01-01    actor,visual_effects,animation_department	Episode 5  5 1    1980-07-21  1980-01-01	0
+Gail Mutrux    1945-01-01    producer,miscellaneous,production_manager	Atlantic Productions           GB	0
+Yo-won Lee    1980-01-01    actress	Episode 1  1 1    1980-06-23  1980-01-01	0
+Shirley Mitchell   2013-01-01 1919-01-01    actress	Chapter 8  8 1    2013-02-01  2013-01-01	0
+Larry Gates   1996-01-01 1915-01-01    actor	The Hat  10 4    1996-01-19  1996-01-01	0
+The Amazon  23 1    1960-01-01 Adventure	Castaways  13 1    1960-01-04  1960-01-01	0
+Candy Candido   1999-01-01 1913-01-01    actor,soundtrack,music_department	The Challenge  9 1    1999-04-24  1999-01-01	0
+Bill Messner-Loebs    1949-01-01    writer	Bill Cosby	0
+The Rumor  24 2    1962-01-01 Adventure,Drama,Family  30	Adventures in Paradise    3 91  1959-10-05 1962-04-01 1959-01-01 60  Drama US	0
+Verne Athanas   1962-01-01 1917-01-01    writer	The Velvet Trap  16 3    1962-01-21  1962-01-01	0
+Monsters Ate My Homework  12 3    1999-01-01 Animation,Comedy,Fantasy  21	El Juez de Bikinis  3 6    1999-01-21  1999-01-01	0
+Jo Swerling Jr.    1931-01-01    producer,writer,director	Jo Tanaka	0
+David Robinson        writer	David Milch	0
+Diana Lynn   1971-01-01 1926-01-01    actress,soundtrack	Episode 4  4 1    1971-10-03  1971-01-01	0
+Erika Peters    1935-01-01    actress	Kajsa Peters	0
+Peter Hansen   2017-01-01 1921-01-01    actor	We're All in This Together  3 5    2017-11-21  2017-01-01	0
+The Sleeping Beauty  6 1    1993-01-01 Animation,Comedy,Fantasy  21	The Sleeping Beauty  6 1    1993-10-23  1993-01-01	1
+Inga II  29 2    1955-01-01 Drama  30	Decision  20 2    1955-01-16  1955-01-01	0
+Peter Veverka        producer,assistant_director,production_manager	Peter Feldman	0
+Robert Ellenstein   2010-01-01 1923-01-01    actor,director	Soo Locks Technician  4 6    2010-01-26  2010-01-01	0
+The Milkman  12 1    1960-01-01 Adventure,Drama,Family  30	The Raffle  1 1    1960-09-18  1960-01-01	0
+Those at the Top  28 8    1961-01-01 Drama  30	The Fortune Teller  7 2    1961-10-30  1961-01-01	0
+Charlie Phillips   2015-01-01     editor,editorial_department,visual_effects	Upstairs Inferno       2015-11-01  2015-01-01 96  Documentary	0
+The Fall  4 2    1961-01-01 Adventure,Drama,Family  30	The Fall  4 2    1961-10-09  1961-01-01	1
+Elaine Aiken   1998-01-01 1927-01-01    actress	Elaine Morgan	0
+Daniel Mainwaring   1977-01-01 1902-01-01    writer,miscellaneous	Daniel Palisa	0
+Mark Stein        miscellaneous,writer	Mark Selinger	0
+Eugene Peterson   2003-01-01 1921-01-01    actor	Blue and Desperate Battle  3 1    2003-12-01  2003-01-01	0
+Kristina Lilley    1963-01-01    actress	Cat's Eyes  19 1    1963-02-11  1963-01-01	0
+Marika Carlsson g?star  6 3    2019-01-01 Comedy	Episode 3  3 3    2019-03-15  2019-01-01	0
+The Ida Funkhouser Roadside Memorial  3 6    2007-01-01 Comedy  30	The Ida Funkhouser Roadside Memorial  3 6    2007-09-23  2007-01-01	1
+Thank You for Your Service  5 9    2017-01-01 Comedy  33	Foisted!  1 9    2017-10-01  2017-01-01	0
+Anton Leader   1988-01-01 1913-01-01    director,production_manager,producer	Follow the Leader  47 1    2017-07-04  2017-01-01	0
+Iain Paterson        producer,director,assistant_director	Iain McGregor	0
+Harlan Warde   1980-01-01 1917-01-01    actor,miscellaneous,writer	Episode 5  5 1    1980-07-21  1980-01-01	0
+Kevin Nealon    1953-01-01    actor,writer,soundtrack	Kevin Phipps	0
+Lionel Newman   1989-01-01 1916-01-01    music_department,soundtrack,composer	Katy Perry: MTV Unplugged       2009-11-13  2009-01-01 43 Music	0
+The Life and Ascension of Yuras Bratchik       1967-01-01 Comedy  81	The Venture Bros.    7 81  2004-08-07 2018-10-08 2004-01-01 22  Comedy US	0
+William Campbell   2011-01-01 1923-01-01    actor	Canada  4 1    2011-01-30  2011-01-01	0
+Michael Gans    1963-01-01    writer,producer,actor	Gold Plated Maverick  14 1    1963-01-07  1963-01-01	0
+Michael Hogan        actor	Michael Greene	0
+Anne Bancroft   2005-01-01 1931-01-01    actress,soundtrack,director	Micro-Algae Man  15 1    2005-11-01  2005-01-01	0
+William Fawcett   1974-01-01 1894-01-01    actor	The Street  21 1    1974-05-03  1974-01-01	0
+Whip-Fight!  30 1    1960-01-01 Adventure  60	The Archer's Ring  14 1    1960-01-11  1960-01-01	0
+Chuck, and Melvin, and the Beanstalker  12 2    1994-01-01 Animation,Comedy,Fantasy  21	The Last of the Watermen  7 3    1994-12-09  1994-01-01	0
+Les routes de l'esclavage      2018-01-01 2018-01-01 Animation,Documentary,History  209	Bully       2018-09-24  2018-01-01 58 Drama	0
+Paul Comi   2016-01-01 1932-01-01    actor	Hart of Darkness  4 3    2016-01-30  2016-01-01	0
+Pu Yi, the Last Emperor       2008-01-01 Documentary  104	Puyi, the Last Emperor of China       2009-04-28  2009-01-01 101 Documentary	1
+Ray Chaaya    1982-01-01    actor	Ray De-Haan	0
+Le 8 mai 1945, la capitulation       2005-01-01 Documentary,History,War  56	The Complaint  3 1    2005-03-15  2005-01-01	0
+Our Sacred Honor  13 2    1954-01-01 Drama  30	Beyond a Reasonable Doubt  6 2    1954-10-03  1954-01-01	0
+The Quest of Ambrose Feather  19 3    1962-01-01 Adventure  60	The Scavenger  8 1    1962-11-19  1962-01-01	0
+The Challenge  20 3    1956-01-01 Drama  30	Father Hoppe  26 3    1956-03-04  1956-01-01	0
+Arthur Storch   2013-01-01 1925-01-01    actor,director	Chapter 1  1 1    2013-02-01  2013-01-01	0
+Juano Hernandez   1970-01-01 1896-01-01    actor,soundtrack,miscellaneous	The Calf  20 1    1961-01-29  1961-01-01	0
+J?nos Vaszary   1963-01-01 1899-01-01    writer,director,actor	Joby  23 1    1963-03-18  1963-01-01	0
+A Many Splendored Thing  4 2    1994-01-01 Crime,Drama,Mystery	Hexagon       1994-01-01  1994-01-01 60	0
+Abdulkhair Kasymov   2001-01-01 1907-01-01    actor	The Car Salesman  1 2    2001-09-23  2001-01-01	0
+Kaye Wragg    1972-01-01    actress	Episode 8  8 1    1972-02-28  1972-01-01	0
+Five by Eight by Eight  11 1    1962-01-01 Drama,Sport,Western	Long Live the Sultan  30 1    1962-09-11  1962-01-01	0
+Partners and Other Strangers  21 5    1997-01-01 Crime,Drama,Mystery	Birthday  4 6    1997-11-07  1997-01-01	0
+Door to Death  8 1    2001-01-01 Action,Drama,Mystery	Truth or Death  8 3    2016-03-05  2016-01-01	0
+Folge 6  6 1    1972-01-01 Comedy,War	Episode 6  6 1    2019-05-11  2019-01-01	0
+The Two-Sided Triangle  36 1    1962-01-01 Adventure  30	Blood-stained Triangle  5 1    2012-05-03  2012-01-01	0
+Kolyma: Road of Bones (2017       2017-01-01 Documentary  86	Getting Naked  2 4    2017-01-17  2017-01-01	0
+Elizabeth Marvel    1969-01-01    actress,director,writer	Sharon Elizabeth Doyle	0
+Julia Louis-Dreyfus    1961-01-01    actress,producer,soundtrack	The Lie  16 8    1961-01-22  1961-01-01	0
+Bob Monkhouse   2003-01-01 1928-01-01    writer,actor,music_department	Blue and Desperate Battle  3 1    2003-12-01  2003-01-01	0
+Ljiljana Pejcinovic        production_designer,costume_designer	Arato Production	0
+Eva Black    1978-01-01    actress	Eva Mercedes	0
+Ted Stanhope   1977-01-01 1902-01-01    actor	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+Santy Josol   1980-01-01 1938-01-01    actor	Fortunata y Jacinta    1 10  1980-05-07 1980-05-22 1980-01-01 60 Drama ES	0
+Garbage Pit Technician  12 2    2006-01-01 Reality-TV  44	?Viva los Muertos!  11 2    2006-10-01  2006-01-01	0
+Minh Chau        actress	Minh Chau	1
+Eddy Waller   1977-01-01 1889-01-01    actor	The Prize  16 1    1961-01-01  1961-01-01	0
+James Bell   1973-01-01 1891-01-01    actor	Judith Bell	0
+Marion Ross    1928-01-01    actress,soundtrack	Jeremy Podeswa     1962-01-01	0
+These Few Years  12 8    1960-01-01 Drama  30	These Few Years  12 8    1960-12-11  1960-01-01	1
+Jane Avery        writer	Margaret Avery	0
+Gaynor Hodgson    1956-01-01    actress	A Ticket for May  18 3    1956-01-01  1956-01-01	0
+Milcho Leviev   2019-01-01 1937-01-01    composer,music_department	Episode 19  19 1    2019-06-01  2019-01-01	0
+John Bond        actor	John Powell	0
+Barbara Billingsley   2010-01-01 1915-01-01    actress,soundtrack	High Tide  3 1    2010-01-29  2010-01-01	0
+Raymond Lam    1979-01-01    actor,soundtrack	Raymond Lam	1
+Hostage: Part 2  2 5    1996-01-01 Crime,Drama,Mystery	Control  9 5    1996-12-06  1996-01-01	0
+Michele Turner Wilson    1952-01-01    actress	Helena Michell	0
+Tom Owens        animation_department,art_department,director	Tom Clegg	0
+Scott Forbes   1997-01-01 1920-01-01    actor,writer	Saigon Rose  6 6    1997-11-21  1997-01-01	0
+Arnold Belgard   1967-01-01 1907-01-01    writer,director,script_department	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+David Sundin    1976-01-01    writer,actor,producer	David Milch	0
+Vladimir Korotkevich        writer	Vladimir Ilin	0
+The End  10 5    2005-01-01 Comedy  43	Vexcon  5 1    2005-08-23  2005-01-01	0
+Margit Saad    1929-01-01    actress,director,soundtrack	The Prize  16 1    1961-01-01  1961-01-01	0
+Odair Arribet	Odair Arribet	1
+Silvia Alonso    1992-01-01    actress	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+And Then There Were Nine  1 1    2014-01-01 Comedy,Crime,Mystery  10	Episode 1  1 2    2014-09-03  2014-01-01	0
+Mary Carroll   1989-01-01 1908-01-01    actress,miscellaneous	Landscape with a Woman       1989-07-25  1989-01-01 75 Drama	0
+Joe Maross   2009-01-01 1923-01-01    actor	Sacrifice  10 1    2009-01-24  2009-01-01	0
+Vladim?r Smeral   1982-01-01 1903-01-01    actor,writer	R-U-N-- RUNAWAY  20 1    2017-04-26  2017-01-01	0
+Frantz Herman        actor,writer	Frantz Herman	1
+Pere Arquillu?    1967-01-01    actor,soundtrack	Padamati Sandhya Ragam       1987-01-01  1987-01-01 142 Romance	0
+Vincent Price   1993-01-01 1911-01-01    actor,soundtrack,writer	Vincent Renfield	0
+Hans Conried   1982-01-01 1917-01-01    actor,soundtrack,miscellaneous	Ernst Schneller    1 1  1977-01-01 1977-01-01 1977-01-01 90 Drama XG	0
+Jandhyala   2001-01-01 1951-01-01    writer,director,actor	The Doorbell Rang (2)  2 1    2001-04-22  2001-01-01	0
+Richard Ney   2004-01-01 1916-01-01    actor,soundtrack	Ghosts of the Sargasso  6 1    2004-09-11  2004-01-01	0
+Gail Kobe   2013-01-01 1932-01-01    producer,actress	Episode 6  6 1    2013-06-10  2013-01-01	0
+Sally Blane   1997-01-01 1910-01-01    actress,soundtrack	Baby It's You (2)  5 6    1997-11-14  1997-01-01	0
+Adventures in Paradise      1962-01-01 1959-01-01 Adventure  60	The Scandal  17 2    1962-01-29  1962-01-01	0
+Elliott Reid   2013-01-01 1920-01-01    actor,writer	Chapter 7  7 1    2013-02-01  2013-01-01	0
+The Why Chromosome  21 7    1999-01-01 Crime,Drama,Mystery	Episode 7  7 3    2015-10-21  2015-01-01	0
+Richard Register    1963-01-01    producer,writer,actor	Weapons Man  26 1    1963-04-08  1963-01-01	0
+Mikhail Gluzskiy   2001-01-01 1918-01-01    actor	The Thong  5 2    2001-10-21  2001-01-01	0
+Gabriel Curtiz   1985-01-01 1903-01-01    actor	The Curse of Potato       2010-01-01  2010-01-01 101 Comedy	0
+Breath of Life       1990-01-01 Drama  96	The Secret Fate of All Life  5 1    2014-02-16  2014-01-01	0
+Miguel Martinez-Joffre        animation_department,director,art_department	Leo Martinez	0
+Jan Francis    1947-01-01    actress,miscellaneous	A Ticket for May  18 3    1956-01-01  1956-01-01	0
+Michael Barry        actor	Michael Sinterniklaas	0
+Survival  13 3    1961-01-01 Adventure  60	Treasure Hunt  13 2    1961-01-09  1961-01-01	0
+Molly Parker    1972-01-01    actress,soundtrack,producer	Episode 8  8 1    1972-02-28  1972-01-01	0
+David Fincher    1962-01-01    producer,director,actor	The Ransom  34 1    1962-10-09  1962-01-01	0
+The Last Witness  9 6    1958-01-01 Drama  30	The Last Witness  9 6    1958-11-30  1958-01-01	1
+13 Donner Street  27 8    1961-01-01 Drama  30	Doesn't Everybody?  24 8    1961-04-02  1961-01-01	0
+Bennye Gatteys    1940-01-01    actress,soundtrack	M.E., Myself and I  5 5    1996-11-01  1996-01-01	0
+Kazuhito Suzuki        actor	Ryouta Suzuki	0
+The Smoking Jacket  6 5    2005-01-01 Comedy  30	High Spirits with Shirley Ghostman    1 8  2005-03-01 2005-04-19 2005-01-01 30 Comedy GB	0
+Son, This Is Your Father  27 1    1954-01-01 Drama  30	A Family Out of Us  21 1    1954-02-07  1954-01-01	0
+Moppu g?ru       2007-01-01 Drama	The TiVo Guy  7 6    2007-10-21  2007-01-01	0
+The Tenderizer  24 6    1959-01-01 Drama  30	Episode 24  24 1    2009-03-30  2009-01-01	0
+Robert Montgomery Jr.   2000-01-01 1936-01-01    actor	Heart of a King  3 1    2000-05-18  2000-01-01	0
+A Whale of a Tale  6 2    1960-01-01 Adventure  49	Whale  2 2    2009-04-01  2009-01-01	0
+Margaret Laurence   1987-01-01 1926-01-01    writer	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Eric Ellis Overmyer    1951-01-01    producer,writer,miscellaneous	The Prize  16 1    1961-01-01  1961-01-01	0
+Tony Fucile    1964-01-01    animation_department,art_department,actor	Tony Musante	0
+Brad Abrell    1965-01-01    actor,miscellaneous	Shockers:  Parent's Night       2000-01-01  2000-01-01 48 Thriller	0
+Week-End in Winnetka  2 3    1955-01-01 Drama  30	The Refinement of Ab  21 2    1955-01-23  1955-01-01	0
+Trendafil Zahariev    1929-01-01    cinematographer	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Roger Dunn        actor	Roger Allam	0
+Moses Chan    1971-01-01    actor,soundtrack	Moses Chan	1
+James Parnell   1961-01-01 1923-01-01    actor	Treasure Hunt  13 2    1961-01-09  1961-01-01	0
+Pu Yi, the Last Emperor       2008-01-01 Documentary  104	Yoon Yi-Soo	0
+Sin identidad      2015-01-01 2014-01-01 Action,Adventure,Crime  75	Part 1  1 1    2014-08-01  2014-01-01	0
+Harald Zusanek   1989-01-01 1922-01-01    writer,director,actor	The Things I Cannot Change       1967-01-01  1967-01-01 55 Documentary	0
+Child of Luxury  3 1    1962-01-01 Drama,Sport,Western	Child of Luxury  3 1    1962-10-15  1962-01-01	1
+Frank Wright	Frank Thomas	0
+S.P. Balasubrahmanyam   2020-01-01 1946-01-01    music_department,soundtrack,actor	The Haunted House  14 2    1962-01-01  1962-01-01	0
+Florence J. Clarke        writer	James B. Clark	0
+Tempest at Teapot Bay  23 1    1958-01-01 Adventure  30	All Against One  23 1    1999-07-30  1999-01-01	0
+Inga IV  13 4    1956-01-01 Drama  30	Inga IV  13 4    1956-11-18  1956-01-01	1
+Jackie Chan    1954-01-01    actor,producer,stunts	Moses Chan	0
+Wade Hemsworth   2002-01-01 1916-01-01    soundtrack,actor,composer	Too Many Clients (1)  9 2    2002-06-02  2002-01-01	0
+Ron Rubin    1959-01-01    actor,writer,producer	Dolores Rubin	0
+Eleanor Audley   1991-01-01 1905-01-01    actress,soundtrack,miscellaneous	Blackfly       1991-12-28  1991-01-01 5  Comedy	0
+Bad Medicine  4 5    1996-01-01 Crime,Drama,Mystery	The True Test  8 5    1996-11-22  1996-01-01	0
+Over My Dead Body: Part 2  11 1    2001-01-01 Action,Drama,Mystery	Prisoner's Base (1)  5 1    2001-05-13  2001-01-01	0
+Cary Joji Fukunaga    1977-01-01    producer,director,writer	Jeremy Podeswa     1962-01-01	0
+Hiroshi Kamiya    1975-01-01    actor,soundtrack	Hiroshi Kamiya	1
+Jamie Caylor   2012-01-01     editor,editorial_department	.357 Magnum  2 1    2012-04-12  2012-01-01	0
+Mister Softee  9 8    2011-01-01 Comedy  33	The Hero  6 8    2011-08-14  2011-01-01	0
+Eupoly       2013-01-01 Documentary  224	Avicii - Wake Me Up       2013-06-17  2013-01-01 4	0
+Wowie De Guzman        actor,soundtrack	Ferry de Pater	0
+Richard Pearce    1943-01-01    director,cinematographer,producer	Richard Pearce	1
+Three and Two, Please  16 4    1956-01-01 Drama  30	Incident in Kawi  5 4    1956-09-23  1956-01-01	0
+Erika Strobel   2017-01-01 1966-01-01    writer,miscellaneous,script_department	Erika Johnson	0
+Barbara Steele    1937-01-01    actress,producer	Mark Steel	0
+A Funeral for Max Berlin  13 1    1974-01-01 Crime,Drama  60	Max G?lstorff	0
+Ga?l Faye    1982-01-01    actor,writer,music_department	Ronald L. Carr	0
+Dang Nhat Minh    1938-01-01    director,writer,actor	Dang Nhat Minh	1
+Switchblade  5 8    1960-01-01 Drama	The Night the Doorbell Rang  11 8    1960-11-27  1960-01-01	0

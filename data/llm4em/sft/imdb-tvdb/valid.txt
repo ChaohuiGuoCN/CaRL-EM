@@ -1,0 +1,1000 @@
+Jaume Valls        actor	Derek Cecil    actor	0
+Natasha    1976-01-01    actress	Pob    1986-10-01	0
+Nenad Puhovski    1949-01-01    producer,director,miscellaneous	Family Guy    1999-01-31	0
+Enid Bagnold   1981-01-01 1889-01-01    writer	1 3 1965-01-26	0
+William Windom   2012-01-01 1923-01-01    actor	Star Blazers    1977-10-01	0
+Mask of Evidence  4 7    1959-01-01 Drama  30	The Raft  8 1 1959-11-30	0
+Benedict Campbell    1957-01-01    actor	F. L. V?k    1970-01-01	0
+Skip Homeier   2017-01-01 1930-01-01    actor,director	Feeling Exposed  13 4 2017-08-01	0
+Faraway Island  13 5    1958-01-01 Drama  30	Chapter 13  13 1 2013-02-01	0
+Alvin Ganzer   2009-01-01 1911-01-01    director,assistant_director,writer	Alvin Ganzer    director	1
+Chen Amsalem    1991-01-01    actress	Rumpole of the Bailey    1978-04-01	0
+Joachim Rake   2000-01-01 1912-01-01    actor	F. L. V?k    1970-01-01	0
+The Weatherman  4 4    2004-01-01 Comedy  30	The Weatherman  4 4 2004-01-25	1
+Manny Coto        producer,writer,miscellaneous	Juan Carlos Coto    writers	0
+James Drury   2020-01-01 1934-01-01    actor	The Magician (1999)    1999-02-01	0
+Joanna Barnes    1934-01-01    actress	NewsRadio    1995-03-01	0
+The Scavenger  8 1    1962-01-01 Drama,Sport,Western	The Crusader's Son  8 2 2015-01-24	0
+Adam Bernstein    1960-01-01    director,producer,writer	Walk Through the Night  16 1 1960-01-25	0
+Luciana Paluzzi    1937-01-01    actress,producer	NewsRadio    1995-03-01	0
+A Girl Named Amy  29 1    1963-01-01 Drama,Sport,Western	2 1 1963-06-18	0
+Elizabeth Ashley    1939-01-01    actress	Helmuth Ashley    director	0
+Chapter 43  4 4    2016-01-01 Drama  43	Chapter 43  4 4 2016-03-04	1
+Dana Olsen        writer,producer,actor	Dana Gourrier    guestStars	0
+Kathleen Widdoes    1939-01-01    actress	Pob    1986-10-01	0
+The Documentary  11 5    1997-01-01 Crime,Drama,Mystery	The Documentary  11 5 1997-01-03	1
+Thomas Levenson        producer,writer,director	Portia Thomas    guestStars	0
+Termite Controller  9 2    2006-01-01 Reality-TV  44	Foisted!  1 9 2017-10-01	0
+Aim?e Delamain   1999-01-01 1906-01-01    actress	NewsRadio    1995-03-01	0
+Charles Evans   1974-01-01 1885-01-01    actor	Maria Holic    2009-01-04	0
+Ed Bianchi    1942-01-01    director,producer,miscellaneous	Ed Bianchi    directors	0
+Robert Duvall    1931-01-01    actor,producer,soundtrack	Pob    1986-10-01	0
+Tom Bull        producer,camera_department,production_manager	Tom Fontana    director	0
+Kari Skogland        director,miscellaneous,producer	Kari Matchett    guestStars	0
+Max Lamb        miscellaneous,writer	Max Lamb    writers	1
+Vesa Vierikko    1956-01-01    actor,writer,soundtrack	Zane Grey Theater    1956-10-05	0
+Carol Eve Rossen    1937-01-01    actress,miscellaneous	Homicide: Life On The Street    1993-01-01	0
+The Best Season  25 7    1960-01-01 Drama  30	Judith  17 1 1960-02-01	0
+Chapter 32  6 3    2015-01-01 Drama  54	Chapter 32  6 3 2015-02-27	1
+Deborah Goodwin    1966-01-01    writer,director,producer	2 4 1966-03-25	0
+Miriam Geiger        miscellaneous,writer	?? ?    writers	0
+Door 1 of the 5 Doors to Hell       2017-01-01   80	The 5 Wood  5 4 2004-02-01	0
+Ji-Tu Cumbuka   2017-01-01 1940-01-01    actor	The Voice in the Dark  1 1 2017-01-14	0
+Stahlschrank SG III  5 4    1966-01-01 Drama  73	Chapter 5  5 1 2013-02-01	0
+Florence J. Clarke        writer	Clark Johnson    director	0
+Nobody's Boy  24 1    1954-01-01 Drama  30	Hart of Darkness  4 3 2016-01-30	0
+Don Kennedy    1920-01-01    actor	Bill Kennedy    writers	0
+Bernard Hall        actor	Bernard Girard    director	0
+Mowgli. The Last Hunt of Akela       1969-01-01 Adventure,Animation,Short  19	F. L. V?k    1970-01-01	0
+Julie Sommars    1940-01-01    actress	Homicide: Life On The Street    1993-01-01	0
+Scott Huegerich        editor,director,producer	Scott Aukerman    directors	0
+Robert Klupp   1975-01-01 1890-01-01    actor,miscellaneous	SilverHawks    1986-09-01	0
+Chapter 43  4 4    2016-01-01 Drama  43	Episode 4  4 1 2009-01-13	0
+Operation Peter Pan: Flying Back to Cuba       2011-01-01 Documentary  57	Homicide: Life On The Street    1993-01-01	0
+Julian Francis Adderley    1975-01-01    editor,actor,editorial_department	Francie Swift    guestStars	0
+Yuri Khanyutin        writer	Fuyashi T?    writers	0
+Susan Sisko        writer,producer	?? ??    writers	0
+Cvrcek a slepice  4 1    1978-01-01 Animation,Family  5	Dorothy Stratten  4 1 2016-10-01	0
+Little Monster, Tall Tales  15 7    1960-01-01 Drama  30	The Good Killing  16 2 1961-01-30	0
+Bernard Ilsley	Bernard J. Tarver    guestStars	0
+Chapter 36  10 3    2015-01-01 Drama  57	Chapter 36  10 3 2015-02-27	1
+Vincent Ball    1923-01-01    actor	Homicide: Life On The Street    1993-01-01	0
+Helen Van Tuyl   1964-01-01 1892-01-01    actress	Three Dummies  1 3 2016-01-01	0
+David H. Brooks    1978-01-01    producer,director,editor	W-H-- WHEELCHAIR P-L-- PLANET  16 3 2019-03-01	0
+Fredrik Svensson    1990-01-01    actor	Pob    1986-10-01	0
+Diane Baker    1938-01-01    actress,producer,production_manager	Five Days    2007-01-23	0
+Renate Blume    1944-01-01    actress	SilverHawks    1986-09-01	0
+Roy Del Ruth   1961-01-01 1893-01-01    director,writer,producer	SilverHawks    1986-09-01	0
+The Night of the Dead Living  9 1    1993-01-01 Crime,Drama,Mystery	Night of the Dead Living  9 1 1993-03-31	1
+Natalie Trundy   2019-01-01 1940-01-01    actress	Natalie Trundy    guestStars	1
+Kim Hunter   2002-01-01 1922-01-01    actress,soundtrack	Youth Over Flowers    2014-08-01	0
+Adrienne Marden   1978-01-01 1909-01-01    actress	The Magician (1999)    1999-02-01	0
+Alex Dreier   2000-01-01 1916-01-01    actor	Braunschlag    2012-09-01	0
+Yukihiro Miyamoto        director,assistant_director,animation_department	????    director	0
+Bill Barrett        writer	Bill Kennedy    writers	0
+Parent's Night       2000-01-01 Horror,Thriller  48	SilverHawks    1986-09-01	0
+Time and Yuletide  16 2    1954-01-01 Drama  30	Mister Ed    1961-01-01	0
+Paul Sparks    1971-01-01    actor	Paul Boocock    actor	0
+France Nuyen    1939-01-01    actress,soundtrack	Homicide: Life On The Street    1993-01-01	0
+Derek Brown	Brown Cardwell    guestStars	0
+Hotel Irritant  15 1    1953-01-01 Drama  30	Prophecy  1 1 2008-11-01	0
+Henry S. Quan        actor	Henry Bromell    director	0
+Hazel Court   2008-01-01 1926-01-01    actress	Braunschlag    2012-09-01	0
+Joyce Van Patten    1934-01-01    actress,producer,soundtrack	Heather Van Zee    guestStars	0
+Edna Brophy        writer,miscellaneous	????    writers	0
+Kimberly Ann        actress	Ann Ryerson    guestStars	0
+The Great War and Modern Memory  1 3    2019-01-01 Crime,Drama,Mystery  59	Chapter 3  3 1 2013-02-01	0
+Betsy von Furstenberg   2015-01-01 1931-01-01    actress	Three Dummies  1 3 2016-01-01	0
+Alvin Sapinsley   2002-01-01 1921-01-01    writer,producer,actor	Braunschlag    2012-09-01	0
+Nature  2 1    1993-01-01 Animation,Comedy,Fantasy  21	Big Animal Vet  1 4 2008-01-08	0
+Neill Fearnley        director,producer,actor	Jinyoung    actor	0
+Scoot McNairy    1977-01-01    actor,producer,soundtrack	Scoot McNairy    actor	1
+James Bulliard    1978-01-01    actor	Homicide: Life On The Street    1993-01-01	0
+Park Ji-bin    1995-01-01    actor	Chae Soo-bin    actor	0
+Nicholas Day        actor	Death Day  8 1 2012-05-23	0
+Maye Frank Grissette        writer	Margaret May    guestStars	0
+Azadeh Moussavi        director,writer,producer	??????    writers	0
+John Trayne   2004-01-01 1918-01-01    actor,writer	The Blind Date  3 4 2004-01-18	0
+Thanks to You  24 5    1958-01-01 Drama  30	Well Digger  4 3 2007-01-30	0
+Angus Duncan   2007-01-01 1936-01-01    actor,writer,producer	Poo Pot Maker  2 3 2007-01-16	0
+Noam Zylberman    1973-01-01    actor,producer,miscellaneous	Family Guy    1999-01-31	0
+Khavn    1973-01-01    director,writer,producer	Braunschlag    2012-09-01	0
+Billy West    1952-01-01    actor,soundtrack,music_department	Billie Jackson    guestStars	0
+William Brandon        actor	Larry Williams    director	0
+Casey Tibbs   1990-01-01 1929-01-01    actor,stunts,miscellaneous	Mister Ed    1961-01-01	0
+Jeffrey Stone   2012-01-01 1926-01-01    actor,writer,director	Family Guy    1999-01-31	0
+Chapter 35  9 3    2015-01-01 Drama  52	Chapter 27  1 3 2015-02-27	0
+Ross Davidson   2006-01-01 1949-01-01    actor	Star Blazers    1977-10-01	0
+Carlos Calder?n        actor	?sp??n? kupec  8 1	0
+J. Frank O'Neill        editor,miscellaneous	Neill Fearnley    directors	0
+Alexandra Anthony        editor,editorial_department,sound_department	Alexandra Wilson    guestStars	0
+Yoshihito Mikamo        director,assistant_director	?? ?    director	0
+Robert Reardon        actor	Robert Palfrader    actor	0
+Matt Motschenbacher        writer,producer	matt Roller    writers	0
+Meet the Blacks  1 6    2007-01-01 Comedy  30	Fallen Heroes (1)  22 6 1998-05-01	0
+Pound of Flesh  19 1    1974-01-01 Crime,Drama  60	Chapter 1  1 1 2013-02-01	0
+A Shot in the Dark  4 1    1993-01-01 Crime,Drama,Mystery	Hart of Darkness  4 3 2016-01-30	0
+The Wonderful Nightingale  23 2    1961-01-01 Adventure  60	Whale  2 2 2009-04-01	0
+Mathew McCue   1966-01-01 1895-01-01    actor	The First Lady    1968-04-01	0
+The Contender  1 1    1962-01-01 Drama,Sport,Western  60	Storm Advisory  1 1 2014-01-07	0
+Tom Bull        producer,camera_department,production_manager	Tom Fontana    directors	0
+Hardee T. Lineham        actor	Thomas Stipsits    actor	0
+Miranda Richardson    1958-01-01    actress,soundtrack	Youth Over Flowers    2014-08-01	0
+Dear Midge  34 1    1954-01-01 Drama  30	Hart of Darkness  4 3 2016-01-30	0
+Frances de la Tour    1944-01-01    actress,soundtrack	Frances de la Tour    actor	1
+Monsters Ate My Homework  12 3    1999-01-01 Animation,Comedy,Fantasy  21	Big Animal Vet  1 4 2008-01-08	0
+Annika Andersson    1968-01-01    actress	Special Guests: Li Andersson and Susanna Koski  65 0 2014-10-01	0
+Kellerman, P.I.: Part 1  8 7    1998-01-01 Crime,Drama,Mystery	Denna  8 1 2009-01-10	0
+Ellen Burstyn    1932-01-01    actress,producer,soundtrack	Ellen Gittelsohn    directors	0
+Affirmative Action  9 1    2000-01-01 Comedy  30	Hart of Darkness  4 3 2016-01-30	0
+Herv? Toure        actor,writer,producer	Ian McKellen    actor	0
+Mayumi Tanaka    1955-01-01    actress,soundtrack	The Magician (1999)    1999-02-01	0
+Vince Barnett   1977-01-01 1902-01-01    actor,soundtrack,writer	Samuel Barnett    actor	0
+Katy Perry    1984-01-01    soundtrack,actress,composer	Star Blazers    1977-10-01	0
+Chapter 14  1 2    2014-01-01 Drama  50	Chapter 14  1 2 2014-02-14	1
+Nicholas Day        actor	T-TR– TRAINING D-A– DAY  4 2 2017-10-18	0
+Command at Sea  33 2    1961-01-01 Adventure  60	Homicide: Life On The Street    1993-01-01	0
+James Daly   1978-01-01 1918-01-01    actor,soundtrack	The First Lady    1968-04-01	0
+Stephen Gyllenhaal    1949-01-01    director,writer,producer	Stephen Tolkin    writers	0
+Dustin Hoffman    1937-01-01    actor,producer,soundtrack	Star Blazers    1977-10-01	0
+James Congdon    1929-01-01    actor	December Bride    1954-10-01	0
+Survival  15 1    1958-01-01 Adventure  30	The Two-faced Healer  2 1 2017-01-15	0
+Kan'ichi Kurita    1958-01-01    actor	Kan'ichi Kurita    actor	1
+Oscar Zia g?star  7 3    2019-01-01 Comedy	The Hour and the Day  4 3 2019-01-27	0
+Jody Lawrance   1986-01-01 1930-01-01    actress,soundtrack	Youth Over Flowers    2014-08-01	0
+William Link   2020-01-01 1933-01-01    writer,producer,miscellaneous	William Link    writers	1
+Scatman Crothers   1986-01-01 1910-01-01    actor,soundtrack	M.E., Myself and I  5 5 1996-11-01	0
+The Beach at Belle Anse  22 3    1962-01-01 Adventure  60	The Beach at Belle Anse  22 3 1962-03-04	1
+Inge Meysel   2004-01-01 1910-01-01    actress,soundtrack	Pob    1986-10-01	0
+Inti Herrera        producer,production_manager,assistant_director	?? ?    directors	0
+Penny Santon   1999-01-01 1916-01-01    actress,soundtrack	Viden om    1999-01-05	0
+Mark Kueffner        composer,music_department,sound_department	Mark Griffin    guestStars	0
+Jandhyala   2001-01-01 1951-01-01    writer,director,actor	Mister Ed    1961-01-01	0
+The TiVo Guy  7 6    2007-01-01 Comedy  30	The TiVo Guy  7 6 2007-10-21	1
+Martin Manulis   2007-01-01 1915-01-01    producer,miscellaneous	Pob    1986-10-01	0
+Richard Alan Simmons   2004-01-01 1924-01-01    writer,producer	NewsRadio    1995-03-01	0
+Null Uhr Hauptbahnhof  3 1    1963-01-01 Drama  53	Alaska  3 1 2011-01-23	0
+Rain Shadow      2007-01-01 2007-01-01 Drama  60	The First Lady    1968-04-01	0
+Kelly Reilly    1977-01-01    actress,producer	Kelly Reilly    actor	1
+Mutiny  13 1    1957-01-01 Adventure  30	Castaways  13 1 1960-01-04	0
+The Trial of Adam Troy  11 3    1961-01-01 Adventure  60	The Trial of Adam Troy  11 3 1961-12-17	1
+Nicholas Day        actor	Nicholas Day    actor	1
+Ben's Birthday Party  2 4    2004-01-01 Comedy  30	The Good Killing  16 2 1961-01-30	0
+Clara Henry        actress	Henry Bromell    director	0
+Finding Farideh       2018-01-01 Documentary  88	Braunschlag    2012-09-01	0
+Adam F. Goldberg    1976-01-01    producer,writer,actor	Lee Goldberg    writers	0
+Seeing Things  2 1    2014-01-01 Crime,Drama,Mystery  59	Seeing Things  2 1 2014-01-19	1
+Daniel Mainwaring   1977-01-01 1902-01-01    writer,miscellaneous	Daniel Mainwaring    writers	1
+The Serpent in the Garden  26 2    1961-01-01 Adventure  49	See No Evil  2 2 1994-01-13	0
+Haunted Houses  6 1    2014-01-01 Crime,Drama,Mystery  59	Mother Of All Evils  10 1 2014-01-04	0
+Thomas Jane    1969-01-01    actor,producer,director	Thomas Stipsits    actor	0
+Harry Lauter   1990-01-01 1914-01-01    actor	Five Days    2007-01-23	0
+Read Morgan    1931-01-01    actor	Reading Rainbow    1983-06-06	0
+Dan Snow    1978-01-01    writer,actor,producer	Rachel Snow    guestStars	0
+Kevin Carlyon	Kevin Spacey    actor	0
+Raymond Greenleaf   1963-01-01 1892-01-01    actor	SilverHawks    1986-09-01	0
+Deception  19 5    1997-01-01 Crime,Drama,Mystery	Deception  19 5 1997-04-25	1
+Juan Sebasti?n Cruz        actor	Ana Bel?n    actor	0
+The Thievingest Dog  1 1    1957-01-01 Adventure  30	Episode 1  1 3 2019-03-01	0
+Anthony Eisley   2003-01-01 1925-01-01    actor,writer,soundtrack	Pob    1986-10-01	0
+Remo Girone    1948-01-01    actor	Pob    1986-10-01	0
+Padamati Sandhya Ragam       1987-01-01 Romance  142	Homicide: Life On The Street    1993-01-01	0
+Samantha Seager    1974-01-01    actress	The First Lady    1968-04-01	0
+Happy to Be Here  5 3    1994-01-01 Crime,Drama,Mystery	Happy to be Here  5 3 1994-11-18	1
+Ney Latorraca    1944-01-01    actor,producer,soundtrack	Five Days    2007-01-23	0
+Jason Horwitch        producer,writer	????    writers	0
+To Open a Door  23 5    1958-01-01 Drama  30	Five Days    2007-01-23	0
+Howard Jerome        actor	Howard Jerome    guestStars	1
+Joan Staley   2019-01-01 1940-01-01    actress	The Big Never  3 3 2019-01-20	0
+Woody Harrelson    1961-01-01    actor,producer,soundtrack	Star Blazers    1977-10-01	0
+Giancarlo Esposito    1958-01-01    music_department,actor,producer	Braunschlag    2012-09-01	0
+Craig Horner    1983-01-01    actor,producer	Craig Horner    actor	1
+Chad Leathers        cinematographer,camera_department,assistant_director	Leather Tanner  11 3 2007-07-17	0
+Peter Coulson    1942-01-01    editor,director,writer	Peter Sauder    writers	0
+Experiment with a Traitor  18 1    1958-01-01 Adventure  30	Episode 1  1 1 2009-01-05	0
+The Ski Lift  8 5    2005-01-01 Comedy  34	Chapter 8  8 1 2013-02-01	0
+Ray Walston   2001-01-01 1914-01-01    actor,soundtrack	Christmas Party  10 1 2001-07-01	0
+Patience Cleveland   2004-01-01 1931-01-01    actress	Ben's Birthday Party  2 4 2004-01-11	0
+The Car Pool Lane  6 4    2004-01-01 Comedy  30	Ben's Birthday Party  2 4 2004-01-11	0
+Lauren Kiss    1980-01-01    actress	Rumpole of the Bailey    1978-04-01	0
+James Urbaniak    1963-01-01    actor,writer,producer	James Urbaniak    guestStars	0
+Weaver Levy   2018-01-01 1925-01-01    actor	Family Guy    1999-01-31	0
+David Milch    1945-01-01    writer,producer,miscellaneous	Larry David: Curb Your Enthusiasm  1 0 1999-12-01	0
+Lupin the Third: A Woman Called Fujiko Mine      2012-01-01 2012-01-01 Action,Adventure,Animation  20	Mister Ed    1961-01-01	0
+Arthur Lovejoy   1961-01-01 1902-01-01    actor	Five Days    2007-01-23	0
+Richard Carlson   1977-01-01 1912-01-01    actor,director,writer	Pob    1986-10-01	0
+Jean Gillespie    1923-01-01    actress	Three Dummies  1 3 2016-01-01	0
+Ricardo Dalmacci    1972-01-01    actor	Three Dummies  1 3 2016-01-01	0
+Richard L. Bare   2015-01-01 1913-01-01    director,writer,producer	Philippines  1 2 2015-09-01	0
+Victor Stoloff   2009-01-01 1913-01-01    director,writer,miscellaneous	Why Vagina  1 2 2009-04-01	0
+Edit Angold   1971-01-01 1895-01-01    actress	True Detective    2014-01-12	0
+Nina Min-Lien van Hofsloot        actress	Nina Hellman    guestStars	0
+Sara von Schwarze    1968-01-01    actress	Betsy Von Furstenburg    guestStars	0
+G?rard Depardieu    1948-01-01    actor,producer,soundtrack	O-- OUR M-A-G--MAGEDDON  12 3 2019-01-25	0
+Amos Crawley    1981-01-01    actor,soundtrack,executive	Execution  4 1 2011-06-19	0
+Judy Marshak        actress	Judy Marshak    guestStars	1
+Keith Silverstein    1970-01-01    actor,sound_department,miscellaneous	Keith Truesdell    directors	0
+Dan Eggiman        camera_department,miscellaneous,producer	Dan Holden    directors	0
+Mark Kueffner        composer,music_department,sound_department	Bonnie Mark    writers	0
+Joanna Barnes    1934-01-01    actress	Joanna Barnes    guestStars	1
+Little League  4 4    1956-01-01 Drama  30	Hart of Darkness  4 3 2016-01-30	0
+Tony Musante   2013-01-01 1936-01-01    actor,writer	Chapter 13  13 1 2013-02-01	0
+Kaddish  17 5    1997-01-01 Crime,Drama,Mystery	Kaddish  17 5 1997-02-21	1
+Jaroslav Hasek   1923-01-01 1883-01-01    writer	Star Blazers    1977-10-01	0
+Michael Radford    1946-01-01    director,writer,actor	Michael Michele    actor	0
+Ruth Roberts   1982-01-01 1899-01-01    miscellaneous,writer,producer	The First Lady    1968-04-01	0
+Mark Roberts   2006-01-01 1921-01-01    actor	Three Dummies  1 3 2016-01-01	0
+James Yoshimura        producer,writer,miscellaneous	James Yoshimura    writers	0
+Survival  13 3    1961-01-01 Adventure  60	Mister Ed    1961-01-01	0
+June Harding   2019-01-01 1937-01-01    actress	Episode 1  1 3 2019-03-01	0
+D?bora Duarte    1950-01-01    actress	True Detective    2014-01-12	0
+Nelson Leigh   1985-01-01 1905-01-01    actor	M.E., Myself and I  5 5 1996-11-01	0
+A Matter of Percentage  17 1    1963-01-01 Drama,Sport,Western	1 1 1963-06-06	0
+Agnieszka Holland    1948-01-01    director,writer,assistant_director	Agnieszka Holland    director	1
+Tina Thompson    1946-01-01    actress,soundtrack	Youth Over Flowers    2014-08-01	0
+Bonusprogram med extra tester  8 3    2019-01-01 Comedy	R-O-- ROLL M-O-- MODEL  10 3 2019-01-11	0
+Valentina Cardinalli    1975-01-01    actress	Youth Over Flowers    2014-08-01	0
+Richard Frankel        producer,miscellaneous,manager	Richard Lewis    guestStars	0
+Galina Volchek   2019-01-01 1933-01-01    actress,director	Mister Ed    1961-01-01	0
+No Help Wanted  10 2    1954-01-01 Drama  30	Episode 1  1 2 1999-01-10	0
+The Last Spring  8 3    1955-01-01 Drama  30	Mayoi Jiangshi - Part 3  8 3 2013-09-01	0
+Nassim Al Fakir    1977-01-01    actor,soundtrack	Star Blazers    1977-10-01	0
+Ullrich Haupt   1991-01-01 1915-01-01    actor,director,writer	Rumpole of the Bailey    1978-04-01	0
+Peter Leeds   1996-01-01 1917-01-01    actor	Braunschlag    2012-09-01	0
+Maureen Leeds   1991-01-01 1924-01-01    actress	Rumpole of the Bailey    1978-04-01	0
+Judy Short        actress	Martin Short    guestStars	0
+Alex Nicol   2001-01-01 1916-01-01    actor,director,producer	Nero Wolfe (2001)    2001-04-01	0
+Wally Cox   1973-01-01 1924-01-01    actor,soundtrack	Family Guy    1999-01-31	0
+Robin Wright    1966-01-01    actress,producer,director	Robin Wright    directors	0
+Phill Jupitus    1962-01-01    actor,writer,soundtrack	Policeman's Holiday  17 3 1962-01-28	0
+Keith Knight   2007-01-01 1956-01-01    actor	Keith Knight    guestStars	1
+Dabbs Greer   2007-01-01 1917-01-01    actor,soundtrack	The First Lady    1968-04-01	0
+Robert Lowery   1971-01-01 1913-01-01    actor,soundtrack	The First Lady    1968-04-01	0
+August Schellenberg   2013-01-01 1936-01-01    actor	Chapter 6  6 1 2013-02-01	0
+Patricia Breslin   2011-01-01 1931-01-01    actress	The Magician (1999)    1999-02-01	0
+Becky Martin        director,producer,location_management	Chris Martin-Jones    directors	0
+Tom Hern?ndez   1984-01-01 1915-01-01    actor	Rumpole of the Bailey    1978-04-01	0
+Vico Thai    1981-01-01    actor	Three Dummies  1 3 2016-01-01	0
+The Doorbell Rang  1 1    2001-01-01 Action,Drama,Mystery  93	The Doorbell Rang (1)  1 1 2001-04-22	1
+John McGreevey   2010-01-01 1922-01-01    writer,miscellaneous,script_department	Pob    1986-10-01	0
+Frances Fuller   1980-01-01 1907-01-01    actress	Star Blazers    1977-10-01	0
+The Forbidden Guests  30 8    1961-01-01 Drama  30	Cave Man  8 1 1993-10-30	0
+Growing Pains  8 2    1994-01-01 Animation,Comedy,Fantasy  21	Karen Bee - Part 3  3 2 2012-01-21	0
+Fritz Feld   1993-01-01 1900-01-01    actor,miscellaneous,soundtrack	Braunschlag    2012-09-01	0
+Kathryn Card   1964-01-01 1892-01-01    actress,soundtrack	Youth Over Flowers    2014-08-01	0
+Dawn Magowan	E. Dawn Samuel    guestStars	0
+Balangiga: Howling Wilderness       2017-01-01 Drama  120	A Ringtone in the Dark  3 1 2017-01-21	0
+Chapter 15  2 2    2014-01-01 Drama  49	Steel Mill Worker  2 4 2008-01-15	0
+Jack Diamond    1936-01-01    actor,miscellaneous	Jack Gwaltney    guestStars	0
+Andr? Dumas   1996-01-01 1921-01-01    actor	The First Lady    1968-04-01	0
+The Sissy  23 1    1961-01-01 Adventure,Drama,Family  30	Three Dummies  1 3 2016-01-01	0
+Judith Jacob    1961-01-01    actress	NewsRadio    1995-03-01	0
+Ron Rifkin    1939-01-01    actor,miscellaneous	Ron Brice    guestStars	0
+Keith Drinkel    1944-01-01    actor	Keith Gordon    director	0
+Incident in Suva  12 2    1960-01-01 Adventure  48	Nightmare on Napuka  15 1 1960-01-18	0
+Fair Exchange  3 8    1960-01-01 Drama  30	Judith  17 1 1960-02-01	0
+Skye Aubrey   2020-01-01 1945-01-01    actress,producer	Youth Over Flowers    2014-08-01	0
+Hal Baylor   1998-01-01 1918-01-01    actor	Braunschlag    2012-09-01	0
+DeVallon Scott   1997-01-01 1910-01-01    writer,producer	Devallon Scott    writers	1
+Charles F. Haas   2011-01-01 1913-01-01    director,producer,actor	Family Guy    1999-01-31	0
+Christopher Macke        actor	Christopher Darga    guestStars	0
+Tony Benn   2014-01-01 1925-01-01    writer,camera_department,editor	Storm Advisory  1 1 2014-01-07	0
+Stoney Burke      1963-01-01 1962-01-01 Drama,Sport,Western  60	F. L. V?k    1970-01-01	0
+Devil in Paradise  26 1    1962-01-01 Adventure	The Velvet Trap  16 3 1962-01-21	0
+Charles Bonner   1965-01-01 1896-01-01    writer	Pob    1986-10-01	0
+Kenichi Suzumura    1974-01-01    actor,soundtrack,music_department	True Detective    2014-01-12	0
+Game of the Year       2009-01-01 Comedy  90	Denna  8 1 2009-01-10	0
+Arthur Lovejoy   1961-01-01 1902-01-01    actor	Goodness Gracious Me    1998-01-12	0
+Waldemar Young   1938-01-01 1878-01-01    writer,script_department	Youth Over Flowers    2014-08-01	0
+Isao Tomita   2016-01-01 1932-01-01    composer,music_department,soundtrack	First to Die  3 3 2016-01-23	0
+Bobby Diamond   2019-01-01 1943-01-01    actor,soundtrack,producer	Mister Ed    1961-01-01	0
+Alan DeWitt   1976-01-01 1921-01-01    actor,miscellaneous,director	Five Days    2007-01-23	0
+Ra?l Prieto    1976-01-01    actor	Family Guy    1999-01-31	0
+Bryan Gordon    1947-01-01    director,writer,producer	Keith Gordon    directors	0
+Yoo Ji-Tae    1976-01-01    actor,director,writer	Kim Yoo-jung    actor	0
+Das verr?terische Licht  3 4    1966-01-01 Drama  72	The Weatherman  4 4 2004-01-25	0
+Beachhead  34 2    1961-01-01 Adventure  60	Wild Mangoes  28 2 1961-05-01	0
+Rolf A. Wilhelm   2013-01-01 1927-01-01    composer,music_department,soundtrack	Chapter 12  12 1 2013-02-01	0
+Chris Wiggins   2017-01-01 1930-01-01    actor,soundtrack	S-H–SHIPPING  6 2 2017-11-01	0
+Odalys Garc?a    1975-01-01    actress	M.E., Myself and I  5 5 1996-11-01	0
+Reginald Owen   1972-01-01 1887-01-01    actor,soundtrack,writer	Braunschlag    2012-09-01	0
+Vijayshanti    1966-01-01    actress	NewsRadio    1995-03-01	0
+Daniel Bach        cinematographer	Daniel Attias    directors	0
+Murray Alper   1984-01-01 1904-01-01    actor,soundtrack,miscellaneous	M.E., Myself and I  5 5 1996-11-01	0
+James Yoshimura        producer,writer,miscellaneous	James Yoshimura    writers	0
+Charles Oestreicher        editor,editorial_department	Larry Charles    directors	0
+Poo Pot Maker  2 3    2007-01-01 Reality-TV  44	Kiss Tomorrow Goodbye  2 3 2019-01-13	0
+Guy Lee   1993-01-01 1927-01-01    actor	Three Dummies  1 3 2016-01-01	0
+Ray Walston   2001-01-01 1914-01-01    actor,soundtrack	Ray Walston    guestStars	1
+The Scandal  17 2    1962-01-01 Adventure,Drama,Family  30	Puppeteer  9 1 2009-01-17	0
+Manfred Ensinger    1929-01-01    cinematographer,camera_department,director	December Bride    1954-10-01	0
+Eugene Lee        actor,miscellaneous,writer	Eugene Lee    writers	1
+Murray Leinster   1975-01-01 1896-01-01    writer	Braunschlag    2012-09-01	0
+You Kurosaki        music_department,actor	Music Power  61 1 2017-10-16	0
+Sylvia Dee   1967-01-01 1914-01-01    soundtrack,writer,music_department	Star Blazers    1977-10-01	0
+Colin Doyle        actor,writer	Colin Fox    guestStars	0
+Helen Rittell        writer	?? ??    writers	0
+George Bellak   2002-01-01 1919-01-01    writer,actor,producer	The First Lady    1968-04-01	0
+Enid Bagnold   1981-01-01 1889-01-01    writer	Goodness Gracious Me    1998-01-12	0
+Epidemic  25 1    1961-01-01 Adventure,Drama,Family  30	Canada  4 1 2011-01-30	0
+Fair Exchange  3 8    1960-01-01 Drama  30	3 3 1965-06-01	0
+Michael Conrad   1983-01-01 1925-01-01    actor	Three Dummies  1 3 2016-01-01	0
+John Clarke   2019-01-01 1931-01-01    actor	Episode 1  1 3 2019-03-01	0
+Ana Bel?n    1951-01-01    soundtrack,actress,director	Ana Bel?n    actor	1
+Ludwig St?ssel   1973-01-01 1883-01-01    actor	Maria Holic    2009-01-04	0
+Patricia Clarkson    1959-01-01    actress,producer,soundtrack	Patricia Cutts    guestStars	0
+The Swindle  27 1    1961-01-01 Adventure,Drama,Family  30	Wild Mangoes  28 2 1961-05-01	0
+Chad Leathers        cinematographer,camera_department,assistant_director	Chad Fiveash    writers	0
+Mary Emma Watson        actress	Mary Steenburgen    guestStars	0
+Don Carlos Dunaway        writer,miscellaneous,producer	?? ??    writers	0
+Lia Eibensch?tz   1985-01-01 1899-01-01    actress	M.E., Myself and I  5 5 1996-11-01	0
+Jennie Lynn    1946-01-01    actress	Pob    1986-10-01	0
+Michael Hirsh        producer,writer,miscellaneous	Michael Chaban    guestStars	0
+Samuel Barnett    1980-01-01    actor,music_department,soundtrack	Voice (2017)    2017-01-14	0
+George Mitchell   1972-01-01 1905-01-01    actor,writer	Family Guy    1999-01-31	0
+Eric Luke        writer,director,visual_effects	Special Effects Artist  15 3 2007-10-30	0
+Griff Barnett   1958-01-01 1884-01-01    actor	Maria Holic    2009-01-04	0
+Kate Manx   1964-01-01 1930-01-01    actress	Five Days    2007-01-23	0
+Michael Hirsh        producer,writer,miscellaneous	Michael Pertwee    writers	0
+Arnau      1994-01-01 1994-01-01 Drama,History	Youth Over Flowers    2014-08-01	0
+Chapter 72  7 6    2018-01-01 Drama  57	Chapter 70  5 6 2018-11-02	0
+Milcho Leviev   2019-01-01 1937-01-01    composer,music_department	O-- OUR M-A-G--MAGEDDON  12 3 2019-01-25	0
+Yasushi Fuchikami    1984-01-01    actor	SilverHawks    1986-09-01	0
+The Lake  2 2    1961-01-01 Adventure,Drama,Family  30	Episode 2  2 1 2009-01-06	0
+Julian Ras        actor	Aaron D. Spears     actor	0
+Noah Plener        actor,miscellaneous,writer	Nicholas Ofczarek    actor	0
+Frederick Herrick        actor	Thomas Stipsits    actor	0
+No Margin for Error  9 8    1960-01-01 Drama  30	Nightmare on Napuka  15 1 1960-01-18	0
+Tim McCann    1968-01-01    director,producer,writer	1 6 1968-05-19	0
+Olivia Stambouliah    1982-01-01    actress	Star Blazers    1977-10-01	0
+Shane Withington    1958-01-01    actor	Homicide: Life On The Street    1993-01-01	0
+Steven Keats   1994-01-01 1945-01-01    actor	All the Gory Details!  6 2 1994-10-01	0
+Code 258  31 3    1956-01-01 Drama  30	Episode 4  4 2 1999-01-31	0
+Lubos Fiser   1999-01-01 1935-01-01    composer,soundtrack,music_department	Three Dummies  1 3 2016-01-01	0
+James Yoshimura        producer,writer,miscellaneous	James Yoshimura    writers	1
+Francis D. Lyon   1996-01-01 1905-01-01    director,editor,editorial_department	Francis D. Lyon    director	1
+Kamalakara Kameshwara Rao   1999-01-01 1911-01-01    director,assistant_director,writer	F. L. V?k    1970-01-01	0
+Harry Reynolds   1971-01-01 1901-01-01    editor,editorial_department	F. L. V?k    1970-01-01	0
+Marlene De Lamater    1955-01-01    actress	Five Days    2007-01-23	0
+Johnny Crawford    1946-01-01    actor,soundtrack,music_department	Johnny White    guestStars	0
+Mary Carroll   1989-01-01 1908-01-01    actress,miscellaneous	True Detective    2014-01-12	0
+William Campbell   2011-01-01 1923-01-01    actor	True Detective    2014-01-12	0
+Diana!       1971-01-01 Music  60	True Detective    2014-01-12	0
+Maurice Marsac   2007-01-01 1915-01-01    actor	Well Digger  4 3 2007-01-30	0
+Bridget Regan    1982-01-01    actress	Five Days    2007-01-23	0
+Abdulkhair Kasymov   2001-01-01 1907-01-01    actor	Five Days    2007-01-23	0
+The Night of the Dead Living  9 1    1993-01-01 Crime,Drama,Mystery	Gone for Goode  1 1 1993-01-31	0
+South American Uncle  27 5    1958-01-01 Drama  30	Have a Conscience  13 5 1997-01-17	0
+Stefan Pejchev   1979-01-01 1905-01-01    actor	1 3 1965-01-26	0
+Inga II  29 2    1955-01-01 Drama  30	Something Sacred (2)  13 6 1998-01-30	0
+Das gelbe Paket  2 1    1963-01-01 Drama	Greenland  2 1 2011-01-09	0
+Sam Raskyn   1984-01-01 1911-01-01    actor	Pob    1986-10-01	0
+Arctic       2011-01-01 Documentary  60	The Magician (1999)    1999-02-01	0
+Frederick Herrick        actor	Marshall Lancaster    actor	0
+Flesh Hunter 8       2005-01-01 Adult  240	Chapter 8  8 1 2013-02-01	0
+Marc Charach        director,writer,assistant_director	????    directors	0
+Bill Hart   2015-01-01 1934-01-01    actor,stunts	Anything For My Baby  6 2 2015-01-10	0
+Larry Blyden   1975-01-01 1925-01-01    actor,soundtrack	Homicide: Life On The Street    1993-01-01	0
+Michael Shaara   1988-01-01 1929-01-01    writer	Youth Over Flowers    2014-08-01	0
+Zwei Pistolen  2 2    1964-01-01 Drama  64	Episode 2  2 1 2009-01-06	0
+Anthony Eisley   2003-01-01 1925-01-01    actor,writer,soundtrack	True Detective    2014-01-12	0
+Mary Sullivan        actress	Mary West Miller    guestStars	0
+Frank Wilcox   1974-01-01 1907-01-01    actor,soundtrack	NewsRadio    1995-03-01	0
+Caroline Aaron    1952-01-01    actress,producer	Pob    1986-10-01	0
+Tim McCann    1968-01-01    director,producer,writer	Tim Van Patten    directors	0
+Thor  2 2    2001-01-01 Comedy  28	Thor  2 2 2001-09-30	1
+Vexcon  5 1    2005-01-01 Reality-TV  44	Vexcon  5 1 2005-08-23	1
+Neil Dainard        actor	Derek Cecil    actor	0
+John R. Pepper    1958-01-01    assistant_director,actor,director	John R. Pepper    director	1
+Rick Cleveland        producer,writer,director	Rick Warner    guestStars	0
+Germain McMicking        cinematographer,camera_department,director	?? ?    directors	0
+Larry Weber   2003-01-01 1918-01-01    actor	Braunschlag    2012-09-01	0
+Cecil Kellaway   1973-01-01 1890-01-01    actor,soundtrack,writer	Cecil Kellaway    guestStars	1
+Steve Fisher   1980-01-01 1912-01-01    writer,producer	The First Lady    1968-04-01	0
+Ernst von Klipstein   1993-01-01 1908-01-01    actor,miscellaneous	The First Lady    1968-04-01	0
+John Gielgud   2000-01-01 1904-01-01    actor,writer,director	Youth Over Flowers    2014-08-01	0
+The Beach at Belle Anse  22 3    1962-01-01 Adventure  60	Hurricane Audrey  14 3 1962-01-07	0
+Charles Darwin  5 1    2003-01-01 Biography,Comedy,Documentary	Anglerfish  5 2 2009-04-01	0
+For Father Darling  7 2    1954-01-01 Drama  30	Something Sacred (2)  13 6 1998-01-30	0
+Meera Syal    1961-01-01    actress,writer,miscellaneous	Meera Syal    actor	1
+Rose Steiner        writer	?? ?    writers	0
+Gold-Plated Maverick  14 1    1963-01-01 Drama,Sport,Western  60	Three Dummies  1 3 2016-01-01	0
+Soul-Bot        actor	Marina Inoue    actor	0
+Bob Miano        director,producer,writer	Bob Einstein    actor	0
+Patricia Breslin   2011-01-01 1931-01-01    actress	Patricia Breslin    guestStars	1
+Second Spring  20 7    1960-01-01 Drama  30	The Big Never  3 3 2019-01-20	0
+Hate Floats  2 2    2006-01-01 Action,Adventure,Animation  22	Chapter 2  2 1 2013-02-01	0
+Stojan 'Stole' Arandjelovic   1993-01-01 1930-01-01    actor	NewsRadio    1995-03-01	0
+Robert Douglas   1999-01-01 1909-01-01    director,actor,producer	Robert Douglas    guestStars	1
+Leslie Stevens   1998-01-01 1924-01-01    writer,producer,miscellaneous	Do You Want Fries With That?  13 1 1998-01-07	0
+Karen Bernstein    1969-01-01    actress	Pob    1986-10-01	0
+Eva Ingeborg Scholz    1928-01-01    actress	F. L. V?k    1970-01-01	0
+The Acupuncturist  6 2    2001-01-01 Comedy  30	The Acupuncturist  6 2 2001-10-28	1
+The Twenty Percent Solution  4 7    1998-01-01 Crime,Drama,Mystery	Episode 7  7 1 2009-01-26	0
+Beachhead  34 2    1961-01-01 Adventure  60	The Perils of Penrose  14 2 1961-01-16	0
+Anna Campeau        producer,miscellaneous,actress	Anna Kontula    guestStars	0
+Leslie Greif    1954-01-01    producer,writer,director	NewsRadio    1995-03-01	0
+Larry Chance    1933-01-01    actor,writer	Larry Pine    actor	0
+The Unwanted  26 7    1960-01-01 Drama  30	Episode 3  3 1 1998-01-26	0
+Away from It All  4 2    1960-01-01 Adventure  60	Away from It All  4 2 1960-10-24	1
+Blueprint for Paradise  26 3    1962-01-01 Adventure  60	Blueprint for Paradise  26 3 1962-04-01	1
+Vivi Janiss   1988-01-01 1911-01-01    actress	December Bride    1954-10-01	0
+Janus Metz    1974-01-01    director,writer,camera_department	Mister Ed    1961-01-01	0
+Michael Cumming        director,writer,producer	Michael Whaley    writers	0
+J?rgen Goslar    1927-01-01    director,actor,writer	J?rgen Goslar    director	0
+Dan O'Herlihy   2005-01-01 1919-01-01    actor,art_department	Dan O'Herlihy    guestStars	1
+Regis Toomey   1991-01-01 1898-01-01    actor,soundtrack	Family Guy    1999-01-31	0
+James Holden   2005-01-01 1920-01-01    actor	Micro-Algae Man  12 1 2005-11-01	0
+Sandy Chanley        producer,writer,actress	?? ?    writers	0
+Really Dirty Animals  9 3    2007-01-01 Reality-TV	Bug Breeder  1 3 2007-01-09	0
+Jacques Weber    1949-01-01    actor,director,writer	F. L. V?k    1970-01-01	0
+Black and Blue  3 2    1994-01-01 Crime,Drama,Mystery	Black and Blue  3 2 1994-01-20	1
+Alex Dreier   2000-01-01 1916-01-01    actor	F. L. V?k    1970-01-01	0
+John Kneubuhl   1992-01-01 1920-01-01    writer,producer	John Kneubuhl    writers	0
+Gary Player    1935-01-01    actor,soundtrack	Gary Player    guestStars	1
+Homicide: Life on the Street      1999-01-01 1993-01-01 Crime,Drama,Mystery  60	Homicide: Life On The Street    1993-01-01	1
+The Lamp  4 2    1954-01-01 Drama  30	December Bride    1954-10-01	0
+Lenora Mattingly        writer	????    writers	0
+Der Gast  5 2    1964-01-01 Drama  60	1 2 1964-02-27	0
+Greg Skomal        miscellaneous,actor,camera_department	Aaron D. Spears     actor	0
+Geraldine Hall   1970-01-01 1905-01-01    actress	Braunschlag    2012-09-01	0
+Margie Liszt   1992-01-01 1909-01-01    actress	Homicide: Life On The Street    1993-01-01	0
+Reginald Owen   1972-01-01 1887-01-01    actor,soundtrack,writer	December Bride    1954-10-01	0
+The Bargain  16 5    1958-01-01 Drama  30	Diener  14 5 1997-01-31	0
+Linda Smith   2006-01-01 1958-01-01    actress	NewsRadio    1995-03-01	0
+Bojan Globan        actor	Andre Braugher    actor	0
+Sonny Strait    1965-01-01    actor,sound_department,miscellaneous	2 3 1965-03-16	0
+Martin Dean    1938-01-01    actor	Mister Ed    1961-01-01	0
+Barbara Eiler   2006-01-01 1922-01-01    actress	Youth Over Flowers    2014-08-01	0
+Santi Ricart        actor	Nicholas Ofczarek    actor	0
+Buck Taylor    1938-01-01    actor,soundtrack,miscellaneous	Alan Taylor    director	0
+Chapter 27  1 3    2015-01-01 Drama  59	Chapter 35  9 3 2015-02-27	0
+Alexandra Roach    1987-01-01    actress,writer,soundtrack	SilverHawks    1986-09-01	0
+Robert Burton   1962-01-01 1895-01-01    actor	Blueprint for Paradise  26 3 1962-04-01	0
+Steven Baruch        miscellaneous,producer	Steven Rattazzi    actor	0
+Backyard Beach  2 1    2016-01-01 Animation,Comedy,Family	Episode 1  1 2 1999-01-10	0
+Herbert Reinecker   2007-01-01 1914-01-01    writer	F. L. V?k    1970-01-01	0
+Julie Sommars    1940-01-01    actress	Family Guy    1999-01-31	0
+John Milton Kennedy   2006-01-01 1912-01-01    actor	Avian Vomitologist  1 2 2006-01-10	0
+Robert Aldrich   1983-01-01 1918-01-01    director,assistant_director,producer	December Bride    1954-10-01	0
+The Flood  19 2    1955-01-01 Drama  30	Something Sacred (2)  13 6 1998-01-30	0
+Tom Simcox    1937-01-01    actor	Braunschlag    2012-09-01	0
+Howard Clair	Howard Hoover    guestStars	0
+Markku Maalismaa    1955-01-01    actor	Homicide: Life On The Street    1993-01-01	0
+Sharat Sardana   2009-01-01 1968-01-01    writer,actor,producer	Sharat Sardana    actor	1
+Fay Bainter   1968-01-01 1893-01-01    actress,soundtrack	True Detective    2014-01-12	0
+Daniela Escobar    1969-01-01    actress,writer,producer	All Right For Other People  31 1 1969-05-29	0
+John Knight   1967-01-01 1919-01-01    director,producer,actor	Pob    1986-10-01	0
+Colin Doyle        actor,writer	Sharon Elizabeth Doyle    writers	0
+Chapter 72  7 6    2018-01-01 Drama  57	Chapter 57  5 5 2017-05-30	0
+Adelaide Clemens    1989-01-01    actress	Youth Over Flowers    2014-08-01	0
+Burnie Burns    1973-01-01    producer,actor,writer	Goodness Gracious Me    1998-01-12	0
+Poo Pot Maker  2 3    2007-01-01 Reality-TV  44	Reef Ball Maker  16 3 2007-11-06	0
+Tom O'Sullivan        actor,stunts	Tom Fontana    director	0
+Unpopular Mechanics  4 3    1999-01-01 Animation,Comedy,Fantasy  21	Unpopular Mechanics  4 3 1999-09-30	1
+Erwin Halletz   2008-01-01 1923-01-01    composer,music_department,soundtrack	Star Blazers    1977-10-01	0
+Rummage Sale  28 4    1957-01-01 Drama  30	Wild Mangoes  28 2 1961-05-01	0
+Kenneth L. Evans        writer,producer	Kenneth Fink    director	0
+Don Beddoe   1991-01-01 1903-01-01    actor	Braunschlag    2012-09-01	0
+Billy Gray    1938-01-01    actor,soundtrack	Billie Jackson    guestStars	0
+The Same Coin  12 7    1999-01-01 Crime,Drama,Mystery	Betrayal  12 5 1997-01-10	0
+Susan Murdoch        producer,production_manager,miscellaneous	Susan Huey    guestStars	0
+Danny Breen   2017-01-01 1950-01-01    producer,writer,actor	Ugli Fruit  41 1 2017-05-01	0
+Michael Donovan    1953-01-01    actor,miscellaneous,casting_director	Tate Donovan    guestStars	0
+Vladimir Zuev        writer	?? ??    writers	0
+Gary Oldman    1958-01-01    actor,soundtrack,producer	Gary Player    guestStars	0
+Don Ross   2011-01-01 1920-01-01    actor	True Detective    2014-01-12	0
+Prisoner in Paradise  20 1    1960-01-01 Adventure  49	Siberia  1 1 2011-01-02	0
+Gertrude Flynn   1996-01-01 1909-01-01    actress	Three Dummies  1 3 2016-01-01	0
+Chris Snell        actor	Chris Menaul    directors	0
+Mariya Zvereva        writer	????    writers	0
+Hexagon       1994-01-01 Documentary  60	F. L. V?k    1970-01-01	0
+Fare Tonight  9 1    1993-01-01 Animation,Comedy,Fantasy  21	Fare Tonight  10 1 1993-11-13	1
+Yuri Khanyutin        writer	????    writers	0
+Lisabeth Field   1996-01-01 1923-01-01    actress	Mister Ed    1961-01-01	0
+Shaq  8 2    2001-01-01 Comedy  30	Shaq  8 2 2001-11-11	1
+Victor Stoloff   2009-01-01 1913-01-01    director,writer,miscellaneous	F. L. V?k    1970-01-01	0
+Alfie Nicol        actor	Kari Matchett    actor	0
+Grant Woods   1968-01-01 1932-01-01    actor	Braunschlag    2012-09-01	0
+Jamie Haydon-Devlin        actor	Michael Ealy    actor	0
+J.A. Novotn?   2005-01-01 1918-01-01    writer,script_department	No More Grannies - The Granny Killer  1 1 2005-08-01	0
+Barney Phillips   1982-01-01 1913-01-01    actor	Homicide: Life On The Street    1993-01-01	0
+Joe Budd        actor	Joe Morton    guestStars	0
+Donna Jo Boyce   2000-01-01 1938-01-01    actress	F. L. V?k    1970-01-01	0
+Sophie Ash        actress	Sophie Ash    actor	1
+Billie Bird   2002-01-01 1908-01-01    actress	True Detective    2014-01-12	0
+Mara Corday    1930-01-01    actress	Mara Corday    guestStars	1
+Jean-Fran?ois Poron   2020-01-01 1936-01-01    actor,miscellaneous	M.E., Myself and I  5 5 1996-11-01	0
+Annika Andersson    1968-01-01    actress	F. L. V?k    1970-01-01	0
+Sin identidad      2015-01-01 2014-01-01 Action,Adventure,Crime  75	Suburbia - Women on the Edge    2015-01-12	0
+Myles Connell        director,writer,editorial_department	Myles Connell    director	1
+Miljenko Sipus        actor,camera_department,sound_department	Steven Rattazzi    actor	0
+Adam Ellis        actor,miscellaneous,writer	Adam Campbell    guestStars	0
+Dean Harens   1996-01-01 1920-01-01    actor	M.E., Myself and I  5 5 1996-11-01	0
+Whitney Ransick        director,producer,writer	????    writers	0
+Daniela Escobar    1969-01-01    actress,writer,producer	Five Days    2007-01-23	0
+Richard Yearwood    1970-01-01    actor,director,producer	The First Lady    1968-04-01	0
+Javier G?mez    1956-01-01    actor	Pob    1986-10-01	0
+Savin Yeatman-Eiffel    1970-01-01    writer,producer,director	Five Days    2007-01-23	0
+Frances Bavier   1989-01-01 1902-01-01    actress,soundtrack,miscellaneous	M.E., Myself and I  5 5 1996-11-01	0
+Diana!       1971-01-01 Music  60	Rumpole of the Bailey    1978-04-01	0
+Katy Perry  2 20    2009-01-01 Documentary,Music	Black and Blue  3 2 1994-01-20	0
+Don Ross   2011-01-01 1920-01-01    actor	SilverHawks    1986-09-01	0
+Lemora Mattingly Weber        writer	Don Mullally    writers	0
+Jack Robbins        writer	????    writers	0
+John Falvo   1990-01-01 1928-01-01    writer,actor	Five Days    2007-01-23	0
+Linda  4 8    1960-01-01 Drama  30	Hart of Darkness  4 3 2016-01-30	0
+The Krismen  5 2    1960-01-01 Adventure  60	Diener  14 5 1997-01-31	0
+Sulevi Peltola    1946-01-01    actor,director,writer	Family Guy    1999-01-31	0
+Scott Marlowe   2001-01-01 1932-01-01    actor	Goodness Gracious Me    1998-01-12	0
+Holly Novak	Holly Dale    directors	0
+Snake Researcher  23 2    2006-01-01 Reality-TV  44	Snake Researcher  17 2 2006-11-28	1
+The Refinement of 'Ab'  21 2    1955-01-01 Drama  30	Koyomi Water  24 0 2016-01-30	0
+Gerald Mayer   2001-01-01 1919-01-01    director,producer	Three Dummies  1 3 2016-01-01	0
+Windfall  20 5    1958-01-01 Drama  30	Black and Blue  3 2 1994-01-20	0
+Gene Levitt   1999-01-01 1920-01-01    writer,producer,director	Gene Levitt    writers	0
+Walter Brooke   1986-01-01 1914-01-01    actor	Family Guy    1999-01-31	0
+Martin Manulis   2007-01-01 1915-01-01    producer,miscellaneous	Five Days    2007-01-23	0
+The Lake  2 2    1961-01-01 Adventure,Drama,Family  30	Wild Mangoes  28 2 1961-05-01	0
+Chapter 21  8 2    2014-01-01 Drama  48	Girls Night In  2 1 2014-01-14	0
+Stojan 'Stole' Arandjelovic   1993-01-01 1930-01-01    actor	Pob    1986-10-01	0
+Murray Parker   1965-01-01 1896-01-01    actor	SilverHawks    1986-09-01	0
+Dan Terranova   2003-01-01 1930-01-01    actor	Three Dummies  1 3 2016-01-01	0
+Marnel Sumner        actor	Marshall Lancaster    actor	0
+Rock-A-Bye  10 1    1974-01-01 Crime,Drama  60	Foisted!  1 9 2017-10-01	0
+Renate Blume    1944-01-01    actress	Pob    1986-10-01	0
+John McGiver   1975-01-01 1913-01-01    actor,soundtrack	Star Blazers    1977-10-01	0
+Robert J. Hogan   1963-01-01 1897-01-01    writer	Mister Ed    1961-01-01	0
+Holly Dale    1953-01-01    director,producer,editor	Holly Dale    director	1
+Gary Fleder    1965-01-01    producer,director,miscellaneous	Gary Janetti    writers	0
+Tony Musante   2013-01-01 1936-01-01    actor,writer	SilverHawks    1986-09-01	0
+Fare Tonight  9 1    1993-01-01 Animation,Comedy,Fantasy  21	Homicide: Life On The Street    1993-01-01	0
+Julie Newmar    1933-01-01    actress,soundtrack	The Magician (1999)    1999-02-01	0
+Zdenek Miler   2011-01-01 1921-01-01    director,writer,art_director	Greenland  2 1 2011-01-09	0
+Charter McCloskey        actor,writer,director	Nicholas Ofczarek    actor	0
+Boris Jojic    1933-01-01    composer,music_department,soundtrack	Boris Sagal    director	0
+Alma Beltran   2007-01-01 1919-01-01    actress,miscellaneous	Homicide: Life On The Street    1993-01-01	0
+Traitor  1 2    1971-01-01 Comedy,Drama  61	Episode 1  1 2 1999-01-10	0
+The Subway  7 6    1997-01-01 Crime,Drama,Mystery	The Accelerator to the Abyss  7 3 2019-06-01	0
+Arrears in Science  3 7    2018-01-01 Action,Adventure,Animation  23	The Forecast Manufacturer  9 7 2018-10-01	0
+The Heart of a Saturday Night  7 5    1996-01-01 Crime,Drama,Mystery	The Heart of a Saturday Night  7 5 1996-11-15	1
+Mimi Gibson    1948-01-01    actress	NewsRadio    1995-03-01	0
+Double Blind  18 5    1997-01-01 Crime,Drama,Mystery	Double Blind  18 5 1997-04-11	1
+Fay Bainter   1968-01-01 1893-01-01    actress,soundtrack	Maria Holic    2009-01-04	0
+The Bridegroom  31 1    1961-01-01 Adventure,Drama,Family  30	Family Guy    1999-01-31	0
+Peter Whitney   1972-01-01 1916-01-01    actor,soundtrack	F. L. V?k    1970-01-01	0
+Susanna Kwan    1958-01-01    actress,music_department,soundtrack	Homicide: Life On The Street    1993-01-01	0
+James A. Michener   1997-01-01 1907-01-01    writer,miscellaneous,actor	Mister Ed    1961-01-01	0
+Harold Thrasher        production_designer,art_director,art_department	????    director	0
+Sutton Roley   2007-01-01 1922-01-01    director,producer,writer	F. L. V?k    1970-01-01	0
+600 Seconds  22 2    1955-01-01 Drama  30	Koyomi Water  24 0 2016-01-30	0
+Anish M. Thomas        producer	Thomas Mills    guestStars	0
+Chapter 4  4 1    2013-01-01 Drama  49	Chapter 4  4 1 2013-02-01	1
+Susan Sisko        writer,producer	Susan Sisko    writers	1
+Noam Zylberman    1973-01-01    actor,producer,miscellaneous	NewsRadio    1995-03-01	0
+Debbie Sarjeant        producer,production_manager,camera_department	Debbie Sarjeant    writers	1
+Herbert Marshall   1966-01-01 1890-01-01    actor,soundtrack	Herbert Marshall    guestStars	1
+Stephen Pearlman   1998-01-01 1935-01-01    actor	Three Dummies  1 3 2016-01-01	0
+Bruno Kirby   2006-01-01 1949-01-01    actor,soundtrack,director	Bruno Kirby    director	1
+Paul Attanasio    1959-01-01    writer,producer	Bonanza    1959-09-12	0
+John K. Butler   1964-01-01 1908-01-01    writer	1 3 1965-01-26	0
+J?rgen B?ttcher    1931-01-01    director,writer,production_manager	J?rgen Goslar    directors	0
+Claire Trevor   2000-01-01 1910-01-01    actress,soundtrack	Homicide: Life On The Street    1993-01-01	0
+Eloise Hardt   2017-01-01 1917-01-01    actress	Getting Nekkid  1 4 2017-01-10	0
+Fiona Allen    1965-01-01    actress,writer	Allen Coulter    directors	0
+George Macready   1973-01-01 1899-01-01    actor	December Bride    1954-10-01	0
+Vincent Price   1993-01-01 1911-01-01    actor,soundtrack,writer	Family Guy    1999-01-31	0
+Howard Price        actor	Marcia Warren    actor	0
+Barbara Kopple    1946-01-01    director,producer,sound_department	Barbara Steele    guestStars	0
+Okhwan's Mission Impossible       2016-01-01 Adventure,Biography,Documentary  68	The Hot Springs  3 3 2016-01-15	0
+Immune to Murder  16 2    2002-01-01 Action,Drama,Mystery  45	Immune to Murder  16 2 2002-08-18	1
+Earl Parker   2002-01-01 1927-01-01    actor,stunts,miscellaneous	SilverHawks    1986-09-01	0
+Bert Grund   1992-01-01 1920-01-01    composer,music_department,actor	Three Dummies  1 3 2016-01-01	0
+Leslie Greif    1954-01-01    producer,writer,director	Leslie Silva    guestStars	0
+Gerd Mayen   2009-01-01 1929-01-01    actor	Whale  2 2 2009-04-01	0
+The Drop  2 3    1992-01-01 Comedy	Starfish  3 2 2009-04-01	0
+Song of Rome  21 3    1956-01-01 Drama  30	Three Dummies  1 3 2016-01-01	0
+John Bryant   1989-01-01 1916-01-01    actor	The First Lady    1968-04-01	0
+Suzi Crandall    1924-01-01    actress	SilverHawks    1986-09-01	0
+Dominique De Leon        actor	Jean de Segonzac    directors	0
+The Challenge  20 3    1956-01-01 Drama  30	Mule Logger  3 3 2007-01-23	0
+Past Tense  11 1    2004-01-01 Action,Adventure,Animation  22	Micro-Algae Man  12 1 2005-11-01	0
+Running with the Bulls  4 9    2017-01-01 Comedy  32	Episode 404  4 4 2000-01-21	0
+Carleton G. Young   1971-01-01 1907-01-01    actor	The First Lady    1968-04-01	0
+Vance Gerry   2005-01-01 1929-01-01    writer,animation_department,art_department	The Body In The Sports Bag  14 1 2005-08-01	0
+Tristram Coffin   1990-01-01 1909-01-01    actor	The First Lady    1968-04-01	0
+Dee Carroll   1980-01-01 1925-01-01    actress	Youth Over Flowers    2014-08-01	0
+Rayko Izuno        actor	Nicholas Ofczarek    actor	0
+Aaron Alon        music_department,sound_department,director	?? ?    director	0
+Craig Duncan   1994-01-01 1918-01-01    actor	The Magician (1999)    1999-02-01	0
+Backyard Beach  2 1    2016-01-01 Animation,Comedy,Family	The Greenough Family Massacre  12 1 2005-08-01	0
+Frances Hyland   2004-01-01 1927-01-01    actress	Three Dummies  1 3 2016-01-01	0
+Michelyn Emelle        actress	Michelyn Emelle    guestStars	1
+Michael York    1942-01-01    actor,soundtrack,producer	Michael York    guestStars	0
+Club Soda and Salt  3 3    2002-01-01 Comedy  30	Club Soda and Salt  3 3 2002-09-29	1
+Sebastian Arcelus    1976-01-01    actor,producer	M.E., Myself and I  5 5 1996-11-01	0
+Sheldon Allman   2002-01-01 1924-01-01    actor,music_department,soundtrack	Five Days    2007-01-23	0
+The Perils of Penrose  14 2    1961-01-01 Adventure  60	The Perils of Penrose  14 2 1961-01-16	1
+Frame-Up  7 1    1973-01-01 Crime,Drama  60	Mister Ed    1961-01-01	0
+Dan Simon        producer,writer	Dan Holden    director	0
+Guy Stockwell   2002-01-01 1933-01-01    actor	Goodness Gracious Me    1998-01-12	0
+Ghosts of the Sargasso  6 1    2004-01-01 Action,Adventure,Animation  22	Cave Biologist  3 4 2008-01-22	0
+Kenneth Morrisey        actor	Kenneth Fink    director	0
+J.G. Thirlwell        composer,music_department,soundtrack	About Music with Paleface  7 1 2013-10-09	0
+Rod Steiger   2002-01-01 1925-01-01    actor,soundtrack	Mister Ed    1961-01-01	0
+Don Carlos Dunaway        writer,miscellaneous,producer	?? ?    writers	0
+Chapter 58  6 5    2017-01-01 Drama  55	Chapter 54  2 5 2017-05-30	0
+The Pit of Silence  1 1    1959-01-01 Adventure  48	Episode 1  1 2 1999-01-10	0
+Lionel Newman   1989-01-01 1916-01-01    music_department,soundtrack,composer	Pob    1986-10-01	0
+Don Megowan   1981-01-01 1922-01-01    actor	The First Lady    1968-04-01	0
+Ken Ard    1960-01-01    actor	Nightmare on Napuka  15 1 1960-01-18	0
+Kazuhito Suzuki        actor	???    actor	0
+Stefan Iliev   2018-01-01 1935-01-01    actor	The Magician (1999)    1999-02-01	0
+Lente loco      2001-01-01 1990-01-01   30	Mister Ed    1961-01-01	0
+Julia Montoya   1993-01-01 1901-01-01    actress	Maria Holic    2009-01-04	0
+Dale Ishimoto   2004-01-01 1923-01-01    actor	Family Guy    1999-01-31	0
+The Misfit  30 7    1960-01-01 Drama  30	Castaways  13 1 1960-01-04	0
+Rudyard Kipling   1936-01-01 1865-01-01    writer,soundtrack,production_designer	Maria Holic    2009-01-04	0
+The Assassins  9 3    1961-01-01 Adventure  48	Every Mother's Son  9 3 1995-01-06	0
+Prisoner in Paradise  20 1    1960-01-01 Adventure  49	Prophecy  1 1 2008-11-01	0
+Jessie Nelson    1955-01-01    producer,writer,director	Kevin Nelson    guestStars	0
+Hugo Haas   1968-01-01 1901-01-01    actor,writer,director	The Magician (1999)    1999-02-01	0
+Purple Zappa  74 1    2017-01-01 Animation,Comedy,Family	Prophecy  1 1 2008-11-01	0
+Scott C. Dorough        editor,camera_department,producer	John C. Hansen    guestStars	0
+Aidan McArdle    1970-01-01    actor	The Magician (1999)    1999-02-01	0
+The Woman Between  8 6    1958-01-01 Drama  30	Mister Ed    1961-01-01	0
+Matt DeCaro        actor,assistant_director	Matt Roller    writers	0
+Joey the Weep  16 1    1974-01-01 Crime,Drama  60	The Assassination  16 1 2019-06-01	0
+Don Dickinson    1947-01-01    actor,writer	NewsRadio    1995-03-01	0
+Thanks to You  24 5    1958-01-01 Drama  30	Hart of Darkness  4 3 2016-01-30	0
+Competitive Spirit  5 3    1999-01-01 Animation,Comedy,Fantasy  21	Three Dummies  1 3 2016-01-01	0
+Forbidden Island  5 1    1962-01-01 Adventure	Hurricane Audrey  14 3 1962-01-07	0
+Colin Fox    1938-01-01    actor,soundtrack	F. L. V?k    1970-01-01	0
+Meyer Dolinsky   1984-01-01 1923-01-01    writer	Meyer Dolinsky    writers	1
+Kadiri Venkata Reddy   1972-01-01 1912-01-01    director,writer,producer	The Magician (1999)    1999-02-01	0
+The Fire  22 1    1961-01-01 Adventure,Drama,Family  30	Canada  4 1 2011-01-30	0
+Dipankar Dey    1944-01-01    actor,miscellaneous	NewsRadio    1995-03-01	0
+Harper Barnes        actor,writer	Harper Roisman    guestStars	0
+Jack Robbins        writer	Jack Gallagher    guestStars	0
+Michael Shaara   1988-01-01 1929-01-01    writer	The Magician (1999)    1999-02-01	0
+John Newland   2000-01-01 1917-01-01    director,actor,producer	Pob    1986-10-01	0
+Gladys Cooper   1971-01-01 1888-01-01    actress,soundtrack	December Bride    1954-10-01	0
+Gummaluri Sastri        actor,producer	Riku Rantala    actor	0
+Jobs That Bite  16 2    2006-01-01 Reality-TV	Whale  2 2 2009-04-01	0
+J.D. Cannon   2005-01-01 1922-01-01    actor	No More Grannies - The Granny Killer  1 1 2005-08-01	0
+Sulevi Peltola    1946-01-01    actor,director,writer	Mister Ed    1961-01-01	0
+Poison ? la Carte  8 2    2002-01-01 Action,Drama,Mystery	Poison a la Carte  8 2 2002-05-26	1
+Gil Filar    1986-01-01    actor	F. L. V?k    1970-01-01	0
+Beulah R. Stevens        writer	Inger Stevens    guestStars	0
+Sue Dahlman    1948-01-01    actress	Pob    1986-10-01	0
+Nassim Al Fakir    1977-01-01    actor,soundtrack	F. L. V?k    1970-01-01	0
+The Why Chromosome  21 7    1999-01-01 Crime,Drama,Mystery	Episode 2  2 2 1999-01-17	0
+Steve Radenbaugh        actor,transportation_department	Steve Cumyn    guestStars	0
+This Subtle Danger  15 8    1961-01-01 Drama  30	Hart of Darkness  4 3 2016-01-30	0
+Clancy Brown    1959-01-01    actor,soundtrack,producer	Vanessa Brown    guestStars	0
+Termite Controller  9 2    2006-01-01 Reality-TV  44	Termite Controller  6 2 2006-03-21	1
+Peggy Ashcroft   1991-01-01 1907-01-01    actress	Three Dummies  1 3 2016-01-01	0
+Maureen Leeds   1991-01-01 1924-01-01    actress	F. L. V?k    1970-01-01	0
+Hot Tar Roofer  7 1    2005-01-01 Reality-TV  44	Hot Tar Roofer  7 1 2005-09-27	1
+George Jacobson        cinematographer,camera_department	George Plimpton    guestStars	0
+Green Porno       2008-01-01 Comedy	Steel Mill Worker  2 4 2008-01-15	0
+Herbert Fleischmann   1984-01-01 1925-01-01    actor	Star Blazers    1977-10-01	0
+Larry Kerr   1968-01-01 1912-01-01    actor	Five Days    2007-01-23	0
+Satyajit Ray   1992-01-01 1921-01-01    writer,composer,director	M.E., Myself and I  5 5 1996-11-01	0
+John Powell    1963-01-01    composer,soundtrack,music_department	The fifth column    1963-06-06	0
+Rafael Campos   1985-01-01 1936-01-01    actor	Goodness Gracious Me    1998-01-12	0
+Enno Endlicher    1984-01-01    cinematographer,miscellaneous	Mister Ed    1961-01-01	0
+Kid Stuff  8 1    1953-01-01 Drama  30	Light  8 2 2010-01-16	0
+Baby, It's You  5 6    1997-01-01 Crime,Drama,Mystery  60	Baby, It's You (2)  5 6 1997-11-14	1
+Ice Station Impossible  7 1    2004-01-01 Action,Adventure,Animation  22	The 5 Wood  5 4 2004-02-01	0
+Klausj?rgen Wussow   2007-01-01 1929-01-01    actor	Goodness Gracious Me    1998-01-12	0
+Ben Edlund    1968-01-01    producer,writer,animation_department	Ben Wright    guestStars	0
+Kevin Hanchard        actor	Kevin Arkadie    writers	0
+Day of Rest  29 5    1958-01-01 Drama  30	Witness  5 3 2013-05-01	0
+Breakdown  5 1    2005-01-01 Comedy	Micro-Algae Man  12 1 2005-11-01	0
+Das gelbe Paket  2 1    1963-01-01 Drama	Episode 2  2 1 2009-01-06	0
+Jose De Vega   1990-01-01 1934-01-01    actor,assistant_director,casting_department	Braunschlag    2012-09-01	0
+Daniel De Jonghe   1990-01-01 1905-01-01    actor	Star Blazers    1977-10-01	0
+Fran?ois-Eric Gendron    1954-01-01    actor	Fran?ois-Eric Gendron    actor	1
+David Hemblen   2020-01-01 1941-01-01    actor	Pob    1986-10-01	0
+Edgar Lustgarten   1978-01-01 1907-01-01    miscellaneous,writer,actor	Rumpole of the Bailey    1978-04-01	0
+Tom Fontana    1951-01-01    writer,producer,miscellaneous	Tom Fontana    writers	0
+Barbara Steele    1937-01-01    actress,producer	Barbara Steele    guestStars	1
+Tom Fontana    1951-01-01    writer,producer,miscellaneous	Tom Fontana    writers	0
+When Queens Ride By  21 8    1961-01-01 Drama  30	The Good Killing  16 2 1961-01-30	0
+Tom Bull        producer,camera_department,production_manager	Tom Fontana    writers	0
+Kiichi Nakai    1961-01-01    actor	Treasure Hunt  13 2 1961-01-09	0
+Henry Bromell   2013-01-01 1947-01-01    producer,writer,miscellaneous	Henry Bromell    writers	1
+Bert Granet   2002-01-01 1910-01-01    producer,writer,miscellaneous	Homicide: Life On The Street    1993-01-01	0
+Mid-Life Chrysalis  8 1    2004-01-01 Action,Adventure,Animation  22	Cave Biologist  3 4 2008-01-22	0
+James Daly   1978-01-01 1918-01-01    actor,soundtrack	True Detective    2014-01-12	0
+Richard Sulik    1968-01-01	Braunschlag    2012-09-01	0
+Pit Bull Sessions  15 6    1998-01-01 Crime,Drama,Mystery	Pit Bull Sessions  15 6 1998-03-13	1
+Mary Carrillo   2009-01-01 1919-01-01    actress	Episode 2  2 1 2009-01-06	0
+Steve Liebmann    1944-01-01    actor	Steve Liebmann    actor	1
+Noah Godfrey        actor	Marshall Lancaster    actor	0
+Richard Coogan   2014-01-01 1914-01-01    actor	Braunschlag    2012-09-01	0
+Raymond Lam    1979-01-01    actor,soundtrack	True Detective    2014-01-12	0
+Daniel Cummings        actor	Daniel Kontur    director	0
+Martha Wentworth   1974-01-01 1889-01-01    actress,soundtrack	Family Guy    1999-01-31	0
+Rebecca Hall    1982-01-01    actress,director,writer	NewsRadio    1995-03-01	0
+Jack Robbins        writer	????    writers	0
+Something Sacred: Part 2  13 6    1998-01-01 Crime,Drama,Mystery	Episode 2  2 1 1998-01-19	0
+Tabitha St. Germain    1964-01-01    actress,soundtrack,music_department	Rumpole of the Bailey    1978-04-01	0
+Lynn Stone    1979-01-01    actress	Stuart Stone    guestStars	0
+Strictly Personal  28 6    1959-01-01 Drama  30	Barnacle  6 2 2009-04-01	0
+Yelizaveta Smirnova   1999-01-01 1908-01-01    writer	SilverHawks    1986-09-01	0
+Camila Morgado    1975-01-01    actress	Pob    1986-10-01	0
+Jeff Sielaff        editor,producer,actor	Jeff Garlin    directors	0
+Tom Hern?ndez   1984-01-01 1915-01-01    actor	Five Days    2007-01-23	0
+Robert Sabaroff   2007-01-01 1935-01-01    writer,producer	Three Dummies  1 3 2016-01-01	0
+Leonid Kalashnikov   2005-01-01 1926-01-01    cinematographer	No More Grannies - The Granny Killer  1 1 2005-08-01	0
+Ben Johnson   1996-01-01 1918-01-01    actor,stunts,miscellaneous	Five Days    2007-01-23	0
+Thomas Browne Henry   1980-01-01 1907-01-01    actor,miscellaneous	True Detective    2014-01-12	0
+Emily Reuer   1981-01-01 1941-01-01    actress,miscellaneous	Five Days    2007-01-23	0
+Shetland Fortress  7 1    2004-01-01 Documentary  48	Kame of Isbister, Shetland Islands  2 1	0
+Raymond Danon   2018-01-01 1930-01-01    producer,miscellaneous,production_manager	Five Days    2007-01-23	0
+Cheese Maker  9 1    2005-01-01 Reality-TV  44	Bologna Maker  1 5 2009-01-06	0
+Conrad L. Hall   2003-01-01 1926-01-01    cinematographer,camera_department,writer	NewsRadio    1995-03-01	0
+Cecily Hallack        writer	????    writers	0
+Answald Kr?ger   1977-01-01 1918-01-01    writer,director	December Bride    1954-10-01	0
+Julie Newmar    1933-01-01    actress,soundtrack	Julie Newmar    guestStars	1
+Nassim Al Fakir    1977-01-01    actor,soundtrack	Mister Ed    1961-01-01	0
+George O'Hanlon   1989-01-01 1912-01-01    actor,writer,soundtrack	Braunschlag    2012-09-01	0
+Episode #1.1  1 1    1972-01-01 Drama	Prophecy  1 1 2008-11-01	0
+Bob Miano        director,producer,writer	Bob Lau    guestStars	0
+Alison Maclean    1958-01-01    director,writer,producer	Alison Maclean    director	1
+Termite Controller  9 2    2006-01-01 Reality-TV  44	Control  9 5 1996-12-06	0
+Jean-Luc Godard    1930-01-01    director,writer,editor	Jean de Segonzac    director	0
+Steve Buscemi    1957-01-01    actor,director,producer	Three Dummies  1 3 2016-01-01	0
+Lesley Sharp    1960-01-01    actress,director,soundtrack	Braunschlag    2012-09-01	0
+James Urbaniak    1963-01-01    actor,writer,producer	James Urbaniak    actor	1
+Bruce Gordon   2011-01-01 1916-01-01    actor	Bruce Gordon    guestStars	1
+Billy Chapin   2016-01-01 1943-01-01    actor	The Beautiful Game  10 1 2016-07-01	0
+Full Moon  17 4    1996-01-01 Crime,Drama,Mystery	Hate Crimes  5 4 1995-11-17	0
+Amy Danles        actress,writer,executive	Amy Aquino    guestStars	0
+Yuki Shimoda   1981-01-01 1921-01-01    actor,soundtrack	Pob    1986-10-01	0
+Ellis W. Carter   1964-01-01 1906-01-01    cinematographer,camera_department,miscellaneous	Braunschlag    2012-09-01	0
+Jennie Lynn    1946-01-01    actress	Lynne Thigpen    guestStars	0
+Tom Patchett        writer,producer,director	Tom Fontana    writers	0
+Howard Wright   1990-01-01 1896-01-01    actor	True Detective    2014-01-12	0
+Joy Kecken        miscellaneous,writer,producer	????    writers	0
+Willard Parker   1996-01-01 1912-01-01    actor	Three Dummies  1 3 2016-01-01	0
+Kevin Carlyon	Kevin Arkadie    writers	0
+Adrian Scott   1972-01-01 1912-01-01    writer,producer	December Bride    1954-10-01	0
+James Stone   1969-01-01 1898-01-01    actor	Koyomi Stone  21 0 2016-01-09	0
+In the Good Old Summertime  3 6    1958-01-01 Drama  30	1 3 1965-01-26	0
+Gustav Fr?hlich   1987-01-01 1902-01-01    actor,director,writer	NewsRadio    1995-03-01	0
+Paul Franklin   1980-01-01 1899-01-01    writer	Three Dummies  1 3 2016-01-01	0
+Wolfgang B?ttner   1990-01-01 1912-01-01    actor,miscellaneous	Goodness Gracious Me    1998-01-12	0
+Heads, You Lose  27 1    1960-01-01 Adventure  60	Heads You Lose  27 1 1960-04-18	1
+Sof?a Boz?n   1958-01-01 1904-01-01    actress	Five Days    2007-01-23	0
+Pete Rugolo   2011-01-01 1915-01-01    composer,music_department,soundtrack	Homicide: Life On The Street    1993-01-01	0
+The Host and the Cloud       2013-01-01   122	Chapter 4  4 1 2013-02-01	0
+Daniel DeSanto        actor,producer,casting_department	Daniel Kontur    directors	0
+Neil Dainard        actor	Marina Inoue    actor	0
+Assassinanny 911  3 2    2006-01-01 Action,Adventure,Animation  22	Assassinanny 911  3 2 2006-07-09	1
+Hans Wiese        writer	?? ??    writers	0
+Gavin Free    1988-01-01    actor,editor,cinematographer	Pob    1986-10-01	0
+Andr? Dumas   1996-01-01 1921-01-01    actor	NewsRadio    1995-03-01	0
+Skye Aubrey   2020-01-01 1945-01-01    actress,producer	The First Lady    1968-04-01	0
+Tito Valverde    1951-01-01    actor,soundtrack	Homicide: Life On The Street    1993-01-01	0
+Eric Luke        writer,director,visual_effects	Eric Overmyer    writers	0
+Full Court Press  18 6    1998-01-01 Crime,Drama,Mystery	Episode 6  6 1 2009-01-20	0
+Don Weis   2000-01-01 1922-01-01    director,miscellaneous,script_department	December Bride    1954-10-01	0
+The Doll  7 2    2001-01-01 Comedy  30	The Doll  7 2 2001-11-04	1
+Reed Diamond    1967-01-01    actor	Reed Diamond    actor	1
+Ralph Mays        writer	?? ?    writers	0
+Byron Morrow   2006-01-01 1911-01-01    actor	Star Blazers    1977-10-01	0
+Francesco Rosi   2015-01-01 1922-01-01    writer,director,assistant_director	Three Dummies  1 3 2016-01-01	0
+Beal Wong   1962-01-01 1906-01-01    actor,soundtrack	Blueprint for Paradise  26 3 1962-04-01	0
+Diane Lane    1965-01-01    actress,soundtrack	June Diane Raphael    guestStars	0
+Arrears in Science  3 7    2018-01-01 Action,Adventure,Animation  23	Arrears in Science  3 7 2018-08-20	1
+Stefan Iliev   2018-01-01 1935-01-01    actor	D-I-- DIMEO A-C-- ACADEMY  13 2 2018-01-17	0
+Ralph Meeker   1988-01-01 1920-01-01    actor,soundtrack,producer	Rumpole of the Bailey    1978-04-01	0
+Stephen Gyllenhaal    1949-01-01    director,writer,producer	Stephen Gyllenhaal    director	1
+Bell Maker  25 2    2006-01-01 Reality-TV  44	Bell Maker  19 2 2006-12-12	1
+Robert Sherman   1997-01-01 1926-01-01    producer,writer,miscellaneous	Braunschlag    2012-09-01	0
+Mikhail Kozakov   2011-01-01 1934-01-01    actor,director,writer	SilverHawks    1986-09-01	0
+Hywel Bennett   2017-01-01 1944-01-01    actor,soundtrack	SilverHawks    1986-09-01	0
+Mary Alan Hokanson   1994-01-01 1916-01-01    actress	True Detective    2014-01-12	0
+Michael Munt        actor	Michael Whaley    writers	0
+Erich Ebermayer   1970-01-01 1900-01-01    writer	Star Blazers    1977-10-01	0
+Nathan Willcocks        actor,director,producer	Director: Yoshio Takeuchi    actor	0
+Nic Sadler    1965-01-01    cinematographer,camera_department,miscellaneous	SilverHawks    1986-09-01	0
+Jane Harris        editor,editorial_department	Rachael Harris    guestStars	0
+Chip Chinery    1964-01-01    actor,director,writer	The Magician (1999)    1999-02-01	0
+Frank Silvera   1970-01-01 1914-01-01    actor	December Bride    1954-10-01	0
+Sniper: Part 2  9 4    1996-01-01 Crime,Drama,Mystery	M.E., Myself and I  5 5 1996-11-01	0
+Suranne Jones    1978-01-01    actress,writer,producer	Suranne Jones    actor	1
+Gummaluri Sastri        actor,producer	???    actor	0
+Richard Garland   1969-01-01 1927-01-01    actor	Pob    1986-10-01	0
+Time of Decision  21 5    1958-01-01 Drama  30	Well Digger  4 3 2007-01-30	0
+Pierre Cendors        writer	?? ?    writers	0
+Harry Holsten        actor	Harry Muheim    writers	0
+Travis Estes        actor,composer	Aaron D. Spears     actor	0
+Episode #4.2  2 4    2014-01-01 Crime,Drama,Mystery  46	Episode 4  4 1 2009-01-13	0
+The Forbidden Sea  25 1    1960-01-01 Adventure  60	Siberia  1 1 2011-01-02	0
+Danny Breen   2017-01-01 1950-01-01    producer,writer,actor	The Voice in the Dark  1 1 2017-01-14	0
+Michael Small   2003-01-01 1939-01-01    composer,music_department,soundtrack	Goodness Gracious Me    1998-01-12	0
+Rolfe Sedan   1982-01-01 1896-01-01    actor,soundtrack	Maria Holic    2009-01-04	0
+Bernard Hall        actor	Bernard Girard    directors	0
+John Curless    1950-01-01    actor	John Simm    actor	0
+Richard Frankel        producer,miscellaneous,manager	Richard Binsley    guestStars	0
+Marlow Vella        actor	Nicholas Ofczarek    actor	0
+Opening Night  10 4    2004-01-01 Comedy  59	1 4 1966-01-21	0
+The Shark Affair  2 1    1962-01-01 Adventure	Policeman's Holiday  17 3 1962-01-28	0
+Werner Klemperer   2000-01-01 1920-01-01    actor,casting_director	Family Guy    1999-01-31	0
+Ben's Birthday Party  2 4    2004-01-01 Comedy  30	Ben's Birthday Party  2 4 2004-01-11	1
+Vince Vaughn    1970-01-01    producer,actor,writer	Homicide: Life On The Street    1993-01-01	0
+Harry J. Wild   1961-01-01 1901-01-01    cinematographer,camera_department	J-A-- JAVIER'S P-A-- PANTS  9 3 2019-01-04	0
+Peter Forster   1982-01-01 1920-01-01    actor	Maria Holic    2009-01-04	0
+Steve Fisher   1980-01-01 1912-01-01    writer,producer	True Detective    2014-01-12	0
+Lee Strosnider   2013-01-01 1931-01-01    sound_department,cinematographer,editor	House of Cards (US)    2013-02-01	0
+Lee Patrick   1982-01-01 1901-01-01    actress,soundtrack	M.E., Myself and I  5 5 1996-11-01	0
+Elizabeth Ashley    1939-01-01    actress	Helmuth Ashley    directors	0
+Miriam Geiger        miscellaneous,writer	????    writers	0
+Sarah Padden   1967-01-01 1881-01-01    actress,soundtrack	Mister Ed    1961-01-01	0
+Once Around the Circuit  3 2    1960-01-01 Adventure  49	Once Around the Circuit  3 2 1960-10-17	1
+Six Centuries of Verse       1984-01-01	Six Centuries of Verse	1
+Bombora: The Story of Australian Surfing       2009-01-01 Documentary,Sport  110	The Documentary  11 5 1997-01-03	0
+Cynthia Hope        writer	????    writers	0
+The Seducer  8 8    1960-01-01 Drama  30	Mayoi Jiangshi - Part 3  8 3 2013-09-01	0
+Mercy  16 6    1998-01-01 Crime,Drama,Mystery	Barnacle  6 2 2009-04-01	0
+The Dream Merchant  24 3    1962-01-01 Adventure  60	The Dream Merchant  24 3 1962-03-18	1
+Wine Maker  7 3    2007-01-01 Reality-TV  44	Wine Maker  7 3 2007-03-06	1
+James C. Kelly        actor	Leo C. Richmond    guestStars	0
+David Steinberg    1942-01-01    director,producer,writer	Larry David: Curb Your Enthusiasm  1 0 1999-12-01	0
+Billie Bird   2002-01-01 1908-01-01    actress	SilverHawks    1986-09-01	0
+Eloise Hardt   2017-01-01 1917-01-01    actress	Ugli Fruit  41 1 2017-05-01	0
+David Toma        actor,miscellaneous,writer	Toma	0
+Bojan Globan        actor	Steven Rattazzi    actor	0
+Haunted  11 1    1959-01-01 Adventure  60	Three Dummies  1 3 2016-01-01	0
+Cecily Hallack        writer	?? ??    writers	0
+Peter Forster   1982-01-01 1920-01-01    actor	F. L. V?k    1970-01-01	0
+Away from It All  4 2    1960-01-01 Adventure  60	A Many Splendored Thing  4 2 1994-01-27	0
+Pamela Hennell        writer	????    writers	0
+James A. Michener   1997-01-01 1907-01-01    writer,miscellaneous,actor	Diener  14 5 1997-01-31	0
+Gaynor Hodgson    1956-01-01    actress	Maria Holic    2009-01-04	0
+Peter Du Cane        director,producer,writer	Peter Sauder    writers	0
+Epidemic  25 1    1961-01-01 Adventure,Drama,Family  30	Mister Flotsam  15 2 1961-01-23	0
+Reed Diamond    1967-01-01    actor	Goodness Gracious Me    1998-01-12	0
+Bruce Paltrow   2002-01-01 1943-01-01    producer,writer,director	The First Lady    1968-04-01	0
+Steve Smith	Melanie Smith    guestStars	0
+Tommy Cook    1930-01-01    actor,writer,producer	Braunschlag    2012-09-01	0
+Paul Le        editor,editorial_department,cinematographer	Paul Boocock    guestStars	0
+Paul Sparks    1971-01-01    actor	Mister Ed    1961-01-01	0
+Patrick Egerton        producer,writer	Patrick Kerr    guestStars	0
+Juanita Bartlett   2014-01-01 1927-01-01    producer,miscellaneous,writer	Storm Advisory  1 1 2014-01-07	0
+Lurene Tuttle   1986-01-01 1907-01-01    actress	Braunschlag    2012-09-01	0
+Jeanne Blake        writer	?? ??    writers	0
+Something Sacred: Part 1  12 6    1998-01-01 Crime,Drama,Mystery	Goodness Gracious Me    1998-01-12	0
+Son, This Is Your Father  27 1    1954-01-01 Drama  30	Every Mother's Son  9 3 1995-01-06	0
+Mr. Wilson's Wife: Part 2  27 6    1959-01-01 Drama  30	Hitagi End - Part 2  19 3 2013-12-01	0
+The Bambara Bust  8 1    1973-01-01 Crime,Drama  60	Prophecy  1 1 2008-11-01	0
+The Ida Funkhouser Roadside Memorial  3 6    2007-01-01 Comedy  30	The Ida Funkhouser Roadside Memorial  3 6 2007-09-23	1
+Greg Appel        director,producer,miscellaneous	?? ?    directors	0
+Jaroslav Hasek   1923-01-01 1883-01-01    writer	Goodness Gracious Me    1998-01-12	0
+Gilbert Green   1984-01-01 1914-01-01    actor	Five Days    2007-01-23	0
+John McGuire        writer	John Mankiewicz    writers	0
+Marilyn Maxwell   1972-01-01 1920-01-01    actress,soundtrack	Marilyn Maxwell    guestStars	1
+Joan Staley   2019-01-01 1940-01-01    actress	The Hour and the Day  4 3 2019-01-27	0
+George Buza    1949-01-01    actor	F. L. V?k    1970-01-01	0
+Marjorie Gateson   1977-01-01 1891-01-01    actress	Rumpole of the Bailey    1978-04-01	0
+Hexagon       1994-01-01 Documentary  60	Braunschlag    2012-09-01	0
+Lyle Weldon        writer,director,producer	Lyle Weldon    writers	1
+Deborah Moran        editor,editorial_department,miscellaneous	Dan Moran    guestStars	0
+Thor  2 2    2001-01-01 Comedy  28	Episode 2  2 1 2009-01-06	0
+Howard Morris   2005-01-01 1919-01-01    actor,miscellaneous,director	The Disappearance of Donald Mackay  13 1 2005-08-01	0
+Eline Farideh Koning        writer	????    writers	0
+Ruth Storey   1997-01-01 1913-01-01    actress,soundtrack	The Documentary  11 5 1997-01-03	0
+Burt Mustin   1977-01-01 1884-01-01    actor,soundtrack	The Magician (1999)    1999-02-01	0
+Richard Rijnvos        composer	Richard Kind    guestStars	0
+Herbert Wilk   1977-01-01 1905-01-01    actor	Five Days    2007-01-23	0
+Adelaide Clemens    1989-01-01    actress	The Magician (1999)    1999-02-01	0
+Avian Vomitologist  3 2    2006-01-01 Reality-TV  44	Avian Vomitologist  1 2 2006-01-10	1
+Rolfe Sedan   1982-01-01 1896-01-01    actor,soundtrack	SilverHawks    1986-09-01	0
+Larry Harmon   2008-01-01 1925-01-01    producer,actor,writer	Pob    1986-10-01	0
+Herbert Marshall   1966-01-01 1890-01-01    actor,soundtrack	Star Blazers    1977-10-01	0
+Sofiya Gubaydulina    1931-01-01    composer,soundtrack,music_department	Pob    1986-10-01	0
+Yelizaveta Smirnova   1999-01-01 1908-01-01    writer	The First Lady    1968-04-01	0
+Johan van der Keuken   2001-01-01 1938-01-01    director,editor,cinematographer	NewsRadio    1995-03-01	0
+Gone Fishin'/A Little Body of Work  4 1    1993-01-01 Animation,Comedy,Fantasy  21	Canada  4 1 2011-01-30	0
+Larry David    1947-01-01    writer,producer,actor	Larry David    writers	0
+Reis Fernando        actor	Fernando Fern?n G?mez    actor	0
+Macross Zero       2002-01-01 Action,Animation,Drama  150	NewsRadio    1995-03-01	0
+Art Wallace        writer,producer,miscellaneous	????    writers	0
+Isaac Newton  2 1    2003-01-01 Biography,Comedy,Documentary	Greenland  2 1 2011-01-09	0
+Bohus Z?horsk?   1980-01-01 1906-01-01    actor	Five Days    2007-01-23	0
+Time and Place Unknown: Part 1  11 1    1974-01-01 Crime,Drama  60	Destiny  2 1 2008-11-01	0
+Warren Stevens   2012-01-01 1919-01-01    actor	Karen Bee - Part 2  2 2 2012-01-14	0
+Michael Baseleon   1986-01-01 1925-01-01    actor	Star Blazers    1977-10-01	0
+Leslie Stevens   1998-01-01 1924-01-01    writer,producer,miscellaneous	Homicide: Life On The Street    1993-01-01	0
+Gummaluri Sastri        actor,producer	Marina Inoue    actor	0
+Sharon Elizabeth Doyle        writer,producer	Sharon Elizabeth Doyle    writers	0
+Lucas Dixon        actor,miscellaneous	Jinyoung    actor	0
+Christopher Bolton        actor,producer,writer	Christopher McCulloch as Jackson Publick    writers	0
+Laura Hunter        writer	Tim Hunter    director	0
+Jean Howell   1996-01-01 1927-01-01    actress,writer,soundtrack	Three Dummies  1 3 2016-01-01	0
+Windfall  20 5    1958-01-01 Drama  30	The 5 Wood  5 4 2004-02-01	0
+Mike Rowe    1962-01-01    producer,miscellaneous,actor	Mike Smith    directors	0
+J.D. Cannon   2005-01-01 1922-01-01    actor	The Disappearance of Donald Mackay  13 1 2005-08-01	0
+Roberta Maxwell    1941-01-01    actress	Marilyn Maxwell    guestStars	0
+P.K. Palmer        writer,producer,director	Toufuyashi    writers	0
+Harry Carey Jr.   2012-01-01 1921-01-01    actor,writer,producer	The First Lady    1968-04-01	0
+Abel       2017-01-01 Short	Monty Rides Again  73 1 2017-11-01	0
+Peter Du Cane        director,producer,writer	Peter Sauder    writers	0
+Away from It All  4 2    1960-01-01 Adventure  60	Sniper (2)  9 4 1996-01-12	0
+David Klar        actor	David Wurawa    actor	0
+Walter Coy   1974-01-01 1909-01-01    actor	Mister Ed    1961-01-01	0
+John Eldredge   1961-01-01 1904-01-01    actor,soundtrack	NewsRadio    1995-03-01	0
+Norman Kerry   1956-01-01 1894-01-01    actor	F. L. V?k    1970-01-01	0
+Strangled, Not Stirred  19 6    1998-01-01 Crime,Drama,Mystery	Something Sacred (1)  12 6 1998-01-30	0
+Martha Wentworth   1974-01-01 1889-01-01    actress,soundtrack	NewsRadio    1995-03-01	0
+Jacqueline deWit   1998-01-01 1912-01-01    actress	Something Sacred (1)  12 6 1998-01-30	0
+Hans Olaf Henkel    1940-01-01	Mister Ed    1961-01-01	0
+Jack Henderson   1983-01-01 1895-01-01    actor,miscellaneous	True Detective    2014-01-12	0
+Russ Bender   1969-01-01 1910-01-01    actor,writer,soundtrack	SilverHawks    1986-09-01	0
+Anton Marinovich   1976-01-01 1907-01-01    director,writer	Five Days    2007-01-23	0
+Chapter 61  9 5    2017-01-01 Drama  54	Chapter 64  12 5 2017-05-30	0
+Pekka Lehto    1948-01-01    director,writer,sound_department	Star Blazers    1977-10-01	0
+Philip B. Epstein        writer,assistant_director,producer	Philip B. Epstein    writers	1
+Michael Whetstone        production_designer,art_department,art_director	About Art with Terike Haapoja  6 1 2013-10-02	0
+Judith Jacob    1961-01-01    actress	Judith  17 1 1960-02-01	0
+Christopher Macke        actor	Christopher McCulloch    guestStars	0
+The Bracelet  4 1    2000-01-01 Comedy  28	The Bracelet  4 1 2000-11-05	1
+Patricia Falken Smith   2001-01-01 1926-01-01    writer,miscellaneous	F. L. V?k    1970-01-01	0
+The Mirror  2 1    1953-01-01 Drama  30	Episode 1  1 2 1999-01-10	0
+Maurice Manson   2002-01-01 1913-01-01    actor	Mister Ed    1961-01-01	0
+The Same Coin  12 7    1999-01-01 Crime,Drama,Mystery	The Wanda Beach Murders/Beaumont Children Mystery  11 1 2005-08-01	0
+Kyoka Izumi   1939-01-01 1873-01-01    writer	M.E., Myself and I  5 5 1996-11-01	0
+The Bargain  16 5    1958-01-01 Drama  30	Episode 5  5 1 2009-01-19	0
+Paula Dehelly   2008-01-01 1917-01-01    actress,miscellaneous	Big Animal Vet  1 4 2008-01-08	0
+June Harding   2019-01-01 1937-01-01    actress	Homicide: Life On The Street    1993-01-01	0
+Vladimir Korotkevich        writer	?? ?    writers	0
+Tatsuya Oishi        director,art_department,production_manager	Art Donovan    guestStars	0
+Diana!       1971-01-01 Music  60	Pob    1986-10-01	0
+Sara von Schwarze    1968-01-01    actress	Pob    1986-10-01	0
+Isa Ashdown    1942-01-01    actress	December Bride    1954-10-01	0
+All the Gory Details  4 2    1994-01-01 Animation,Comedy,Fantasy  21	All the Gory Details!  6 2 1994-10-01	1
+Dean Wein    1948-01-01    actor,miscellaneous,stunts	Braunschlag    2012-09-01	0
+Martin Dean    1938-01-01    actor	Three Dummies  1 3 2016-01-01	0
+Joan Fontaine   2013-01-01 1917-01-01    actress,soundtrack,producer	Pob    1986-10-01	0
+Laura Eason        writer,producer,actress	Laura Shepherd    directors	0
+Sakina Jaffrey    1962-01-01    actress	Pob    1986-10-01	0
+Jayne Merkel        writer	Don Mullally    writers	0
+The Weatherman  4 4    2004-01-01 Comedy  30	Limpet  4 2 2009-04-01	0
+Kevin Zegers    1984-01-01    actor,soundtrack,producer	Kevin Jiggets    guestStars	0
+Dana Olsen        writer,producer,actor	Yesung    actor	0
+Herbert Taschner   1994-01-01 1926-01-01    editor,assistant_director,sound_department	F. L. V?k    1970-01-01	0
+Hiroshi Ito    1933-01-01    actor	Star Blazers    1977-10-01	0
+Leonid Belokurov   2003-01-01 1922-01-01    writer	Homicide: Life On The Street    1993-01-01	0
+Thelma Robinson   1965-01-01 1913-01-01    writer	Star Blazers    1977-10-01	0
+The Floating Fortune  17 1    1962-01-01 Adventure	Three Dummies  1 3 2016-01-01	0
+Jennifer Salt    1944-01-01    producer,actress,writer	Jennifer Salt    writers	1
+There Is an Island  22 1    1960-01-01 Adventure  60	There Is An Island  22 1 1960-03-14	1
+Maury Gertsman   1999-01-01 1907-01-01    cinematographer,camera_department	Family Guy    1999-01-31	0
+Nick Hendrik    1989-01-01    actor,producer,writer	True Detective    2014-01-12	0
+Noreen Corcoran   2016-01-01 1943-01-01    actress,soundtrack	Homicide: Life On The Street    1993-01-01	0
+Henry Brown        actor	Henry Bromell    director	0
+Phil Bowker        producer,writer,director	?? ??    writers	0
+Hans-Albert Martens   1986-01-01 1906-01-01    actor	Maria Holic    2009-01-04	0
+Heinz Ludwig   1970-01-01 1906-01-01    production_designer	Youth Over Flowers    2014-08-01	0
+Leona Hirota    1963-01-01    actress,director	The First Lady    1968-04-01	0
+Chapter 58  6 5    2017-01-01 Drama  55	Chapter 58  6 5 2017-05-30	1
+Maxine Stuart   2013-01-01 1918-01-01    actress	Maxine Stuart    guestStars	1
+Arthur Space   1983-01-01 1908-01-01    actor	Family Guy    1999-01-31	0
+Running with the Bulls  4 9    2017-01-01 Comedy  32	Episode 4  4 1 2009-01-13	0
+Tay Garnett   1977-01-01 1894-01-01    director,writer,actor	Five Days    2007-01-23	0
+Victor Arnold   2012-01-01 1932-01-01    actor,writer	Five Days    2007-01-23	0
+This Is the Moment  16 6    1959-01-01 Drama  30	Barnacle  6 2 2009-04-01	0
+Jeff Sielaff        editor,producer,actor	Jeff Schaffer    director	0
+Tyler l Christopher        producer	John L'Ecuyer    directors	0
+Chapter 37  11 3    2015-01-01 Drama  53	Wake Up Call  8 3 2015-12-01	0
+Larry J. Blake   1982-01-01 1914-01-01    actor	Homicide: Life On The Street    1993-01-01	0
+Feeling No Pain  33 2    1955-01-01 Drama  30	Canada  4 1 2011-01-30	0
+The Mob Riders  5 1    1962-01-01 Drama,Sport,Western  60	Three Dummies  1 3 2016-01-01	0
+Bing Russell   2003-01-01 1926-01-01    actor,writer	Mister Ed    1961-01-01	0
+Wolfgang V?lz   2018-01-01 1930-01-01    actor,writer	Five Days    2007-01-23	0
+Big Jim  14 2    1954-01-01 Drama  30	Whale  2 2 2009-04-01	0
+Pilot  0 1    1973-01-01 Crime,Drama  90	Koyomi Stone  21 0 2016-01-09	0
